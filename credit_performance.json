@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T09:46:56.710170-05:00",
+ "generatedAt": "2026-12-04T10:48:05.645480-05:00",
  "coverage": "50 SEC-registered auto loan trusts",
  "tierMonthly": [
   {
@@ -213,26 +213,26 @@
   {
    "month": "2026-10",
    "tier": "Near-prime",
-   "trusts": 5,
-   "poolBalM": 2626.3,
-   "dq60Pct": 2.47,
-   "anlPct": 4.07
+   "trusts": 6,
+   "poolBalM": 3103.8,
+   "dq60Pct": 2.27,
+   "anlPct": 3.53
   },
   {
    "month": "2026-10",
    "tier": "Prime",
-   "trusts": 25,
-   "poolBalM": 33569.7,
-   "dq60Pct": 0.22,
-   "anlPct": 0.46
+   "trusts": 26,
+   "poolBalM": 34432.2,
+   "dq60Pct": 0.21,
+   "anlPct": 0.44
   },
   {
    "month": "2026-10",
    "tier": "Subprime",
-   "trusts": 8,
-   "poolBalM": 7512.5,
-   "dq60Pct": 4.29,
-   "anlPct": 8.24
+   "trusts": 9,
+   "poolBalM": 8150.6,
+   "dq60Pct": 4.44,
+   "anlPct": 8.26
   }
  ],
  "trusts": [
@@ -1165,8 +1165,8 @@
      "anlPct": 0.04,
      "cnlPct": 0.0,
      "origBal": 2483131904.21,
-     "accession": "0001193125-26-188403",
-     "url": "https://www.sec.gov/Archives/edgar/data/2100818/000119312526188403/na-ex99_1.htm",
+     "accession": "0001193125-26-173812",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100818/000119312526173812/na-ex99_1.htm",
      "monthsOn": 1,
      "problems": null
     },
@@ -1722,6 +1722,18 @@
      "accession": "0000929638-26-004162",
      "url": "https://www.sec.gov/Archives/edgar/data/2114382/000092963826004162/eart2026-2_exhibit991.htm",
      "monthsOn": 6,
+     "problems": null
+    },
+    {
+     "period": "2026-10-31",
+     "endBal": 638081709.01,
+     "dq60Pct": 6.21,
+     "anlPct": 8.59,
+     "cnlPct": 3.47,
+     "origBal": 757658913.05,
+     "accession": "0000929638-26-004545",
+     "url": "https://www.sec.gov/Archives/edgar/data/2114382/000092963826004545/eart2026-2_exhibit991.htm",
+     "monthsOn": 7,
      "problems": null
     }
    ],
@@ -3393,6 +3405,18 @@
      "url": "https://www.sec.gov/Archives/edgar/data/2153522/000092963826004169/esart2026-2_exhibit991.htm",
      "monthsOn": 0,
      "problems": null
+    },
+    {
+     "period": "2026-10-31",
+     "endBal": 477432404.02,
+     "dq60Pct": 1.16,
+     "anlPct": 0.55,
+     "cnlPct": 0.05,
+     "origBal": 495409375.39,
+     "accession": "0000929638-26-004552",
+     "url": "https://www.sec.gov/Archives/edgar/data/2153522/000092963826004552/esart2026-2_exhibit991.htm",
+     "monthsOn": 1,
+     "problems": null
     }
    ],
    "issuer": "Exeter",
@@ -3406,14 +3430,28 @@
   },
   {
    "dealName": "Porsche Financial Auto Securitization Trust 2026-1",
-   "series": [],
+   "series": [
+    {
+     "period": "2026-10-31",
+     "endBal": 862512013.14,
+     "dq60Pct": 0.02,
+     "anlPct": 0.0,
+     "cnlPct": 0.0,
+     "origBal": 960680871.23,
+     "accession": "0001104659-26-134196",
+     "url": "https://www.sec.gov/Archives/edgar/data/2149768/000110465926134196/tm2631154d2_ex99-1.htm",
+     "monthsOn": 1,
+     "problems": null
+    }
+   ],
    "issuer": "Porsche Financial Services",
    "tier": "Prime",
    "tierGroup": "Prime",
    "cik": "2149768",
    "closeDate": "2026-09-30",
    "amountM": 911.0,
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2149768/000110465926110795/tm2625528d10_424b5.htm"
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2149768/000110465926110795/tm2625528d10_424b5.htm",
+   "origBal": 960680871.23
   },
   {
    "dealName": "GM Financial Consumer Automobile Receivables Trust 2026-4",
