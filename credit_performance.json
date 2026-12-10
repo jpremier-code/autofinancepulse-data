@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T11:33:57.085256-05:00",
+ "generatedAt": "2026-12-10T11:00:22.186265-05:00",
  "coverage": "50 SEC-registered auto loan trusts",
  "tierMonthly": [
   {
@@ -1165,8 +1165,8 @@
      "anlPct": 0.04,
      "cnlPct": 0.0,
      "origBal": 2483131904.21,
-     "accession": "0001193125-26-188403",
-     "url": "https://www.sec.gov/Archives/edgar/data/2100818/000119312526188403/na-ex99_1.htm",
+     "accession": "0001193125-26-173812",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100818/000119312526173812/na-ex99_1.htm",
      "monthsOn": 1,
      "problems": null
     },
@@ -3110,6 +3110,20 @@
      "monthsOn": 1,
      "problems": [
       "net_loss_period not found verbatim",
+      "cumulative_net_loss not found verbatim"
+     ]
+    },
+    {
+     "period": "2026-10-31",
+     "endBal": 1638184803.53,
+     "dq60Pct": 0.13,
+     "anlPct": 0.02,
+     "cnlPct": -0.0,
+     "origBal": 1895478687.8,
+     "accession": "0000929638-26-004624",
+     "url": "https://www.sec.gov/Archives/edgar/data/2143474/000092963826004624/bmw2026-a_exhibit991.htm",
+     "monthsOn": 2,
+     "problems": [
       "cumulative_net_loss not found verbatim"
      ]
     }
