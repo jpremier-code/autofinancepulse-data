@@ -7378,6 +7378,19 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDY4LWRpdnlpWVVtQVVCMGs4eGhYNUVJd2hRMDM0Xy1Gbm1wR0lkbmVjcUFvMGxmSXQxdmJrU2VLWDhWcWNZcHBueTJKNW9HbzdNa0x6eXhQT3hnT08yNFR3YWFZTF9OOGM4Z0N4VVppOFBaSTRxSjZwZlRGMmFwcGhqMHRyWVZkR3lGZGhwSEVxY201MnluT015SnA?oc=5"
   },
   {
+    "date": "2026-11-04",
+    "issuer": "GLS",
+    "issuerFullName": "Global Lending Services",
+    "dealName": null,
+    "amountM": 1000,
+    "amountLabel": "$1.00B",
+    "tier": "Subprime",
+    "collateral": "Loan",
+    "offering": "144A / not registered",
+    "sourceName": "Auto Finance News",
+    "sourceUrl": "https://www.autofinancenews.net/allposts/capital-funding/subprime-auto-lenders-tap-abs-market-ahead-of-2027/"
+  },
+  {
     "date": "2026-11-05",
     "issuer": "Honda",
     "issuerFullName": "American Honda Finance",
@@ -7460,6 +7473,19 @@
     "filedAmountM": 2000.0,
     "offeredM": 2000.0,
     "retentionNote": "5% of each offered class retained by the sponsor (risk retention)"
+  },
+  {
+    "date": "2026-11-06",
+    "issuer": "Strike Acceptance",
+    "issuerFullName": "Strike Acceptance",
+    "dealName": null,
+    "amountM": 127,
+    "amountLabel": "$127M",
+    "tier": "Subprime",
+    "collateral": "Loan",
+    "offering": "144A / not registered",
+    "sourceName": "Auto Finance News",
+    "sourceUrl": "https://www.autofinancenews.net/allposts/capital-funding/subprime-auto-lenders-tap-abs-market-ahead-of-2027/"
   },
   {
     "date": "2026-11-10",
@@ -7667,6 +7693,19 @@
     "offering": "144A / not registered",
     "sourceName": "\"\"Credit Acceptance Auto Loan Trust\"\" - Google News",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVTFzSU1HQ1UtekZXU29mYkVfN2xZcWpwNzBGbjJHOUJXMVIyUnNtb1gxUS1sWEQxQWZOOUhYd2pnWlIxMEFlQk1Xd3NKcXNVdjY5Rjlpc3ZLOG5IVUpaMm1GYWpKaXFFVDRSZ1RHWU1CdTExWkNWLWdBbk9lR0d2SHRYM21YcVhKY2RMMHBMNVVIelBvR0JUdGxoeHFBaUN0T3JqQm01cXR4QUlpSjl2b1VDY3FzTnVxY1p2RlR3SzlIRTVTSk5vTWJDbUp4eFFfNXVrQWhFWQ?oc=5"
+  },
+  {
+    "date": "2026-11-19",
+    "issuer": "Pagaya",
+    "issuerFullName": "Research-Driven Pagaya Motor Asset Trust 2026-6 / Research-Driven Pagaya Motor Trust 2026-6",
+    "dealName": "RPM 2026-6",
+    "amountM": 473.96,
+    "amountLabel": "$473.96M",
+    "tier": "Non-prime",
+    "collateral": "Loan",
+    "offering": "144A / not registered",
+    "sourceName": "KBRA",
+    "sourceUrl": "https://www.kbra.com/publications/gMqDQHCd"
   },
   {
     "date": "2026-11-20",
