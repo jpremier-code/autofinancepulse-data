@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T08:39:06.477277-05:00",
- "coverage": "51 SEC-registered auto loan trusts",
+ "generatedAt": "2026-12-11T17:03:25.168885-05:00",
+ "coverage": "52 SEC-registered auto loan trusts",
  "tierMonthly": [
   {
    "month": "2026-01",
@@ -1165,8 +1165,8 @@
      "anlPct": 0.04,
      "cnlPct": 0.0,
      "origBal": 2483131904.21,
-     "accession": "0001193125-26-188403",
-     "url": "https://www.sec.gov/Archives/edgar/data/2100818/000119312526188403/na-ex99_1.htm",
+     "accession": "0001193125-26-173812",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100818/000119312526173812/na-ex99_1.htm",
      "monthsOn": 1,
      "problems": null
     },
@@ -3358,17 +3358,6 @@
    "origBal": 2306489743.04
   },
   {
-   "dealName": "Ford Credit Auto Owner Trust 2026-C",
-   "series": [],
-   "issuer": "Ford Credit",
-   "tier": "Prime",
-   "tierGroup": "Prime",
-   "cik": "2152109",
-   "closeDate": "2026-09-24",
-   "amountM": 1578.94,
-   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2152109/000110465926110381/tm2625316d6_424b2.htm"
-  },
-  {
    "dealName": "Nissan Auto Receivables 2026-B Owner Trust",
    "series": [
     {
@@ -3568,6 +3557,28 @@
    "origBal": 1353383695.86
   },
   {
+   "dealName": "Honda Auto Receivables 2026-4 Owner Trust",
+   "series": [],
+   "issuer": "Honda",
+   "tier": "Prime",
+   "tierGroup": "Prime",
+   "cik": "2161415",
+   "closeDate": "2026-11-05",
+   "amountM": 2105.27,
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2161415/000110465926123295/tm2626178d8_424b5.htm"
+  },
+  {
+   "dealName": "World Omni Auto Receivables Trust 2026-D",
+   "series": [],
+   "issuer": "World Omni",
+   "tier": "Prime",
+   "tierGroup": "Prime",
+   "cik": "2159090",
+   "closeDate": "2026-11-10",
+   "amountM": 1000.88,
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2159090/000110465926125306/tm2628444d10_424b5.htm"
+  },
+  {
    "dealName": "Carvana Auto Receivables Trust 2026-P4",
    "series": [],
    "issuer": "Carvana",
@@ -3575,7 +3586,7 @@
    "tierGroup": "Prime",
    "cik": "1999550",
    "closeDate": "2026-11-23",
-   "amountM": 1534.96,
+   "amountM": 1535.0,
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1999550/000110465926130970/tm2629071d6_424b5.htm"
   },
   {
@@ -3586,7 +3597,7 @@
    "tierGroup": "Subprime",
    "cik": "2162931",
    "closeDate": "2026-12-10",
-   "amountM": 992.08,
+   "amountM": 885.8,
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2162931/000092963826004660/eart2026-5_424b5.htm"
   }
  ]
