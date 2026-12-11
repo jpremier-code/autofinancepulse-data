@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T11:00:22.186265-05:00",
- "coverage": "50 SEC-registered auto loan trusts",
+ "generatedAt": "2026-12-11T08:39:06.477277-05:00",
+ "coverage": "51 SEC-registered auto loan trusts",
  "tierMonthly": [
   {
    "month": "2026-01",
@@ -1165,8 +1165,8 @@
      "anlPct": 0.04,
      "cnlPct": 0.0,
      "origBal": 2483131904.21,
-     "accession": "0001193125-26-173812",
-     "url": "https://www.sec.gov/Archives/edgar/data/2100818/000119312526173812/na-ex99_1.htm",
+     "accession": "0001193125-26-188403",
+     "url": "https://www.sec.gov/Archives/edgar/data/2100818/000119312526188403/na-ex99_1.htm",
      "monthsOn": 1,
      "problems": null
     },
@@ -3577,6 +3577,17 @@
    "closeDate": "2026-11-23",
    "amountM": 1534.96,
    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1999550/000110465926130970/tm2629071d6_424b5.htm"
+  },
+  {
+   "dealName": "Exeter Automobile Receivables Trust 2026-5",
+   "series": [],
+   "issuer": "Exeter",
+   "tier": "Subprime",
+   "tierGroup": "Subprime",
+   "cik": "2162931",
+   "closeDate": "2026-12-10",
+   "amountM": 992.08,
+   "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2162931/000092963826004660/eart2026-5_424b5.htm"
   }
  ]
 }
