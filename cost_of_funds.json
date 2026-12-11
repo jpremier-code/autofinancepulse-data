@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-10T10:58:57.581073-05:00",
-  "coverage": "65 SEC-registered auto ABS deals with class detail",
+  "generatedAt": "2026-12-11T08:37:54.148747-05:00",
+  "coverage": "66 SEC-registered auto ABS deals with class detail",
   "benchmarks": {
     "DGS1": {
-      "date": "2026-12-08",
-      "value": 4.71
+      "date": "2026-12-09",
+      "value": 4.7
     },
     "DGS2": {
-      "date": "2026-12-08",
-      "value": 4.83
+      "date": "2026-12-09",
+      "value": 4.78
     },
     "DGS3": {
-      "date": "2026-12-08",
-      "value": 4.81
+      "date": "2026-12-09",
+      "value": 4.74
     },
     "SOFR": {
-      "date": "2026-12-09",
-      "value": 3.91
+      "date": "2026-12-10",
+      "value": 4.15
     }
   },
   "monthly": [
@@ -235,6 +235,15 @@
       "seniorSpreadBps": 54,
       "termSpreadBps": 60,
       "juniorSpreadBps": 166
+    },
+    {
+      "month": "2026-12",
+      "tier": "Subprime",
+      "deals": 1,
+      "volumeM": 992.1,
+      "seniorSpreadBps": 48,
+      "termSpreadBps": 72,
+      "juniorSpreadBps": 141
     }
   ],
   "deals": [
@@ -1796,6 +1805,30 @@
       "juniorSpreadBps": 166,
       "floatingMarginBps": null,
       "ust2": 4.76,
+      "sofr": 3.91
+    },
+    {
+      "date": "2026-12-10",
+      "pricingDate": "2026-12-08",
+      "issuer": "Exeter",
+      "dealName": "Exeter Automobile Receivables Trust 2026-5",
+      "tier": "Subprime",
+      "tierGroup": "Subprime",
+      "collateral": "Loan",
+      "amountM": 992.08,
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2162931/000092963826004660/eart2026-5_424b5.htm",
+      "seniorClass": "A-3",
+      "seniorCoupon": 5.31,
+      "seniorBenchmark": "2-yr UST",
+      "seniorBenchmarkYield": 4.83,
+      "seniorSpreadBps": 48,
+      "termCost": 5.555,
+      "termSpreadBps": 72,
+      "juniorClass": "D",
+      "juniorCoupon": 6.22,
+      "juniorSpreadBps": 141,
+      "floatingMarginBps": null,
+      "ust2": 4.83,
       "sofr": 3.91
     }
   ]
