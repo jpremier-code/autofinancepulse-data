@@ -7488,6 +7488,32 @@
     "retentionNote": null
   },
   {
+    "date": "2026-12-01",
+    "issuer": "Credit Acceptance",
+    "issuerFullName": "Credit Acceptance Corporation",
+    "dealName": null,
+    "amountM": 800,
+    "amountLabel": "$800M",
+    "tier": "Subprime",
+    "collateral": "Loan",
+    "offering": "144A / not registered",
+    "sourceName": "\"\"Credit Acceptance Auto Loan Trust\"\" - Google News",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVTFzSU1HQ1UtekZXU29mYkVfN2xZcWpwNzBGbjJHOUJXMVIyUnNtb1gxUS1sWEQxQWZOOUhYd2pnWlIxMEFlQk1Xd3NKcXNVdjY5Rjlpc3ZLOG5IVUpaMm1GYWpKaXFFVDRSZ1RHWU1CdTExWkNWLWdBbk9lR0d2SHRYM21YcVhKY2RMMHBMNVVIelBvR0JUdGxoeHFBaUN0T3JqQm01cXR4QUlpSjl2b1VDY3FzTnVxY1p2RlR3SzlIRTVTSk5vTWJDbUp4eFFfNXVrQWhFWQ?oc=5"
+  },
+  {
+    "date": "2026-12-08",
+    "issuer": "Figure (Agora Data loans)",
+    "issuerFullName": "Figure Technology Solutions",
+    "dealName": null,
+    "amountM": 192,
+    "amountLabel": "$192M",
+    "tier": "Subprime",
+    "collateral": "Loan",
+    "offering": "144A / not registered",
+    "sourceName": "\"auto ABS pricing million\" - Google News",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2Sll1UTM2UUVZODJyVUtpQ1FOMEM3Qi1hMFFGX3hQNExsODZKT2M5cThYY0dJZllaSVFYX2FVVUxOOGVfMlBzMFp1VGtvVG0tOU00Nw?oc=5"
+  },
+  {
     "date": "2026-12-10",
     "issuer": "Exeter",
     "issuerFullName": "Exeter Finance",
