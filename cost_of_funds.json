@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:22:50.243342-05:00",
+  "generatedAt": "2026-12-14T08:50:25.082341-05:00",
   "coverage": "71 SEC-registered auto ABS deals with class detail",
   "benchmarks": {
     "DGS1": {
@@ -15,8 +15,8 @@
       "value": 4.75
     },
     "SOFR": {
-      "date": "2026-12-10",
-      "value": 4.15
+      "date": "2026-12-11",
+      "value": 4.13
     }
   },
   "monthly": [
