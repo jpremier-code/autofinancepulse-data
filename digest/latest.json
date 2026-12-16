@@ -1,16 +1,265 @@
 {
-  "date": "Tuesday, December 15, 2026",
-  "generatedAt": "2026-12-15T10:13:36.195970-05:00",
-  "total_stories": 111,
+  "date": "Wednesday, December 16, 2026",
+  "generatedAt": "2026-12-16T11:51:26.469315-05:00",
+  "total_stories": 115,
   "stories": [
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "Independent Dealers Drag Cox Automotive Sentiment Index to Lowest Level Since 2020 - Cox Automotive Inc.",
-      "summary": "Independent Dealers Drag Cox Automotive Sentiment Index to Lowest Level Since 2020&nbsp;&nbsp;Cox Automotive Inc.",
-      "source": "Cox Automotive Inc.",
+      "title": "The Fund Exited Group 1 Automotive (GPI) Following Strategic Review - Yahoo Finance",
+      "summary": "The Fund Exited Group 1 Automotive (GPI) Following Strategic Review&nbsp;&nbsp;Yahoo Finance",
+      "source": "Yahoo Finance",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T16:27:49",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGRiMzc5N0w5LUpZeGlkZTR2MVVESTM1Nm9kdUtFVXU0U0lSeXlZdWNkSmNQcFhMSjgySHoyVTdKYnVKOWM1dkJTSUp1eTh6bzAyRnlGb01aS2pmUmFjX21USFhHMEI5dXBEVWlibGxvampRODJPbFMwTXdPeGZ3WENGeHl4VlI4d09aM1RjMFpDUlpTcHM1eDZkYw?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Ascent Dealer Services Publishes Dealer Guides on Spot Delivery, Risk-Based Pricing Notices and GAP Waivers - USA Today",
+      "summary": "Ascent Dealer Services Publishes Dealer Guides on Spot Delivery, Risk-Based Pricing Notices and GAP Waivers&nbsp;&nbsp;USA Today",
+      "source": "USA Today",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T16:24:52",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRXFYV042OEUtNVREWjBCY0d5YVJid1FvYnp6NTRHZXVjaldtMmt6SW5TZjg0OVYybWtUQVhlcGpwc3V5TmpoTEdDNU9MRXd0SUJLYmdmX2loV3V2VUx4S2JVbVBCYW9IT2ZLM3R3WFBfWTFLaExaTENKRklPZUVaa2cyQmFXeC1Pa1hTRy1lVWFnWmNlTlpOUHA3OFlDZDlvUTVkQ0tLN1NMelRScHNSbnJZeWRwbFp1M01EMGFOcllqQ2dlLUlaVXpwemRvWTNDZFdkLWhqLV8tU3YwZFY4Q3BncGEzWEdkYkVTaS1hRQ?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Used vehicles sell faster as volume falls, Dealer sentiment hits six-year low, Open Road Capital and Beyer navigate succession",
+      "summary": "Top Stories  Used vehicles selling faster as volume falls, AutoVision reports. Read More Dealer sentiment hits lowest level since 2020\nThe post Used vehicles sell faster as volume falls, Dealer sentiment hits six-year low, Open Road Capital and Beyer navigate succession appeared first on CBT News.",
+      "source": "CBT News",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T14:00:21",
+      "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-16-2026/",
+      "coverage": 1,
+      "also": [
+        {
+          "source": "CBT News",
+          "title": "How Open Road Capital and Beyer Automotive solved generational succession",
+          "link": "https://www.cbtnews.com/open-road-capital-succession/",
+          "published_iso": "2026-12-16T10:04:22"
+        }
+      ]
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Used cars carry driver data. Who must delete it?",
+      "summary": "Connected vehicles headed to auction often hold phone numbers, addresses and financial data. The industry is coalescing around seller responsibility — but policies remain inconsistent across dealerships and fleets.",
+      "source": "Automotive News",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T12:00:00",
+      "link": "https://www.autonews.com/technology/mobility/an-manheim-data-wipe-privacy-1216/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Dealer sentiment hits lowest level since 2020 as independent retailers struggle",
+      "summary": "On the Dash: The current-market index dropped five points to 36, its lowest since Q2 2020. Franchised dealers held at\nThe post Dealer sentiment hits lowest level since 2020 as independent retailers struggle appeared first on CBT News.",
+      "source": "CBT News",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T11:27:30",
+      "link": "https://www.cbtnews.com/dealer-sentiment-lowest-since-2020/",
+      "coverage": 2,
+      "also": [
+        {
+          "source": "Cox Automotive Inc.",
+          "title": "Independent Dealers Drag Cox Automotive Sentiment Index to Lowest Level Since 2020 - Cox Automotive Inc.",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3aFVpSHVZc3RLVGtkamtycFYxT0Y2LVRrWlgtcFp6RDVvY3A1Mm9tUVRkTVZDd3ZZcmxGdm10UmV1UGZJVzN3Y3BUQ0szRENDT0JUMHRja2g2dERyb0ZN?oc=5",
+          "published_iso": "2026-12-15T15:01:25"
+        },
+        {
+          "source": "Cox Automotive Inc.",
+          "title": "Cox Automotive Report: Auto Dealer Sentiment Tumbles in Q4 as Independent Dealers Struggle - Cox Automotive Inc.",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFFIY1dBWGdTOEc0WUV3anFEN0hRWmxpZ1N4UGVGcklmeHk4VTA4ekd0WTVJQmxQQXh4OGRhMXM0NzNUN3N6VnB3eGpPLWdZNEV1djRiWXdJTHdmemdFbjlhalBZNUQwdkZyS0dnSTZqSFJWeUw4eUlQZVVZZGtaSFNwQ2c2SjdoQWo4LW9rNlRXcXlJUE5wMEdqRjhpZWVBaDhMZHM3cHNlMmdMWEhiU2pnT1EzOTlqR3g5OGJoUzVPRnZsS2V3eFh5Ykg?oc=5",
+          "published_iso": "2026-12-15T21:50:35"
+        }
+      ]
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Honk if you’re still waiting on a paper title: Meet Digital Title Vault",
+      "summary": "A vehicle is ready to sell. A buyer is ready to purchase. The dealership has an opportunity to move inventory,\nThe post Honk if you&#8217;re still waiting on a paper title: Meet Digital Title Vault appeared first on CBT News.",
+      "source": "CBT News",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T09:59:08",
+      "link": "https://www.cbtnews.com/digital-title-vault/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Stellantis output cuts deepen investor doubts over U.S. recovery",
+      "summary": "Stellantis' plan to idle nine plants has investors, dealers and the UAW questioning whether CEO Antonio Filosa can fix a U.S. business weighed down by unsold inventory.",
+      "source": "Automotive News",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T08:05:38",
+      "link": "https://www.autonews.com/stellantis/ane-stellantis-production-cuts-us-turnaround-inventory-1216/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Dealerships Are 'Terrified' Direct Sales Might Be The Future - InsideEVs",
+      "summary": "Dealerships Are 'Terrified' Direct Sales Might Be The Future&nbsp;&nbsp;InsideEVs",
+      "source": "InsideEVs",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T06:59:45",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MUnVzN1lRNUJUeG1qaUxiYWJrNGVueVNVMFQ5TTFvWWJiOWVxbHlUakpsUTRzanloU0JUYTNfY0lacno0UHFILWM1N3BfOUp3LVhIelJyVVI1YlpPUlBGN3lwaTgzRVNxaGpPcmZzU0gxMzNWb1NVTzc5NTU?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Campervan dealership expands headquarters to accelerate growth - Insider Media Ltd",
+      "summary": "Campervan dealership expands headquarters to accelerate growth&nbsp;&nbsp;Insider Media Ltd",
+      "source": "Insider Media Ltd",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T06:00:34",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDVNemlmbU9fSTR4eXVJRTlWM3owdUdlYmp6aWE4QnE3bVczTUQ4VVJfd3AzYUx1aU94aGtQUFlHVG5zMVNwWlQ3emFudVJFRWZKUmJRaWp4azhhVTZNTDF4eENONnZwVXk2ZTktWFBBd1YyTUhxV01vSUZVTG5sUkdkNzZtVXhxNTVQejExcHoxelpqaTZVcllHbTZ2eFRFcWoweU9OQ3I?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Penske Automotive Group, Inc. Reports Temporary Suspension of Trading Under Employee Benefit Plans and Resulting Director and Executive Officer Trading Blackout - Nasdaq",
+      "summary": "Penske Automotive Group, Inc. Reports Temporary Suspension of Trading Under Employee Benefit Plans and Resulting Director and Executive Officer Trading Blackout&nbsp;&nbsp;Nasdaq",
+      "source": "Nasdaq",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T03:58:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQVdZeDQ3ZDRVZzVWb0NxeDdmeWREanRvMF9aYzNtSlBFNVNobW1VTTNnM29SVE9pSWdjN05FOURCR1l6S3FaejBnamEwM0g5RXlRdWNrYzQ5V20tcVVpQVVVM2FPRG5aNmtzSEswQ1EyWmdLYVF6S21DU19MMUJubTk5LVFPTnZ2WUgtanBwZzdqYWxDakRyNTVfMWw0OUJrZW5wbnlPLXBBQXkwU0JEVFh1TFdkUUExZXE4?oc=5",
+      "coverage": 3,
+      "also": [
+        {
+          "source": "Investing.com Australia",
+          "title": "Penske Automotive Group discloses temporary blackout on employee plans By Investing.com - Investing.com Australia",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeER1LXpObWRwaVl4N0YxX0NvcW1jem9iXy14TjRuRjQ5UWxzZVB6ZmltV2dRdXBnejNkcVBRV0cxWTF4WDJIT3RHN2hpQTI2elVkdksycW5fZWZLOUNLTGdxVDU3T1VHT2hYT256eGV2R3gyLS1EWF8yd3RyMFhhVWRpUmtXWHlieEtzU0N2TDgyd2twZEg1MlM0T1dMRXBMbzhqQzZOUFcxb1dBb2VrdTRQN2dXTzFOOHJ0VmZQTFgzUjlSbC12T1Fubw?oc=5",
+          "published_iso": "2026-12-15T22:31:32"
+        },
+        {
+          "source": "TradingView",
+          "title": "Penske Automotive Group - Special Trading Blackout Ended On Dec 15, 2026 - SEC Filing - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc0tqZHMxX0RWMGl3Z0N1LTlJS19JWGFxbVF5NTlhdXdvOW5hSFVxUEJHb2RVc0hPcVJhb1k3eGprS1F1SzhLeXFLOENyMnlTZnpxN0hDNk1yMWNDZVJKUEV2WnloRWVDbEhHdnhVYkxaZEQtN0FJbE5lVlNxRXIyMjJBOGRtaE5SWVByM0xEMlVNU1FyVzQ5b1AtUzVFOTMyTjZaZTZ4c0FCdXhQU0wzRWpnb1FyYjV4RHM1R0JUU0pxMUd0T21ObHRrRTBadEpqTVlEWGRmOUsyTHNWTXJFNjRxdkQ?oc=5",
+          "published_iso": "2026-12-15T23:09:06"
+        }
+      ]
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Speed up delivery time with Porter, Auto AI’s Uber-style app",
+      "summary": "When a customer is ready to leave the service lane, the car needs to reach the door quickly. Dealers that\nThe post Speed up delivery time with Porter, Auto AI&#8217;s Uber-style app appeared first on CBT News.",
+      "source": "CBT News",
       "published": "Tue, 15 Dec 2026",
-      "published_iso": "2026-12-15T15:01:40",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3aFVpSHVZc3RLVGtkamtycFYxT0Y2LVRrWlgtcFp6RDVvY3A1Mm9tUVRkTVZDd3ZZcmxGdm10UmV1UGZJVzN3Y3BUQ0szRENDT0JUMHRja2g2dERyb0ZN?oc=5",
+      "published_iso": "2026-12-15T19:57:19",
+      "link": "https://www.cbtnews.com/auto-ai-porter-app/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Group 1 Automotive names VP of AI and enterprise technology By Investing.com - Investing.com Canada",
+      "summary": "Group 1 Automotive names VP of AI and enterprise technology By Investing.com&nbsp;&nbsp;Investing.com Canada",
+      "source": "Investing.com Canada",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T19:21:42",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV2EzUXJoMEFmT3Qxb2FSX3ZmMGFGdDJBa0ZJbml1NGExb0FrV0FCeGNrNkc4aUdjTjZnU2RoeWFaOUdBU1J5RHNmZm0wWlBNcjg5T3hENEZ4czZpeThBZXlkaTBOOVFfN0xuaTlma2ItRjlQZUlQX3dNTzJjNEZwQmsxSnZuQ29MUHBwQXh2QlBkaV9WTF9BRlhFUGhuVVZiX3pOcno3VWFOZzRUM2MwdUNWNnFaS0ZtNUZaWQ?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Group 1 Automotive names VP of AI and enterprise technology - Investing.com",
+      "summary": "Group 1 Automotive names VP of AI and enterprise technology&nbsp;&nbsp;Investing.com",
+      "source": "Investing.com",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T18:25:40",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOVlFa3JMQ1pmZ3lPSTU0QmRnRHFyYVZLRkR0emJBeGU4NVhJMldTdmFPNjR5VldJYm56bmtyX056eHhISmNyRlRmb01oQnJqck9aYnpPeTRieEV6MnotMUJpYkRXMjNxbkZibVRxQ01UNkg4RkR2N0JraXhIVm1iMGZJa3c3Si1fM0hibUVXdXR6ZklpRjJEWFJFNllkdkp4bHRwVXMwT3hqeGVWcmI2ZWNRZkpXVjA?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Group 1 Automotive Appoints Mike Pandher as Vice President, AI and Enterprise Technology - STLtoday.com",
+      "summary": "Group 1 Automotive Appoints Mike Pandher as Vice President, AI and Enterprise Technology&nbsp;&nbsp;STLtoday.com",
+      "source": "STLtoday.com",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T18:11:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjdxbDlrV29MSnYzUUNtTDBidGsxc1VCSlJuenctWWJQczhHVUlHRlE1bVp2MFdpYlA3ZVgxY0wwdDd2RWJCcFhtaV9SbmtYcy1XUzFYOUoxcjk5Q3BxeFNKYk9Ba2V6WnlkNkNDZ1VrYWFVaWVsWURJRDQ1ZGdIU2VJRTNBclpoeGNlamhGaHY3NURuY0FydEJ0X0pkUWM3SG9WQjZHTUk?oc=5",
+      "coverage": 1,
+      "also": [
+        {
+          "source": "PR Newswire",
+          "title": "Group 1 Automotive Appoints Mike Pandher as Vice President, AI and Enterprise Technology - PR Newswire",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ0VXMWY0VjNWNE5Ld2cyOEF1VFpEM3FZTTdMc2VjWEtkZVR5b1o2eGxhemdSUHNieFM3a2VZVjA2ZWstSjJPbVNZcTl3VVhIc0tWYWVBZTV4cV9neExEQnE1aHFWN0dSTEZMMkpjV042UHpqdWd2aS0xQno1dnpOM2t2eklkVnRoZjhuajZYa0QtcUVxLUpUWUVMdzlHMVYzY180TDBrcExoTHJOeVc2ZDlTaUFJdGZkbEptRWlNdjBNVDZ0QTJUeFlYY0tpZ3VnaFNBVE12TVBxLWs?oc=5",
+          "published_iso": "2026-12-15T18:11:00"
+        }
+      ]
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Group 1 Automotive (GPI) Appoints VP to Lead AI and Enterprise Technology - TradingView",
+      "summary": "Group 1 Automotive (GPI) Appoints VP to Lead AI and Enterprise Technology&nbsp;&nbsp;TradingView",
+      "source": "TradingView",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T18:11:00",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV0Z0S0d5enJNcmt2WW9BMHdUQlpobm5hNUk5OE53RzdLcTdXSVVpLWozcll2Z3oxRFdDY0NWU25GRTd2R0dzRjE4THlYSThWcDZHNWp6YVozSnUzaEdPYTlPM3dFTkFKRTRlbjdfbnVNMDU5cnNFbzlJVEMwSjg0Tld5OVVtSzRNU1J3VHdtdm0tMlEyM1JSYzdtWU01Y2VWTS1QYjIyTFJwXzB3R1hVUEFVRGFRbVFsZHJIV3l0NjdnNjY1VDNoc0hCZnEzZw?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Average Used Car Price Up 4% Year-Over-Year in November - Kelley Blue Book",
+      "summary": "Average Used Car Price Up 4% Year-Over-Year in November&nbsp;&nbsp;Kelley Blue Book",
+      "source": "Kelley Blue Book",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T17:59:10",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRF8yVlhRYzZNaUNDR2ZxdUJIN3YtX3JhaFJCeW9mVkUyNFluMV9GdVEtWE80ZFkyWUFJTVRuTjd2Rks1VGZ6aWRXMm5tRUoyOVM1Z0tsR3Ffbkp5b0lQUXVtbE1JWWpjRkwyWlpPNURPaHE5T3l2Mk52VE5xd3RWcHpwUzVmOXlKYmxETg?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "GM taps Sterling Anderson as president; Del Grande CEO talks Silicon Valley talent",
+      "summary": "GM shakes up its leadership team. Stellantis schedules downtime at all North American assembly plants. Plus, Del Grande Dealer Group CEO Jeremy Beaver talks competing with Silicon Valley for talent.",
+      "source": "Automotive News",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T17:26:09",
+      "link": "https://www.autonews.com/podcasts/daily-drive/an-daily-drive-gm-sterling-anderson-president-1215/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Fair warranty reimbursement starts with accountability",
+      "summary": "Dealers need automakers willing to negotiate and pay fairly, the writer says.",
+      "source": "Automotive News",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T15:35:05",
+      "link": "https://www.autonews.com/opinion/letters/an-letter-sewell-1215/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "COMMENTARY: Did your cars pay you back? Let’s run some numbers",
+      "summary": "Every BHPH owner knows what he has in a car the day it rolls: what he paid, plus recon. What the car brings back after that is harder to see. The money can scatter. Payments may sit in one report. Anything recovered when a car came back may sit in another. Shop bills after the [&#8230;]\nThe post COMMENTARY: Did your cars pay you back? Let’s run some numbers appeared first on Auto Remarketing.",
+      "source": "Auto Remarketing",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T15:29:34",
+      "link": "https://www.autoremarketing.com/bhph/commentary-did-your-cars-pay-you-back-lets-run-some-numbers/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Buckeye Risk Services hires two more professionals focused on business development and marketing",
+      "summary": "Through hires meant to expand its reach, deliver innovative solutions and build upon its longstanding commitment to helping dealers and finance companies manage risk, improve cash flow, and increase profitability, Buckeye Risk Services welcomed two experienced professionals on Tuesday. The newest additions to the provider of reinsurable products and risk management solutions for dealers and [&#823...",
+      "source": "Auto Remarketing",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T15:22:03",
+      "link": "https://www.autoremarketing.com/bhph/buckeye-risk-services-hires-two-more-professionals-focused-on-business-development-and-marketing/",
       "coverage": 1,
       "also": []
     },
@@ -31,28 +280,10 @@
       "summary": "Zero to 500 in Ten Months: AutoTrust Gives Franchise Dealers Big-Group Economics Without Selling&nbsp;&nbsp;StreetInsider",
       "source": "StreetInsider",
       "published": "Tue, 15 Dec 2026",
-      "published_iso": "2026-12-15T14:04:16",
+      "published_iso": "2026-12-15T14:03:38",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNFk3YlU0MlQ4QUNZWUM1S2YybkJfQmZ5cDVrMzktcldEaFctQ3NCdVdOVnhUYi1vRWMxbGlFSy14emxPRUJ1QmFQXzVfU0M0d3Myc1pqcW1JQ0RJU2M5SVM3bEZvRjRSTUpjWmg5d3dnX0tqWnFsYUlMa2tLeE5EamhsRVFQcHJMTHlISWFEQWlxMUNhM3ZjazdnNWxzbHNqSjVheS01QVJleFY5UHBUTXhta0p1aVB2bkJHV2pVWWZaMlBER3Q2dnB4V0x5UkdRamxFZ0RlN0ZmWXVhQnZ4eXJ6Tm5xN2tB?oc=5",
       "coverage": 1,
       "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "NIADA flags FTC enforcement risks, Stellantis pauses production, Overlooked F&I opportunities",
-      "summary": "Top Stories  NIADA warns dealers FTC enforcement could bring fines and restitution. Read More Stellantis to halt production at 9 plants\nThe post NIADA flags FTC enforcement risks, Stellantis pauses production, Overlooked F&#038;I opportunities appeared first on CBT News.",
-      "source": "CBT News",
-      "published": "Tue, 15 Dec 2026",
-      "published_iso": "2026-12-15T14:00:48",
-      "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-15-2026/",
-      "coverage": 1,
-      "also": [
-        {
-          "source": "CBT News",
-          "title": "NIADA warns dealers FTC enforcement could bring fines and restitution",
-          "link": "https://www.cbtnews.com/niada-warns-dealers-ftc-enforcement/",
-          "published_iso": "2026-12-15T12:12:28"
-        }
-      ]
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
@@ -67,67 +298,34 @@
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "‘Speakerphone Bandit’ steals from Honda dealership while giving live play-by-play over phone",
-      "summary": "Saccucci Honda posted video on Facebook of a man crawling around the floor inside the store while casually chatting on a phone about his illegal activities and downing a canned energy drink.",
-      "source": "Automotive News",
-      "published": "Tue, 15 Dec 2026",
-      "published_iso": "2026-12-15T11:00:01",
-      "link": "https://www.autonews.com/retail/an-honda-dealership-speakerphone-bandit-1215/",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "‘Retail on the Record’: Mac Haik Automotive CEO Josh Potts talks about building a culture, retaining staff, leadership",
-      "summary": "Mac Haik Auto Group CEO Josh Potts discusses the group's buy-sell strategy and how he leads on the Dec. 15 episode of \"Retail on the Record.\"",
-      "source": "Automotive News",
-      "published": "Tue, 15 Dec 2026",
-      "published_iso": "2026-12-15T11:00:01",
-      "link": "https://www.autonews.com/retail/retail-on-the-record/an-rotr-josh-potts-1215/",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Are dealers overlooking one of the most profitable F&I products?",
-      "summary": "Paint and fabric protection can give dealerships another source of F&#38;I gross while offering customers value from the day they\nThe post Are dealers overlooking one of the most profitable F&#038;I products?  appeared first on CBT News.",
+      "title": "NIADA warns dealers FTC enforcement could bring fines and restitution - CBT News",
+      "summary": "NIADA warns dealers FTC enforcement could bring fines and restitution&nbsp;&nbsp;CBT News",
       "source": "CBT News",
       "published": "Tue, 15 Dec 2026",
-      "published_iso": "2026-12-15T10:04:29",
-      "link": "https://www.cbtnews.com/fi-product/",
+      "published_iso": "2026-12-15T12:12:28",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mX00yUXkxOVJRM3dFdkpfUS1XZ2t5ZVdVNzlYWGE0M18xQk9yYmUzQ1ExckRVNjNDdmRNUkQwZjMzSzBPSUlnTlE3djdxendnYUE2NkxJR0NEWGhweW1WclQwTGt4VUczeWlBZg?oc=5",
       "coverage": 1,
       "also": []
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "Your deal jacket may be digital. That doesn’t mean your process is",
-      "summary": "For years, the deal jacket was exactly what it sounded like: a folder. It followed the transaction through the dealership,\nThe post Your deal jacket may be digital. That doesn&#8217;t mean your process is appeared first on CBT News.",
-      "source": "CBT News",
+      "title": "Battery Health Is the New Mileage: What Independent Dealers Need to Know About Used EVs – Dashboard by NIADA - National Independent Automobile Dealers Association",
+      "summary": "Battery Health Is the New Mileage: What Independent Dealers Need to Know About Used EVs – Dashboard by NIADA&nbsp;&nbsp;National Independent Automobile Dealers Association",
+      "source": "National Independent Automobile Dealers Association",
       "published": "Tue, 15 Dec 2026",
-      "published_iso": "2026-12-15T09:59:15",
-      "link": "https://www.cbtnews.com/your-deal-jacket-may-be-digital/",
+      "published_iso": "2026-12-15T08:00:00",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZXlvdmFSZWJWN3BocGtoNGYtMzFzMHhqQl9TTllGdXFHeVFBU2VWcFdxUFNXVTNEaTlFRTdiZHRZRTEweE90elBwa3lIYjdyUDJIdkxCazBRSjVNdlhHblRRZTlYZnM4NGNqcjVsZmNESXFsOHh4X19DSklzcWN6Q3RtZUhYZER0T0ZtR1NtVXlRdWtUTC00bl8yUUJNdFBvMElBZ1BoRXhqbTV5bW9UT2VsbllvUQ?oc=5",
       "coverage": 1,
       "also": []
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "U.S. used vehicle registrations, Oct. & YTD 2026",
-      "summary": "Unit registrations of used cars and light trucks by make and automaker in the U.S. listed alphabetically for the current and previous year periods.",
-      "source": "Automotive News",
+      "title": "Jeep and Ram Shutting Down Factories Across North America as Dealers Drown in Inventory - Autoblog",
+      "summary": "Jeep and Ram Shutting Down Factories Across North America as Dealers Drown in Inventory&nbsp;&nbsp;Autoblog",
+      "source": "Autoblog",
       "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T23:46:23",
-      "link": "https://www.autonews.com/data-center/sales-data/an-us-used-vehicle-registrations-oct-ytd-2026/",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "U.S. new vehicle registrations, Oct. & YTD 2026",
-      "summary": "Unit registrations of new cars and light trucks by nameplate in the U.S. listed alphabetically by brand and automaker for the current and previous year periods",
-      "source": "Automotive News",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T23:40:04",
-      "link": "https://www.autonews.com/data-center/sales-data/an-us-new-vehicle-registrations-oct-ytd-2026/",
+      "published_iso": "2026-12-14T21:46:14",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQzNOWEQtRVBTWDZ5T1ZUVUlPSzI1bVNuckxoZWI2cVFacG1abVAwWjJma2tvVGJqTktKeFVwU21lTHlhYXBpdF9MUTdRR09zOVU5RFpOaE5PUW9wR2Z1a0lVc0g5OGhtZnNfWTBZQmhYNi1UQzltRU5nVWRXSXREelNqa2xZTEx1MG5wcnBMSXpzcC1zemptREVldmwzVEN0Y3VUVUNlRUtlUDFLYk9mWmxnSlpidw?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -139,28 +337,6 @@
       "published": "Mon, 14 Dec 2026",
       "published_iso": "2026-12-14T20:30:39",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnhYaHRjWVN6THdXZUJhMXpIeThLdG5FamFrZXRVTnlmWW1YaWNpMGlhUjM1NzhNY0R1c2R6cTFGUHdhRGJaN3FLaUNUcFRHekFtSnVUWVduQ0UwNVVGUTlJd3ZBQXc4QmROd1RrTHNOQVJIbE56U2ttYi04bU12QlFfSEdlNGJ4QTJMYVl5NWRfb3I5WURQb0lWS0lleE55cFVqcERnbzdEdHNPaU9PSTVjM2Y2WXBaS2VsNDQxOGNjZw?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Why dealers should stop delegating AI adoption",
-      "summary": "As dealerships explore new ways to use artificial intelligence, employees may be wondering what the technology means for their jobs.\nThe post Why dealers should stop delegating AI adoption  appeared first on CBT News.",
-      "source": "CBT News",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T19:14:39",
-      "link": "https://www.cbtnews.com/why-dealers-should-stop-delegating-ai-adoption/",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "The first AI move dealers should make before the new year",
-      "summary": "AI is moving fast, and plenty of dealers aren&#8217;t sure where to start as they map out their 2027 plans. On\nThe post The first AI move dealers should make before the new year appeared first on CBT News.",
-      "source": "CBT News",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T19:13:29",
-      "link": "https://www.cbtnews.com/the-ai-step-dealers-should-take/",
       "coverage": 1,
       "also": []
     },
@@ -188,17 +364,6 @@
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "Sen. Moreno urges dealers to advocate for the Connected Vehicle Security Act",
-      "summary": "The debate over Chinese connected vehicles is becoming an increasingly important issue for the automotive industry, with national security, manufacturing\nThe post Sen. Moreno urges dealers to advocate for the Connected Vehicle Security Act appeared first on CBT News.",
-      "source": "CBT News",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T18:05:13",
-      "link": "https://www.cbtnews.com/sen-moreno-connected-vehicle-security-act/",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
       "title": "PCMI boosts platform with AI for F&I data conversion",
       "summary": "After reinforcing its executive team multiple times, PCMI rolled out an enhancement to its platform last week. The provider of cloud-based F&#38;I administration software announced new AI-powered data conversion technology for its PCRS platform. PCMI highlighted the new approach shortens data conversion — which traditionally takes three to six months — to a targeted 30 [&#8230;]\nThe post PCMI boos...",
       "source": "SubPrime News Archive | Auto Remarketing",
@@ -216,28 +381,6 @@
       "published": "Mon, 14 Dec 2026",
       "published_iso": "2026-12-14T12:18:57",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZS1NLXlBQnA5bmVoWGpWNlhUXzQ4Y05HMFM2ckM5empIbTlSc1VMYjEzajV2QlhfMWJZNHVocC10dENqOW51YkFZT0J0OVk0ZW9PN2JvdDdqc0I5OTM3ZWRrT1lsNlN3cmhmSDZ2eFVGRmZXanNxWGZaU1dqbUNqa3puTWl2aWkzUEw5aDlCdjIzTEpQSnVTaHBFUlFDUjF5?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Teslas And Hybrids Were Some Of The Fastest-Selling Used Cars In March - InsideEVs",
-      "summary": "Teslas And Hybrids Were Some Of The Fastest-Selling Used Cars In March&nbsp;&nbsp;InsideEVs",
-      "source": "InsideEVs",
-      "published": "Sun, 13 Dec 2026",
-      "published_iso": "2026-12-13T20:22:27",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMXJXU0ZBaFViQzgwLXp4N255VXF0cXl2M2ctLWxCaVhGeHIyTjFvSVEwWXJDcWxtcUpiWk5qSWVjX3dqYm41akFuTmZRSmpWLXJGbTk0VkVTUzRJLU14T2Qya3hybDVvQTJWZXg5UU45clRZV2dzYmtUaTktRXROcA?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Dealerships Are 'Terrified' Direct Sales Might Be The Future - InsideEVs",
-      "summary": "Dealerships Are 'Terrified' Direct Sales Might Be The Future&nbsp;&nbsp;InsideEVs",
-      "source": "InsideEVs",
-      "published": "Sun, 13 Dec 2026",
-      "published_iso": "2026-12-13T13:33:40",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MUnVzN1lRNUJUeG1qaUxiYWJrNGVueVNVMFQ5TTFvWWJiOWVxbHlUakpsUTRzanloU0JUYTNfY0lacno0UHFILWM1N3BfOUp3LVhIelJyVVI1YlpPUlBGN3lwaTgzRVNxaGpPcmZzU0gxMzNWb1NVTzc5NTU?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -272,178 +415,23 @@
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "Manheim, Used-Car Auction Giant, Says Land and Scale Will Blunt Carvana - The Eastern Herald",
-      "summary": "Manheim, Used-Car Auction Giant, Says Land and Scale Will Blunt Carvana&nbsp;&nbsp;The Eastern Herald",
-      "source": "The Eastern Herald",
-      "published": "Sat, 12 Dec 2026",
-      "published_iso": "2026-12-12T17:27:51",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWlDYm0xRGNQbEFnSHdZcjVrZFVsTE9DdjdZQXgyLWxVX3ZkanFBbzFBQTY1TldDeXJ3VW1EV1FqZGp3TzJ4cE9heU9OMjJkcktNRWZfc0J0NWtEQ0pfbEZ1NkhrU2VERWNtQkxDVVlxVWt1R3pEZmZsejl5OWJCazZJSEdfbkVvcVFIa1VOMzVYWEhW?oc=5",
-      "coverage": 5,
-      "also": [
-        {
-          "source": "CNBC",
-          "title": "Why the largest used car auction in the U.S. isn't worried about Carvana - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mQlBKMFp1ZldQOWxSVjh3eWdENEZEejdjczh1NkhJMGRWZVZNc2pDdXlYS0lWMXBLN2hIUGFYMEl3MTJEajVqMm1GSVhmZUEyWWxILTFiakxaTmN4T1pRVVhFYlhMZ0pMN0VLMTJUTE9CdnRDcHFkRWh30gF_QVVfeXFMTlRiRXhqUnNDNWV2RldBS3F2WnkwejJmRi1kQXR5bzBzRGxnNGt6V3ZLZHE4LWFxRWpSNDlyYVd1Y09pZEowdF9haGhRRDF2Sml1WTVrTlFJYlNQVGF4WFpkRGJ2dVo2S1k4RjZjTldlU1ZxbUtqUFJrd19xZDhIUQ?oc=5",
-          "published_iso": "2026-12-12T12:00:01"
-        },
-        {
-          "source": "cwibc.co.id",
-          "title": "Manheim Defends Its Lead in the U.S. Used Car Auction Market - cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WU3RCLUo0Qm4ySmhpYS1VWjlJUGRuR1dhakNDT19KNnl4Z1lwS2owcE1qdnFMakVmOGMyS3lWLTNYZnR0UWZKTFZuLTV4YUtSWU5OakhnY3ZCd3h4RFJKNHVmVmk?oc=5",
-          "published_iso": "2026-12-12T13:05:00"
-        },
-        {
-          "source": "bsinews.id",
-          "title": "Manheim Defends Its Used Car Auction Business Against Digital Rivals - bsinews.id",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ibTV4T056Vi0wbVpvUzhwSHlVdy1aNWlhYkxLV3pCc2NXRml5LUNVVVExbmoxTEdrV1Fhbi1reVFOVm1wVV90Ui1ueFJJZHRiV2pGdjN2bTNBWEpWV2I5S1Jka1U?oc=5",
-          "published_iso": "2026-12-12T13:56:30"
-        },
-        {
-          "source": "azat.tv",
-          "title": "Why the Biggest U.S. Used Car Auction Isn’t Fazed by Carvana - azat.tv",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Uak14cHlxbUo4NFJpZjh5a0JORVZ1TUo2bXhYZzg1T2VPS2l4WGJZVWRaWDltMlJLZ3B2Mlpndnc4Q1VSSU5TZk5zdTdqLUEyRlMtclZmcDJoYVc1bmEwMUREVGFNbXpRU1pQc0JB?oc=5",
-          "published_iso": "2026-12-12T19:15:00"
-        }
-      ]
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "FTC to refund $19.6 million to Leader Automotive Group customers + Lithia Motors sells last U.S. Ferrari dealership - Car Dealership Guy News",
-      "summary": "FTC to refund $19.6 million to Leader Automotive Group customers + Lithia Motors sells last U.S. Ferrari dealership&nbsp;&nbsp;Car Dealership Guy News",
-      "source": "Car Dealership Guy News",
-      "published": "Sat, 12 Dec 2026",
-      "published_iso": "2026-12-12T11:19:21",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaXhKX08zcXZDU1FJQTlqN1liaXczdmREZnpJelI4d2VXS3A3OC1ENEFwbDlxUVJIYVdiVHI4enRpUzVKODNUcUJfdUx3OXAzNV9HUHZMaGpaWFZnTEZScS05Yk9WMWF3RjRmeTNWUTVfeGwtbHh3cTloS1hfbUZXalktcGl4dEtkb2NBWXVkRkJmOUR5LVNtdUlhNEFhT0djVG96MTlkY19QWHkybFEyZ0tMZHpmUFUtMmtNcG56cG5wX0lSZVJUaFlWZGJZdw?oc=5",
-      "coverage": 2,
-      "also": [
-        {
-          "source": "NewsBreak: Local News & Alerts",
-          "title": "Lithia Motors Sells Its Last U.S. Ferrari Dealership to ZT Automotive Collection - NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRHRmUF9ieDVHeTcxZFA4QU5lZVJVVDFxdk5hSG4xYWE2ZDg3UHY3ZEQzRzhSaUhiWlk2bmFTRmZxNnA4dmZoUnViQjJrRks2VjVZSnNUZ0N0OEFnaHJjOFNrYi1uTmUxOG0tVDMzLXgzR1FyWkV5T1oyQXZIZWMtNDdzTGtJcFM4aVlSa2dUWGdaeUM1MUVrRnlRV0RITWxndGpWLXo4TE9tQy1RNjNnRWhNcG1pOTNQM01mcEcxWHpXc3pxSU1xeDQzc3owSDZfWm9rRFZn?oc=5",
-          "published_iso": "2026-12-14T22:15:52"
-        }
-      ]
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Lithia Motors Agrees to Pay Nearly $4.2 Million in Oregon Dealership Pricing Settlement - NewsBreak: Local News & Alerts",
-      "summary": "Lithia Motors Agrees to Pay Nearly $4.2 Million in Oregon Dealership Pricing Settlement&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "title": "Used Car Dealer Who Sells Only Cars Under $5,000 Charges No Doc Fee, Refuses To Sell Extended Warranties And Even Teaches Buyers Exactly How To Haggle Him Down - NewsBreak: Local News & Alerts",
+      "summary": "Used Car Dealer Who Sells Only Cars Under $5,000 Charges No Doc Fee, Refuses To Sell Extended Warranties And Even Teaches Buyers Exactly How To Haggle Him Down&nbsp;&nbsp;NewsBreak: Local News & Alerts",
       "source": "NewsBreak: Local News & Alerts",
-      "published": "Fri, 11 Dec 2026",
-      "published_iso": "2026-12-11T23:28:51",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN19FMkd1SGE0VmlFZTBNTy03bHFta0U3WHZzRzNHMFRtUEE1MkF1enJGa1hEQUxPdHl4b3BYWEo5NHRLOU9ES1RnX2RaODRfeXp2bGw1R1V6ODBCV0dQQnRtb1h2bmFXenlCaEZtY0dnZmV5VGVIWDNtM0Y0MmJ5TXFZX29YRTB1OThaVHJub1RjOE1lN0prdWFob1luZ1lHM1pvelNkRGVLbDdFcWkwajZqMWxlVzZjUE51YTQzTFpoNlVkWkwzcHVkZnRfa05IZjJvQ202X19vTWNmcWtj?oc=5",
-      "coverage": 3,
-      "also": [
-        {
-          "source": "Road & Track",
-          "title": "America’s Largest Car Dealership Group Agrees to Pay $4.2 Million Over Alleged Hidden Markups - Road & Track",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMnRaQkstYUhpZXo4OWNyMWpGbS12NUMyMlFrNFZDLWpEVTNPZjlrSTRlZ0dEN0lPYkRYeU5kMlBPZFpaX1U4VkJhNldTUi10dWpEMmM4SWdBalNhUTlsVGNLT3lmOENsUVZpcVRBZFJrQm5WYVM3ODl3SXg3RjBYZEE3MnRRbl8taWVNLVpzb1J2UVpKZ0x5bjhPY3V6WjlULWpSemJoSk1BclNMWkEyWWlxWmtHSVFNOEhKdWpxWnJoTE9zUEN1N0VjUTZIZVU?oc=5",
-          "published_iso": "2026-12-09T15:48:00"
-        },
-        {
-          "source": "Car Dealership Guy News",
-          "title": "Lithia Motors will pay $4.2 million in Oregon settlement over price markups - Car Dealership Guy News",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORVBYYnN4eXZzZkZ0dUFPSDlxWFNjMFlMTWUwY2pZR1BWY0hJRk1mQXhpODlKbkZXVUxLRkdMWUJ5YXpVS2dOamhkV2I4XzU5TjV6VTljRTFyQm81N25GOWg0TVJ4amdFYTVVMmtNME4tdkY5MnlXSUh1ZG9QczJNRVZvZXBrZnE1amJPdHVMbjNWR2M4bzRxYUxsODVWWVdpZFJVQXg3cFNhaEE?oc=5",
-          "published_iso": "2026-12-14T08:11:04"
-        }
-      ]
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Kia expects record CPO sales as used-EV demand grows - Auto Finance News",
-      "summary": "Kia expects record CPO sales as used-EV demand grows&nbsp;&nbsp;Auto Finance News",
-      "source": "Auto Finance News",
-      "published": "Fri, 11 Dec 2026",
-      "published_iso": "2026-12-11T21:48:23",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakRMNnQtc2xGZEQtZjFmVmRVZEJyd2xDX01Obl9RdEU2bmIyNERmN2FCRnJXUkc2a0VBYlJtZkw0UURsMzFwZFFoNnZncHkyQ1JyUTFxOUs2UVhKT3RIeW1RVmRXNzR0UWxxY1BwT1dSbDhIT1NQbWs4U1BmZ2N4cUhFQTctSWNDTVNnenBMbXp6c1BpUU94bE9xdi1kVk1PbkR6aVkyMFhPYkh4OUhrbHhrOEI?oc=5",
+      "published": "Sat, 12 Dec 2026",
+      "published_iso": "2026-12-12T20:11:44",
+      "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOVkthSmxKVG1scW1ZOUh6TlZscHozZU9YeUVORmpFVE4tZzdjeXNsX2pVM2VfNFA4OGw2SnpVX2pMblVWaGJ3c19wbERmYmQ4ZS1XUW1rQWdHNmRsekVNaU1OLVNkb1dWWUN1cUpHaF9aaHEzaUZFYVFWT01nMnlVTFo3Y3l0LVowaEh1eXVnbENBX3lXMFJ4UkpyWURzN01nNU1oeXRDamNmekRjWXhKQmpyN2VGY0JzWTVOcmZkUGVKZ0hnSDdlVW5CZFZRVXc5b1JqYzdhejI1Y0pNcEJmUkNLLXdZS09pd0txYUNlLUkwSVBtdzZfV3RyZnc4T1VBOHltNFR0d1lNcUpOZ1JiamU4dlp0RWtSUF9JZVN0eHJPbHYwRzlBc3YwZG9SallieGtfTjY0TlprbURXVExURUVkT1lYU193?oc=5",
       "coverage": 1,
       "also": []
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "Who’s policing Florida’s car dealers? - JaxToday",
-      "summary": "Who’s policing Florida’s car dealers?&nbsp;&nbsp;JaxToday",
-      "source": "JaxToday",
-      "published": "Fri, 11 Dec 2026",
-      "published_iso": "2026-12-11T18:00:40",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HbVNRc2hBbzlBVzdLWEJqZVBJMzlFc0xlSmxiR01Wd0ZXQzFSSlFHWTB1c1BLZEFwOVVFbGdJem5VYkU4OGl3QkdQUjZ6S2IyVnJfSUhRQmFhNDhkRnBqdkVidEtyUUFk?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Group 1 Automotive, Inc. (GPI) Stock Price and Data - Business Insider",
-      "summary": "Group 1 Automotive, Inc. (GPI) Stock Price and Data&nbsp;&nbsp;Business Insider",
-      "source": "Business Insider",
-      "published": "Fri, 11 Dec 2026",
-      "published_iso": "2026-12-11T07:07:52",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tSjRLTVUya1RwbWowSU9namV2SHFYYloyTTBxMGpkQ0JVUnFJMy1EdDVhR0hvMVJkVHpJdTV0WGhvSlhiYXFRMUpRRU5Fd1BBNnF3cUtfcGRXNFotdHJzYWVlQTNCeTA?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Car dealer ordered to refund Rs 1.03 lakh - The Times of India",
-      "summary": "Car dealer ordered to refund Rs 1.03 lakh&nbsp;&nbsp;The Times of India",
-      "source": "The Times of India",
-      "published": "Fri, 11 Dec 2026",
-      "published_iso": "2026-12-11T00:22:00",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUWNZUERDbzlzZkpQaGxRemhOQVdUdlpSUm1QbmpQLXd6cmE3TWJFWWU1OUZMYUpQUHU4cWlKaEtkUjQ1SWRIaXZleDI4XzYzUzRJTXgyTDBSMnV1VmVia1d1a2F6NC1NNFptR3pUdUVLNUY1ZXl1RTBxb2VWcld6aG9FWUhjSWZyS3ZmVUk5WHlONXZIVWNFTXBmLV91OVBSRVV4R3R5cnVldmlZaElHQV96aXBOQdIBuwFBVV95cUxPUGg3LURINC1kRFRpbEh2dGVCV0xfUGxrblg1Y2pvQ0Fnem1xNFBjM25FZW9icXpadlZTS3MtSnZkYlJ6eS01UndES0VGNFVKcUliX2hHdXN3eTFnYWlZLXhQekZacGtERnpGcmxEc05WMHVyMXB2TW9QT0d1OXYtbzRXWTZpZlljeTAwMDlhZzlOUlFtbEZ2SS1NS21hemZJVkl0T2M3RlZ3ckdyNHAtRXk3WVV0ZWtiMGk4?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Why Group 1 Automotive (GPI) Stock Is Up Today - Quiver Quantitative",
-      "summary": "Why Group 1 Automotive (GPI) Stock Is Up Today&nbsp;&nbsp;Quiver Quantitative",
-      "source": "Quiver Quantitative",
-      "published": "Thu, 10 Dec 2026",
-      "published_iso": "2026-12-10T18:35:00",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWkZOWkhVNEN2RzFQTFhNY01EWnJUbnltREJOWWJOdk5CNzRTMGRndVJjYUs5dmZyTEJscXpQRm02U1dnaTdDZWlEakZGa1lqN3FfQmEwWGxWWHJMT0x6U0hoR0IwQXNlVThPMGNwYV9iSF9uaWhaNXhpTzFpRFF4Zzc1dnB1QQ?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Used Car Prices Rise Unexpectedly in November as Wholesale Market Defies Seasonal Trends - NewsBreak: Local News & Alerts",
-      "summary": "Used Car Prices Rise Unexpectedly in November as Wholesale Market Defies Seasonal Trends&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "Thu, 10 Dec 2026",
-      "published_iso": "2026-12-10T18:11:18",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNWlrcWZpbExpZ3FrRXFLQUpMVlp4dXFNMzNiTWw5eHAwQUR5QXJ3ZG9idW81QVVPZ1U4dUQ1aVpCOHJmRkxCOVlLNTNLa1VmVmFoYVI2bkRzeC1zS3BObXZDRldTV1RQaTRBQXR5MzVBS1ZLQnBRY2ZzTHlKd19Nak1HUkNaVnAzc3RqeDUyM2NPRzhVR1YxTTE2Z2ZJeDFRamt3Uk5QU0NybFczcWJwenotbDd0MzFSUXRTNnplU2NiNzkxU1BFVVl4QXgtVWV2Yk1wRUs0UHFiYkpDeTQyd2pR?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Cox Automotive Tests New Ways to Connect Data to Dealers' AI Assistants - Yahoo Finance",
-      "summary": "Cox Automotive Tests New Ways to Connect Data to Dealers' AI Assistants&nbsp;&nbsp;Yahoo Finance",
-      "source": "Yahoo Finance",
-      "published": "Thu, 10 Dec 2026",
-      "published_iso": "2026-12-10T18:04:00",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0hZUEdKWU5lOUl4TTljdEFJMGY2WU1kcWtkQkMxWFdMSWRiNU5YdWFtN0xvcDZlbHBZWC1xbUNpS1A5bzJrS2p2WWM5TXJXdTctek1yRGhsNTVGY0hlSTdEck9nTWYyZV9vQ1V5dklPSkxSWldrQnlMdW80d0xncTRKMnI3enFJOGVVSjJ4TzdVYVZ3REVweUNJdnNIQQ?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Oregon AG Secures Nearly $4.2 Million Settlement with Lithia Motors Over Alleged Hidden Markups and Deceptive Dealer Pricing - Consumer Financial Services Law Monitor",
-      "summary": "Oregon AG Secures Nearly $4.2 Million Settlement with Lithia Motors Over Alleged Hidden Markups and Deceptive Dealer Pricing&nbsp;&nbsp;Consumer Financial Services Law Monitor",
-      "source": "Consumer Financial Services Law Monitor",
-      "published": "Thu, 10 Dec 2026",
-      "published_iso": "2026-12-10T16:03:57",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNF8wWFBmNU83YjZ6THFOeGJkenFiZ091MGxTbzNNaURwVVFFMEV0bWpBclVERF9KUko2T082dGFHRkxoRmtVLXJxQ2JzakRLclZESlhWLWYxbmpISDhvdFBxQm5yWmxSWXE2dXlnZmEyWGVXUmpOWV9aZHZHeExyVU1mVGhBdVNyNHZNclFTaWxQWk1NZDlKcG5Jai16VF9CQThmbHgydkNsNy1rTk41NHNBQUFfNmc4WXJGMThxOGgydk5GbFFXM1oyTGVFNXl1MGNkckJXckoxU1hDMmdPVVZjc2NHeTROTXRfX3dwbWEyUE5OZFRTVG41cTdCRUo3WkhieWJlbjRMM05sTmhfbGJR?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Zacks Industry Outlook Highlights Lithia and Group 1 Automotive - Yahoo Finance",
-      "summary": "Zacks Industry Outlook Highlights Lithia and Group 1 Automotive&nbsp;&nbsp;Yahoo Finance",
-      "source": "Yahoo Finance",
-      "published": "Thu, 10 Dec 2026",
-      "published_iso": "2026-12-10T05:51:00",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVEtfYVBMdTdZNHZKeE5kNjdJTEtVdDEtZTVjbWpKWEdzUXZlMUloNV9EelFncUQtVG41S3phN20yU19EQ1dWOFdFOFN4SnhVSF91VHh0WDVRUUM3b1A1b1pTOW9ONHhuVHRHTU5VV2QtUUI3ZzJvRUlOa1lNcUxiQzJFcktGd0Joa3FLUXlzWm1ZNTJxNUFPRk1ZVGM0R2FBYUhwTnFRNmM?oc=5",
+      "title": "Primer: Carvana (CVNA US) - Dec 2026 - Smartkarma",
+      "summary": "Primer: Carvana (CVNA US) - Dec 2026&nbsp;&nbsp;Smartkarma",
+      "source": "Smartkarma",
+      "published": "Sat, 12 Dec 2026",
+      "published_iso": "2026-12-12T18:29:22",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTHFLdjFpb0p0ZnB0aldxcTl0RFRQbDcyaUFZLWpZUXZobzZFU2toal9OUkZaVmZyeDJUcTdORk1xNzY5NDBDcjVOYVJaekduaGdxdkptSm9sR1loUkxyYkRheEloYWZrYk5KZUlyYU9FLS0tSEtsWHFnNU9kbm5xVHFhMUI1SGU2VmhUN3B6c1Fuclp0ZzV0emVYV0FfVGc?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -455,6 +443,17 @@
       "published": "Mon, 14 Dec 2026",
       "published_iso": "2026-12-14T00:20:00",
       "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQdy1sTW9ZVU1EZ2xEVHplenlvSG1IWXgzZnJfU0hJYVlSeWstX29wZXdrQWZJcm1sVzR5TlQtVDJ2WDdTcHQyYjlyVGR6ZkFWTjlYR2xybEtGWWtLMUE2MHJsbUIwbjFLdWRZWGM0NnJnWW5UeHRjcnBWVGY1dHg4NDFhWlM2eko1RzR5MDNqMkt0RWNUTlZSVUlwTG5fZGlfWk5ZaE82UzFZVXJmMVotM2k3aGJzTDhCNVBhRGpyRUV2TDRDanl2ZVp3TzkzaUNyYkJTTjBFYk1HQVk3NWxGN1pSVHlrWlBVUjZYX3JmX3lacnprZkRwQkc2ZUFWSG5SUUhmUVBZdkt0Z1NGN0dUNkxpVnhDY0Z1U2Z2aWNhbw?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🔨 Auctions & Remarketing",
+      "title": "Odometer Rollbacks Raise Appraisal Risk for Dealers as CARFAX Estimates $6 Billion in 2026 Losses - National Independent Automobile Dealers Association",
+      "summary": "Odometer Rollbacks Raise Appraisal Risk for Dealers as CARFAX Estimates $6 Billion in 2026 Losses&nbsp;&nbsp;National Independent Automobile Dealers Association",
+      "source": "National Independent Automobile Dealers Association",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T18:05:13",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUtURmpHdVBPN1N1NkNvZVZ5bDlXQU15SlBhdzZXOGJVS0g5X21xM0J0VkFQQkZtbTh1VEZEQno0Q29GaktnVl9jRWxUVTQwLXVIdm04NU5MSkVjVW84aVV0ZHRScndwNlNqRk9kZkpIY0JhRmRvZmJmbGRxMGhuVlplTGJfR0NsLTRDbFZYWjdKUE5YTktEX2VlSmJIT2FZVXlINTVIS1Q2eEgzYnlvaXJrNjFjRHEyNnVyQ3lBb2lVZkE?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -511,6 +510,17 @@
     },
     {
       "category": "🔨 Auctions & Remarketing",
+      "title": "Hyundai Earns Highest Score Among All Automotive Brands in JD Power 2026 U.S. OEM ICE App Report - Yahoo Finance",
+      "summary": "Hyundai Earns Highest Score Among All Automotive Brands in JD Power 2026 U.S. OEM ICE App Report&nbsp;&nbsp;Yahoo Finance",
+      "source": "Yahoo Finance",
+      "published": "Thu, 10 Dec 2026",
+      "published_iso": "2026-12-10T13:00:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOE1uWjFMNy1fd1d5bVFaWDNaVHJGUGZsUHVGY2FkcHVVMm1QSFpDMlVwR1hqajNDUHBZRWpUVFdlRE9nUjNnZDRBN2ZqRHAtQ0ZacUhVQW5Zd2hZcFlLV1lHTFJUdHZoeVZrOGlTZWM4cVF3a3ZUMFh6WkE5Z2ZPQ2pPeDlxOE9LaG5tMVN0ZHRiNWFJNU5UZjVn?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🔨 Auctions & Remarketing",
       "title": "OPENLANE Europe Details B2B Online Vehicle Auction Operations Across Eight Selling Countries and 50-Plus - Benzinga",
       "summary": "OPENLANE Europe Details B2B Online Vehicle Auction Operations Across Eight Selling Countries and 50-Plus&nbsp;&nbsp;Benzinga",
       "source": "Benzinga",
@@ -555,34 +565,87 @@
     },
     {
       "category": "🏦 Lenders & Credit",
-      "title": "Five questions with … American Heritage Federal Credit Union’s Bryan Eichenbaum - Auto Finance News",
-      "summary": "Five questions with … American Heritage Federal Credit Union’s Bryan Eichenbaum&nbsp;&nbsp;Auto Finance News",
-      "source": "Auto Finance News",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T22:56:33",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdGpHVFBuQjJGZkNWMjNJTFFrQ1BKMUM1SFZUUE9YZEV1c1Uxc3MxT2k0eFpUNEVaclgybmZJMktaeHlNVG9PcmdLODcxMzFWZDFWaDNtWWpTOGlhMUJWOTVyaHNrQ3NhSmQtT0NnbVBHY2hEYW9HWk8tdUFiNjc5cGxIc01YeWZ6OVppVUt3dHFmM2JMbDI4RkR2Z3hIelE4bkplRE1neXFqVkJrMG5XN2tHY1pOZGVxMWN4bWVuaHJXZlNqbzRtTG9idGZzQ0E?oc=5",
+      "title": "TransUnion Predicts Auto Loan Delinquencies Will Improve in 2027 as Other Consumer Debts Face Pressure - NewsBreak: Local News & Alerts",
+      "summary": "TransUnion Predicts Auto Loan Delinquencies Will Improve in 2027 as Other Consumer Debts Face Pressure&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T23:29:55",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbUtLeGFGYTltNDVxaDF0cmNja2JLX2QxeHdnTVd1UGhQbFlNQnRINUF3elZ2WU1VRVlqb3lnVERJVE9YWXZqYzk0LS1lcmlHSkRMdW44U2trWE92TVdkc0toNGdCY0dMMWRYTnZjTTQ0NE5KMGtGb2NwLWNLOUlDSVFiMUlneFpsczhkQXhSdFVHdUxHSlFFYWZPalFiTi1lNTNDcDFGTkl5b2JQQ0ExY0RHUGtWamhodGpKakJHYnVtUGRKNUJBVHotc2lzbHNPaGpTOEhkSGVoTXp3a2huUFI0V3BIZmxQUGZRU2xDV3AzNHlh?oc=5",
       "coverage": 1,
       "also": []
     },
     {
       "category": "🏦 Lenders & Credit",
-      "title": "Auto delinquencies expected to improve into 2027 - Auto Finance News",
-      "summary": "Auto delinquencies expected to improve into 2027&nbsp;&nbsp;Auto Finance News",
-      "source": "Auto Finance News",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T21:29:51",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUjlTVDVHOTh0NjBuaEdzRHpXdGtqYnNyVThUUWJ1S0k3czFqTjVKWGVlVHpMRTQtaExSOVpyRjRkSzFlcGFWLTFkbGFEdmZDOU81cUU4dkVJVUJyTkF4eUJUcUJ0TzJZS0JEZ1BHZnBXbDdEczQxOGI5VWVzNkx3ZXJjNi1Hc0ZzNUFGUEp3VnROTkxDa092c2ZFYjBkS1hkSURHRjNoMS1qdw?oc=5",
+      "title": "Agentic AI tool cuts days off Del-One Federal Credit Union’s loan booking time - FinAi News",
+      "summary": "Agentic AI tool cuts days off Del-One Federal Credit Union’s loan booking time&nbsp;&nbsp;FinAi News",
+      "source": "FinAi News",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T22:19:43",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT3N0dGFJY1lDaHZfbzVoODkyVDc0b0o2NFdHcHVqOTBrOFhDdmlfTnlYelg1YkV6QVpWLTZfY3RPdkFNOVN2SEdyeWt5bXVjY3JIWmhRdUxtcGF0UDJ5bngyODJrWHVWTy1reU5WeTByUC1WamVMTjctOXRSMk1HbmpGOFdhMHpKTk5KOTVoUE1LZkFwQ2RYeEs3YkkwWWNDTk9sc0pHTHBQTGsz?oc=5",
       "coverage": 1,
       "also": []
     },
     {
       "category": "🏦 Lenders & Credit",
-      "title": "Capital One: Car buyers want stronger ID verification, even if it takes time",
-      "summary": "Car buyers demand strong security when they become a lender’s customer. And Capital One said that security is wanted while they’re at the dealership, too. While 46% of dealers are concerned that added verification steps could test customer patience, Capital One Auto indicated nearly three in four buyers (74%) see a thorough verification as a [&#8230;]\nThe post Capital One: Car buyers want stronger...",
-      "source": "Auto Remarketing",
+      "title": "Interest rates are moving. Here’s how drivers can still save thousands on their car loan right now - easttexasnews.com",
+      "summary": "Interest rates are moving. Here’s how drivers can still save thousands on their car loan right now&nbsp;&nbsp;easttexasnews.com",
+      "source": "easttexasnews.com",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T15:00:11",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRmhBLVgxUTBoVVpHWERGXzNMeU5qSFJsaVV0VmNFQ3lCUjg1bFJHNWpQOWpWS0JwYU9OYmU0Mk5RT2N5ZFF1VGNBazM1Q1BMSW8yUGhVWWJ4YWxFekFrSUNCWng4czlvUV91X0ZROVF3OEZtVkVENkpnQ05wSk9BbEpyMFdUUUpBNVU0QUtyMWVKbUdEVUVCSlh6Yk0wVHhGWFBBU1VQeWVvb3NRampvak5WVVQ0UTZYcWplTzlYMXJsZXlBc05LNTAxYzBsUm96amYyWWlfX3B0N0MzcmQ0NzhPZzZTb2JNQXF1T1dvaG5KUlpXcm5uSENIeXNYWkp0NGc?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏦 Lenders & Credit",
+      "title": "CACC Investigation Notice: Credit Acceptance Shareholders are Notified of the Ongoing Investigation into the $700 Million Settlement with AGs - PR Newswire",
+      "summary": "CACC Investigation Notice: Credit Acceptance Shareholders are Notified of the Ongoing Investigation into the $700 Million Settlement with AGs&nbsp;&nbsp;PR Newswire",
+      "source": "PR Newswire",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T11:06:00",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNcnd6eE5JNkRPWnB3aGNmR2FqN2tRa0VVYkRVMXNFcXlBbEUybmNZa052V1ZqYTJFVWMwRmx3Ym5hcXR6YWdoTjhVTmUyMHBicXpzOFdld3RSYk1Wd2czQjZ3Ylo5SE12SjZKdDQtLXowNkhzdU9ZVGJ5U3NjNjlpOE5LZGdLVHB5RDZhcVNlbW5sMUVYYlA3cEJ6aGpVT01nWk5GdTBtdmM3Rjl6cXpfc0ZwZktNWUtrNTVRMTlsNHRIY2M0bTE3bVJRZkZvaVV1MURDMlI2OFMtZmpjWmIza2tkeGJ3S1lTcElvT0d4T09qajM4MlZkRVQ2a0VmYnpybzNfSXQ5cGlseVFwYm0xNlQwMmVwcTlubDk3cDlwQUY?oc=5",
+      "coverage": 5,
+      "also": [
+        {
+          "source": "Business Insider",
+          "title": "Credit Acceptance Corp (CACC) Stock Price and Data - Business Insider",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qMHB0d29rbnRyMlJ2VnZpeEVYWU15QzN2ckZlTy1MNU9uN3d3YlZ5M2tubG9fZHRYVzdocktCVkNiVVV2NXctN2lSaGYzbzFMQmoyelA2b2Zhb2VwcTdIVklEdWp5Y2xU?oc=5",
+          "published_iso": "2026-12-10T12:53:56"
+        },
+        {
+          "source": "TradingView",
+          "title": "Credit Acceptance Corporation (CACC) Appoints Shilpa Wadhera to Lead Servicing Strategy - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRjhfbk9lS3VGZEZoaXdWNmJUYlJFVkNid0J0MEdZRDVaa0hnY2tUWUI2a21OeFJTQ05nQmgwaWVWNldUTzZoUlhMbXVWWkl1b2ZzX3hPSWFSV190eDYxU0FWV3kzWGhZV3ZhYmV0a1JueU9DaWFsbEF5STItY09OT1FtZnBlNjlRN3ROTVRzeENFZWJjc3F5bFpkTHczMjFqRTltSkhSbUFpdlRwVmxiZWxDZHJLRHcxMkFEaGtDdFZ6dWg3NjVkZEpxUEJfVUtLZW40VHJ6U2NXUkZWLUwzQw?oc=5",
+          "published_iso": "2026-12-10T22:50:00"
+        },
+        {
+          "source": "TradingView",
+          "title": "Credit Acceptance (CACC) Names Shilpa Wadhera Servicing Strategy SVP - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2xOOU1BelhUOVhDdGlkZHpNWGtwS3BucmQ3WDFUMzdkV3ZvWHNUUjBodFA0S1NDelktMWZmcXJOdEIyeUhNMkFMNnVtQnY1TURCQ19iUS1pZUQtTjV1Y2h6YmdBTkZSTER4azBPNzFGMHlheTlZcjlaYU9rUkxBZVlyUW9hMENRRWIzaW81Y0p0T2lGajJpZUZvS0ZoNzhXUHBSN0R4Wm5DT2ZZQklQUHJqTElJQUdsRDVMaW5ybnV5QXJsNEtF?oc=5",
+          "published_iso": "2026-12-10T22:50:00"
+        },
+        {
+          "source": "Quantisnow",
+          "title": "Credit Acceptance Announces Shilpa Wadhera as Senior Vice President, Servicing Strategy and Enablement - Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS05iSk80enJpS0Zta1ZsNWpFa0dkcEliTHhnRTBsVll0aFQ3TzNhVWNleXExVUFoS2p5ZVpWSlhuOE9aSm53TFo4UUtWYlFNQkEtaEJwZzBmNUgtWGFhQWlGRlF0bmdfN3pNLU14YVFYNTNlUUNvaGVveTAzc3RubGM5ckZEUWx1eGNOdnR2aUlhUTlteDEybktkVVJrWXBrOHRGR1JsV2hScTB3WEhBZ3NRbnEyQ3NDYWdlUQ?oc=5",
+          "published_iso": "2026-12-10T22:56:58"
+        },
+        {
+          "source": "GlobeNewswire",
+          "title": "Investor Notification: The Credit Acceptance (NASDAQ: CACC) - GlobeNewswire",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNWUJyaldkNTVKWnZtT2s0MkFSUVBMNmVWeGlaYTZ6RE5vWEUzMXQ5REZHOENMZHQwbG9icTZfT2J3U2dtclFtbVNmaEFnTTV2Zl9aVEJvSmNUT1dDaGhWZzM4dWtKVl94RTNhQ2MzaGF0TkozSW1LTXR6bU5RV290YmgyaHQ0NkFGVXM4eDlzMTQ4QVdvU051ZldQdG1ZakUwUUhoLVdiMFBvb1R5N21IRFdSeEhCSzhhRnl4eENvanZsbVVLUU54MzJSLUxidlpIZG9wb1ZUaTM2Wll6VVQ4dmVGU21OSWVtaHlwZHlXSGhsRWloeVN1b1M3Q04zZmFVVjhGRUhuSHFXZHY4ZUt0cjhTSXZkWlotTDRNMFdlSklrTWV6azE1U1hnS25QRVZoeG8tWmhmdm8yZ1A4QURCRElR?oc=5",
+          "published_iso": "2026-12-11T11:36:00"
+        }
+      ]
+    },
+    {
+      "category": "🏦 Lenders & Credit",
+      "title": "Press Release First Technology Federal Credit Union Selects Temenos to Modernize Lending Platform - American Banker",
+      "summary": "Press Release First Technology Federal Credit Union Selects Temenos to Modernize Lending Platform&nbsp;&nbsp;American Banker",
+      "source": "American Banker",
       "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T16:22:20",
-      "link": "https://www.autoremarketing.com/autofinjournal/capital-one-car-buyers-want-stronger-id-verification-even-if-it-takes-time/",
+      "published_iso": "2026-12-14T16:31:36",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZjJNVWNkM2h1RHBLUUU5VzYyX3dJYjFvUjBfdmJBT2gxREtEYU5jODNETXJ1cGZ4aE1kVElxLUNNZUVuTFhPc0oteFhFZERRRXA0YWtMLU9qczhVS090eG15WmFObktUVGlxMVlyUlVfXzc3cTg5YmVoUWE2OFZzMlBJUzRycW14eUNrLUV1cXQ0ZjZ0dnpoWGZmT3M4R0g5ZHNGdzlyRGg4b0VDTEVGbXNFZWpaU2tSckh4UmlRTXE3aDBUTnc0?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -599,12 +662,12 @@
     },
     {
       "category": "🏦 Lenders & Credit",
-      "title": "First Technology Federal Credit Union Selects Temenos to Modernize Lending Platform - ABF Journal",
-      "summary": "First Technology Federal Credit Union Selects Temenos to Modernize Lending Platform&nbsp;&nbsp;ABF Journal",
-      "source": "ABF Journal",
+      "title": "Average Car Loan Interest Rates by Credit Score - NerdWallet",
+      "summary": "Average Car Loan Interest Rates by Credit Score&nbsp;&nbsp;NerdWallet",
+      "source": "NerdWallet",
       "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T02:18:44",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2pKRm9mMDRwb1NuZUcwcWxYaFE2Vm56dTFxdkFjWlhFZ2ZwRTdwNDRNWTd6WktPcHNMZWZFWEVrNEVUeDFNeU8xdjAtMFp1bG0wQXBBQUE4Q3puZUNySmhiZ2JsakRfMVhwYkgtZXBaS1NuTS1oWkd1dzJPeGZ3a3VYZWFBU1FWV2RibEU5UTc4dEJKMGRJd3ZHN21qTllkQWc5RUo2MnhpZnRibnIwZw?oc=5",
+      "published_iso": "2026-12-14T08:00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY3BVTkNFTXJnS3RvcjZCelBSZDFTZTd0VFNQR2NsUXZybFBkSFZxTElPeWNMYXV4ZlZ6Vmp2QWxiZ2RyYWdLZUNnVmpVNGhONWZwUlRYNmFyZHJPazBCVk82MFpOc3p6MUo4dm9SOFA2ZngyRVZJYjA4dThFcjdPTEx2ZXlGSUktazFTVGhWYzBUZlZBN1E?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -643,23 +706,23 @@
     },
     {
       "category": "🏦 Lenders & Credit",
-      "title": "Investor Notification: The Credit Acceptance (NASDAQ: CACC) - GlobeNewswire",
-      "summary": "Investor Notification: The Credit Acceptance (NASDAQ: CACC)&nbsp;&nbsp;GlobeNewswire",
-      "source": "GlobeNewswire",
+      "title": "Toyota Financial Services CEO change had been planned since April - Auto Finance News",
+      "summary": "Toyota Financial Services CEO change had been planned since April&nbsp;&nbsp;Auto Finance News",
+      "source": "Auto Finance News",
       "published": "Fri, 11 Dec 2026",
-      "published_iso": "2026-12-11T11:36:00",
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNWUJyaldkNTVKWnZtT2s0MkFSUVBMNmVWeGlaYTZ6RE5vWEUzMXQ5REZHOENMZHQwbG9icTZfT2J3U2dtclFtbVNmaEFnTTV2Zl9aVEJvSmNUT1dDaGhWZzM4dWtKVl94RTNhQ2MzaGF0TkozSW1LTXR6bU5RV290YmgyaHQ0NkFGVXM4eDlzMTQ4QVdvU051ZldQdG1ZakUwUUhoLVdiMFBvb1R5N21IRFdSeEhCSzhhRnl4eENvanZsbVVLUU54MzJSLUxidlpIZG9wb1ZUaTM2Wll6VVQ4dmVGU21OSWVtaHlwZHlXSGhsRWloeVN1b1M3Q04zZmFVVjhGRUhuSHFXZHY4ZUt0cjhTSXZkWlotTDRNMFdlSklrTWV6azE1U1hnS25QRVZoeG8tWmhmdm8yZ1A4QURCRElR?oc=5",
+      "published_iso": "2026-12-11T22:13:37",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcU1KQUMwMnJKZXpYN3p6S21vZEdaM0ZYeENlcXlvV2QzRG1ZVnBySm1MUHpJVU1wRDlOc3BnaFVOUmdmaDdfN1lfS0FqRW1Nci1TVktuMFdlUDd4WUxqbEgzcXJidHFWeHNRal9fWnBzRHNobzlSNGpuc1R3T2tmS1Fad0h1Tm9FZEljeW55R1hIZWNrc0RkaE94NzlHTVVNMmlfZ0hfdDNxSXFlbGJ3QlZUcENaOGxWaWc?oc=5",
       "coverage": 1,
       "also": []
     },
     {
       "category": "🏦 Lenders & Credit",
-      "title": "Credit Acceptance Announces Shilpa Wadhera as Senior Vice President, Servicing Strategy and Enablement - Quantisnow",
-      "summary": "Credit Acceptance Announces Shilpa Wadhera as Senior Vice President, Servicing Strategy and Enablement&nbsp;&nbsp;Quantisnow",
-      "source": "Quantisnow",
+      "title": "Credit Acceptance Announces Shilpa Wadhera as Senior Vice President, Servicing Strategy and Enablement - Yahoo Finance",
+      "summary": "Credit Acceptance Announces Shilpa Wadhera as Senior Vice President, Servicing Strategy and Enablement&nbsp;&nbsp;Yahoo Finance",
+      "source": "Yahoo Finance",
       "published": "Thu, 10 Dec 2026",
-      "published_iso": "2026-12-10T22:56:58",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS05iSk80enJpS0Zta1ZsNWpFa0dkcEliTHhnRTBsVll0aFQ3TzNhVWNleXExVUFoS2p5ZVpWSlhuOE9aSm53TFo4UUtWYlFNQkEtaEJwZzBmNUgtWGFhQWlGRlF0bmdfN3pNLU14YVFYNTNlUUNvaGVveTAzc3RubGM5ckZEUWx1eGNOdnR2aUlhUTlteDEybktkVVJrWXBrOHRGR1JsV2hScTB3WEhBZ3NRbnEyQ3NDYWdlUQ?oc=5",
+      "published_iso": "2026-12-10T22:50:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWW5kOE1qcjlPT3Z2ak9yek81eERNZWZXbWM3bTFmMnBjSmplSHpMZVBxUnhlTHFoQTZOUlBBc21rSmRJamxyUjY1T1pRODN3UmhESHRHS2JiWUhncVM4RDZYQTdvVTUwRkxSYlhLOTZCZlEwZ05tdTFwOFBpMUh1M3hiN19NRGxPVFlyeWtXc3oyam9pRXJob1hMcTJzZXhsWTNKZTlR?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -676,30 +739,25 @@
     },
     {
       "category": "🏦 Lenders & Credit",
-      "title": "Harley’s Electric Bike Spinoff LiveWire Files for Bankruptcy - Auto Finance News",
-      "summary": "Harley’s Electric Bike Spinoff LiveWire Files for Bankruptcy&nbsp;&nbsp;Auto Finance News",
-      "source": "Auto Finance News",
+      "title": "TD Auto Finance Ranks Highest in Website Experience Among Non-Captive Automotive Financing Lenders in JD Power Study - Yahoo Finance",
+      "summary": "TD Auto Finance Ranks Highest in Website Experience Among Non-Captive Automotive Financing Lenders in JD Power Study&nbsp;&nbsp;Yahoo Finance",
+      "source": "Yahoo Finance",
       "published": "Thu, 10 Dec 2026",
-      "published_iso": "2026-12-10T19:39:34",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdWJWVzFzdUNoLXpoakhOSG5SV0U0NXF6cUtKWExuZjJMeEphcUwzQmpxbEJyTHBrMHhJdUdsTkZsUVBrYnJwY3JfaDNJQWlyc0VuaEpDbUNEWGRTNUJfenFaLU9KWGVLQVJCYVRxRHJVZ2taUUluSDlFV3FwWUhNU1dhSlMtbnl4V1oxRHNCY0hVQ255QzFud2FQbGRoVlRyREVvMjFRMExPeV90VzRmeERXbw?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏦 Lenders & Credit",
-      "title": "Toyota Financial Services Names New CEO as Company Prepares for Leadership - NewsBreak: Local News & Alerts",
-      "summary": "Toyota Financial Services Names New CEO as Company Prepares for Leadership&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "Thu, 10 Dec 2026",
-      "published_iso": "2026-12-10T18:11:17",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYlpFRlZSak91QXFUa3hjVGlJak83aWVzNW81RXRrcFFjdGxsNEVnUmxnUzhtRmRCNGVpbElkTU5LTHdfNHpzdUgtNHctU3lpOHk3MzVVcFl5V29WSGt3QXZ2ZkplUGM4b2xROHFNbF9iUWkxUC1pZ0ZrWHFyX29OaUZVSU5xVG82ODRSMWlhUU44M0NrTklHQUY5RlBJYWhKaFFyN0Q5SjMxaHBZTk0zNUxCVi0wem1Qdkp2d3F3TlFadTkxMVZrRW15ZkhSVlk?oc=5",
+      "published_iso": "2026-12-10T13:37:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd3NtcmdVd0Jwb0pyNUFHN0ZhTXo4aWYzSDc1d1VBdjBrdDdqZ0pXRC02bzYwTFhlWGpzQ1doX2t6QTQwa0haVXNIQmVDUDB5N2FBbk5qcEpXX3RQbVpjTklsVjd6Mzl0NlFTR0RQeHZsSExpWDMtSFVQUWxndUtZYVRMZTVnZUlHSGZ1T0hfZTVnVGswQndKQVFB?oc=5",
       "coverage": 2,
       "also": [
         {
-          "source": "Auto Finance News",
-          "title": "Toyota Financial Services CEO change had been planned since April - Auto Finance News",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcU1KQUMwMnJKZXpYN3p6S21vZEdaM0ZYeENlcXlvV2QzRG1ZVnBySm1MUHpJVU1wRDlOc3BnaFVOUmdmaDdfN1lfS0FqRW1Nci1TVktuMFdlUDd4WUxqbEgzcXJidHFWeHNRal9fWnBzRHNobzlSNGpuc1R3T2tmS1Fad0h1Tm9FZEljeW55R1hIZWNrc0RkaE94NzlHTVVNMmlfZ0hfdDNxSXFlbGJ3QlZUcENaOGxWaWc?oc=5",
-          "published_iso": "2026-12-11T22:13:37"
+          "source": "JD Power",
+          "title": "2026 U.S. Automotive Finance Digital Experience Study - JD Power",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTdhUmFQQmV4U2hUVnFUaVg1UUZjbWQ2UU1sQXNQZzhzODNVMFBEamxjQVd5ajFoSjU4cHFPSDNGelk4YkpkYWw2a1BFZjN4SEZWQ2tFeF92dXlmNkRkMlZtVVdGeTV2OUVOb2NfTHByVW5LYlcwRmhFbzJkeUdzOExBYzFmZWVfM29tbVFPVzlyWUJXYVRtVDh2WGpJZVd3RjNJ?oc=5",
+          "published_iso": "2026-12-10T12:00:00"
+        },
+        {
+          "source": "Business Wire",
+          "title": "TD Auto Finance Ranks Highest in Website Experience Among Non-Captive Automotive Financing Lenders in JD Power Study - Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOU4zNXBnUkFvZUdEWUxGQVh4U3JPd0Q1TUpNSDZwRmpRUk1mTmNXamFUN0Q5T08zTnJJNWpzS29SaDNNeFRqRnNraTVuVzZDV1c0OTJIaGFDZ2ZtYTZ1VHlrQ0lWZk8zNE1yOUZWMjBzdnMtcWdHa0IzMXZrbDVWWTlLTWYwVjI3X19hQ2ZhZzNCbC11Q21uQ3BaeDgtTTBIaFRldWlPTzVsVy1yZk9sdjdwOGtpRHVTQ05fUzgzT0g4VGZCTUxfM0lnb0c3cnYwSFNxQkdHQlk3THBqazFKN2twZ3dHczNCdTRRdmhIdTFYSEQxbG1jU0EwMGhLOXplTk9v?oc=5",
+          "published_iso": "2026-12-10T13:37:00"
         }
       ]
     },
@@ -715,24 +773,13 @@
       "also": []
     },
     {
-      "category": "🏦 Lenders & Credit",
-      "title": "Average auto loan interest rates by credit score in 2026 - Bankrate",
-      "summary": "Average auto loan interest rates by credit score in 2026&nbsp;&nbsp;Bankrate",
-      "source": "Bankrate",
-      "published": "Wed, 09 Dec 2026",
-      "published_iso": "2026-12-09T08:00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeHZ6THRZN1lNODItNlg1QURyVnpsYTlZS3MtblRsN3pWbTNSRVRYUTZDcW1DSnJMTXFyMUR4aE5RTk1pZk4xa2pPMmlrWGNQV3VvaFhqWVpDU1lXTGN6djFwWHZwMnB6RVotM1JjTFB0enB6dVJVZldiZ2pGaVg0LU1DeXVQc0t4NEZ1Wmg2MEpydURV?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
       "category": "🏛️ Fed Data & Economic Releases",
-      "title": "Capital One stock: November card charge-offs reached 4.64% - AD HOC NEWS",
-      "summary": "Capital One stock: November card charge-offs reached 4.64%&nbsp;&nbsp;AD HOC NEWS",
-      "source": "AD HOC NEWS",
-      "published": "Tue, 15 Dec 2026",
-      "published_iso": "2026-12-15T11:43:16",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGZncU9ndGVuOUpvOV9LVlpnZVNFVGtwS1lDVU1WbkRUak85ZlNtUVNJUDdLdTJOSUJhdVFOc1UtSUsyU28zYXFnaHduQnRsSWRfWkNXcWRuam9TVUF2OHRVM3NOMXZoTXFQekw0U0p3YkVBVHdVakhQaXJ3RHZwMmJvZFVtZG1nVEJBYUoyS29Fem1lZ2FQWTdsUktzSGhSSDdNQUFXLU13NzJzU3pIa0w2ZlNQRXZqanlHX1pBbzBzV1ZfN2c?oc=5",
+      "title": "Credit Card Delinquencies Among Bank Issuers Rose in Q3, but Charge-Offs Declined, Report Reveals - Credit Union Daily",
+      "summary": "Credit Card Delinquencies Among Bank Issuers Rose in Q3, but Charge-Offs Declined, Report Reveals&nbsp;&nbsp;Credit Union Daily",
+      "source": "Credit Union Daily",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T09:27:29",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1ZBUDdwM0ZhbnpocjE3blc3ODVDSk0yZEtSeXJvR3lZY2ptWjVYXzQ0V2kzaDE2X0k0VHRpdWl5NjAzSUItZVlxNjhHNXFUUGE1dFRyT2FyVGhjaF9Bb2tZOFUzM015V3BGTy1ONXNJcXlVc2F0NTBCbTUwRnNWWWhCMUcxSXpoM0t3dlhMaG5jemZ1WXNYUDlOSUNJcWd0a2k3ejdlWWtMVjFNVEpvN3FvXzIzbU92Wkxr?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -748,13 +795,53 @@
       "also": []
     },
     {
+      "category": "🏛️ Fed Data & Economic Releases",
+      "title": "Credit Card Balances Reached $1.285 Trillion in the Third Quarter, Up $52 Billion in a Year, While Total Household Debt Hit $19.105 Trillion, the New York Fed Says - NewsBreak: Local News & Alerts",
+      "summary": "Credit Card Balances Reached $1.285 Trillion in the Third Quarter, Up $52 Billion in a Year, While Total Household Debt Hit $19.105 Trillion, the New York Fed Says&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "Fri, 11 Dec 2026",
+      "published_iso": "2026-12-11T22:22:42",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQMFFoSTMxVmlhVEQ4NHo4UGZtMm03bUN2TWJxUTFHNVBoLXhBb052M0tWRkRPTXFleGp6d0loVXU3VmpTRmdZcjVobGh3Rm56a0VodDBQVmNIb1RMaE5DWW5kU3ozOFJkalJyVkFxX2FJb3p0Mkg0akE1eDBsZTRoT3RyaHBQRnJrVkhoSXdacmNEaTduM3BtUTBkV0hEY0IyQXNlVGM2WWd0dmwxYXJORnJiSklpeHVfajU0ZEs2Uk0zY1JyX1NBaU9lTnJnRW5WUGhLYnRFUGFKdU5PTFVKeDk2X21SWWlLNUJPV0ZtNHQzakFkcGZEWkpwaFJJcUJuV0RsbGZaOEtva0ZUWjQ0NXM0eTdSVXRISnh0WUF6RWZDNHY5cDFTSUpSbl9FLVRXUU5ZeDQ0dnVYb29EbGRIOHo5Y3JaZw?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
       "category": "📈 Investors, M&A & Lead Gen",
-      "title": "Auto-tech funding shifts to late-stage firms as IPO market gains traction - TradingView",
-      "summary": "Auto-tech funding shifts to late-stage firms as IPO market gains traction&nbsp;&nbsp;TradingView",
-      "source": "TradingView",
-      "published": "Tue, 08 Dec 2026",
-      "published_iso": "2026-12-08T14:03:57",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZVd2cmlmaWNxMmxKT2VHc1JBOWZmd21NWHdjbXdMM0VqcGJJV3A3WEFSQ0VSZDZZOVVlbzdJUjh3cDVjT0NaOURyRUZhem9DQkFCYWNsRVY1Qko1QnJDTWp6Z3lmWXRULTlpSndId3ZtdmhQRkMwUmY4R3ZfVTF4a2J1MVdWZGtzZE5lYjdUdnBsUUVtMnRXUDdfZm5rUXpkdVJ0V0ZMWTFEZmhiUldGQTRQaHp0UzdxSFVJNFphdVFPaFhQSUFRWnVB?oc=5",
+      "title": "Gee Automotive Companies acquires Power Buick GMC and Power Kia in Oregon",
+      "summary": "Gee Automotive Companies acquired Power Buick GMC of Salem and Power Kia in Salem, Oregon, from the Koehnke family’s Power\nThe post Gee Automotive Companies acquires Power Buick GMC and Power Kia in Oregon appeared first on CBT News.",
+      "source": "CBT News",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T13:25:35",
+      "link": "https://www.cbtnews.com/gee-automotive-companies-acquires-power-buick-gmc-and-power-kia-in-oregon/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "📣 Digital Marketing & Consumer Platforms",
+      "title": "CarGurus Research: 3 in 4 Shoppers Aren’t Aware of New US Guidelines Making Car Pricing More Transparent - IT Business Net",
+      "summary": "CarGurus Research: 3 in 4 Shoppers Aren’t Aware of New US Guidelines Making Car Pricing More Transparent&nbsp;&nbsp;IT Business Net",
+      "source": "IT Business Net",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T07:00:48",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMlR5WTJlQ0JOcHNTaWNCSDd2LVZtcTlHUWpxSDU5MnRXd1JwYkhRek1fR3doeG5meGQ5V3N1cXRCTGhRUFBoS0NaWlMzX3BuVl9EZnBPSVdIWDlpSlBZSDRhbzFzOXNqLU81YWdUOU9qeEVWNHRqejhOd21lQnZtYWNZemFKZ3dicFBrX21IdzFMT3phNDNSaks5dGRUUUpIcy1oR1dsRkZ2NmhSWTBHUGM3Vms2UnFhUGNpMGwybU9zdGNjbWtFWW0tZklZMWpBbUpV?oc=5",
+      "coverage": 2,
+      "also": [
+        {
+          "source": "StockTitan",
+          "title": "CarGurus Finds 75% of U.S. Shoppers Miss Car Pricing Changes - StockTitan",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU214eC02UUZkdkRRN09YMkUxeDdCT1pQYUFwWUtmR2lGRkd5VmNZdE9TS2o5alZwMnZLX1Q3UkdSM3U4TTZIbTRndERhVGtxVUs2VjNvNkw4TE9qdEpWSkg0aVdlVUtFeFJIREM3LUh2WUhnOW5TcnNZVXpqWW1xaE95azhuZGcwQjBObG1Rem0yTEJ6OGZRQnVUYTdfR1BqRFN6WndyU2ZDU0xEcmVvREpnU3RGYmxVQWlhU1RuNVE?oc=5",
+          "published_iso": "2026-12-15T14:00:00"
+        }
+      ]
+    },
+    {
+      "category": "📣 Digital Marketing & Consumer Platforms",
+      "title": "CarGurus Expands Transparency Tools to Help Car Shoppers Close the Price Confidence Gap - Quiver Quantitative",
+      "summary": "CarGurus Expands Transparency Tools to Help Car Shoppers Close the Price Confidence Gap&nbsp;&nbsp;Quiver Quantitative",
+      "source": "Quiver Quantitative",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T14:12:00",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTl6S24tV254VHhVT21kTDVXeDJLTHlNZUQ5eEh3M3Q1bFdFLVl3M2lReVpya19hM3ZMTnVQRkM3SW9WWUtxZ1h6ZWxWY0dlMmNTeDAtMERaR3VPZUZJVDBhTU50ZlNTSkxKYmxuMG00V2l3ckw5SzhoZ3dnN19sRURsYmNrbXotaEdhaFdodnNpYkVZRnQ2WXlpWTNzdVFwTUJFVzRPYW4zVDI5V2tVM2x5bzQ4Vm1sYmRNZw?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -771,12 +858,100 @@
     },
     {
       "category": "⚖️ Regulation, Legal & Government",
+      "title": "$100M FTC Fine Signals More Dealer Scrutiny - Buttondown",
+      "summary": "$100M FTC Fine Signals More Dealer Scrutiny&nbsp;&nbsp;Buttondown",
+      "source": "Buttondown",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T12:22:20",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2laaU05SUhHbXlPbmlEajJReTFJbzB5amd5aTJoWE56bjZTbzg4Y3czcTlqdk1LaUpCYW9tVXA2RFE5XzdiNWlLcnRycksyNjFqdGphRDM5Z0luUUVtZGJpcGRPS0xPOElDcHZybTZZVENkRmttemF6X3F0U29jT2Z6R3JjZFZfMmpBYkVvRUY0SXM?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
+      "title": "OCC Issues Final Debanking Report; CFPB Pledges to Take Action - JD Supra",
+      "summary": "OCC Issues Final Debanking Report; CFPB Pledges to Take Action&nbsp;&nbsp;JD Supra",
+      "source": "JD Supra",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T20:58:08",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX0M4d0N2RWFwZnQ0U1FJMVhhN0ZrM1RCUTZWa1pPUmNabDhaUmxQV1haRFdyODQ5RVhUZmNPMkNOblZWQkRWNENWSHJSSFJQMWVic3l5Y0VTMUpHLXp0czZEaHM2NXl4NHZzX0ViTUxiWHl0WFlWY3N1c0ZIMGkwOXBRV3NGbGZT?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
+      "title": "Attorney General Mayes Announces Successful Conspiracy and Possession of a Dangerous Drug Conviction",
+      "summary": "Attorney General Mayes Announces Successful Conspiracy and Possession of a Dangerous Drug Conviction\nKiley.Bishop@a…\nTue, 12/15/2026 - 09:43\n\n            \n  \n    \n    \n      \n  \n    \n      \n      \n  \n    Image\n                \n          \n\n    \n  \n\n    \n  \n\n\n\n      \n  \n    Press Release Date\n              Tue, 12/15/2026 - 12:00\n          \n\n            PHOENIX – The Arizona Attorney General’s Offic...",
+      "source": "Attorney General's Office - Agency Platform",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T16:43:21",
+      "link": "https://www.azag.gov/press-release/attorney-general-mayes-announces-successful-conspiracy-and-possession-dangerous-drug",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
+      "title": "California Department of Justice Releases Report on Officer-Involved Shooting of Juan Diego Bernal-Yuriar",
+      "summary": "December 15, 2026Contact: (916) 210-6000, agpressoffice@doj.ca.govOAKLAND — California Attorney General Rob Bonta, in accordance with Assembly Bill 1506 (AB 1506), released a report today on the death of Juan Diego Bernal-Yuriar from an officer-involved shooting in San Leandro, California on July 3, 2023. The incident involved officers from the California Highway Patrol (CHP) and the Alameda Count...",
+      "source": "California Attorney General Xavier Becerra - Press Releases",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T16:38:04",
+      "link": "https://oag.ca.gov/news/press-releases/california-department-justice-releases-report-officer-involved-shooting-juan-0",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
+      "title": "FTC Intensifies Scrutiny of Automobile Advertising: Why Manufacturers Should Reassess Their Tier 2 Advertising and Dealer Marketing Programs - Seyfarth Shaw",
+      "summary": "FTC Intensifies Scrutiny of Automobile Advertising: Why Manufacturers Should Reassess Their Tier 2 Advertising and Dealer Marketing Programs&nbsp;&nbsp;Seyfarth Shaw",
+      "source": "Seyfarth Shaw",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T15:21:54",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQX0plMUZkdUZZTmVmTEVTVWFtVWgySE5mX1dKRGMwaDliZk84UjVzVHdGRnBJS0FiT2Rsc3UzNUpGbGZGeFlqVmh0bTg4RVVmZnJPdU53R0g3NGtJckFMWHNDNHB0U2R2eGh6UE9MRVhTVDdRdEMxX2RtNE9DRmh2TVE5N0h2U3VidHBmTE5KT0swajA0dnZvaWNrY1dNMEtZNGR5R3c0YVhBdEo5Z1dhWE1KczZMbTJ4NExpRUF4NE5zZzd4cGVJbnI2Q01sX1VjeTl1S2JzNmk2b3N3MWZGclJnMFNOd00ydGo1UnJSdUFVOWk5ZFY0OVcxOTU0VmpaRDlYUDF4VG5PMWliM1ZQdQ?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
+      "title": "Sen. Moran Speaks on Senate Floor Regarding CFPB Auto-Lending Rule - Senator Jerry Moran (.gov)",
+      "summary": "Sen. Moran Speaks on Senate Floor Regarding CFPB Auto-Lending Rule&nbsp;&nbsp;Senator Jerry Moran (.gov)",
+      "source": "Senator Jerry Moran (.gov)",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T14:52:42",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVDJkNXNoQVBxbmlCbEdlS2t1V1hFUmlJUEEtWUxQOVowUU5sSmxoSmlUclBwcWFTRGdVZEV2Y3JoazN4Yk5EYVZNeGQwMllKdTdBMHBXRWpNelIwS0FxM3FPSG9SeVktaXFrNTR5QUVBSXU0Ymp2YjVXeTN0UEVLYmlxbHB1UW9wdER4eExlTHlLNTd0ZGZUUGc2UzRha1Q5WjdkUU5DbGV3SUtvUEhBTElfcTdoTEZ0MWg4?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
+      "title": "FTC Secures $16 Million Order Against Buy Now, Pay Later Fintech Klarna for Falsely Promising Buyer Protection",
+      "summary": "Klarna failed to refund buyers despite advertising buyer protection, the FTC alleges\nKlarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides buyer protection on every purchase and full and fast refunds when sellers fail to deliver.View Press Release",
+      "source": "Press Release Feed",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T12:00:00",
+      "link": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
       "title": "Credit Reporting Complaints Surge Nearly 2,000%; CFPB Moves To Curb Abuse - CU Today",
       "summary": "Credit Reporting Complaints Surge Nearly 2,000%; CFPB Moves To Curb Abuse&nbsp;&nbsp;CU Today",
       "source": "CU Today",
       "published": "Tue, 15 Dec 2026",
       "published_iso": "2026-12-15T01:20:59",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTNZazczcGprV2gwYk5ZOEtRUmlkYWdRUFJvbmpIQkJMendmcFBBSUdlMUVFNGlCdXVxSTVKekZ2N0l0U2ZtY3dYbTZWSlpiX2VadFp6b1RnamZxMGVBS1UzS0J1RlFWMVBqZS1CanR6dzJ2YU9yVE9BRE40alFLZkZTZVBVRDNsSWJ1TUYyMlR3eUN6S3RfdHpEZFJOZzJBc2g4eV9wT1d3Q0xZ?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
+      "title": "CFPB reports to Congress on credit reporting complaints - JD Supra",
+      "summary": "CFPB reports to Congress on credit reporting complaints&nbsp;&nbsp;JD Supra",
+      "source": "JD Supra",
+      "published": "Mon, 14 Dec 2026",
+      "published_iso": "2026-12-14T20:43:37",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWEI5bmdHRklMS1l5Q2NkVlJvakpfekdwaGtHZlJUN2xNcHFRTWFxQk54bTlONWRKUC1UQXoyRlBTbGk1MVRkQ1FjcXFsZTFuMU1uaWJiTi05R1pjdXFaa1FJREJPVk5KY0FpVmRUdkFEZGk1UGZMZWpNcXFmNU03Slk1RQ?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -804,17 +979,6 @@
     },
     {
       "category": "⚖️ Regulation, Legal & Government",
-      "title": "Fed OIG finds CFPB lacked approval records for UDAAP discrimination exam update - JD Supra",
-      "summary": "Fed OIG finds CFPB lacked approval records for UDAAP discrimination exam update&nbsp;&nbsp;JD Supra",
-      "source": "JD Supra",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T18:53:37",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaGpNU2Q4UnlzNEZjMGxsbTlrc3dQYTFmUmw3dzhNZWZPeDREdFJ1S3ZRVUVsRklJQTN4bUdaeHdHdGNhb2JLdFlLNEpObFRJaG4xZWdrN2R0ZERKTEp0NnZLVUpZWDFNaFA0bWNIbXVGdGlaTEVHdTl6c3AxalJxTTBwMA?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "⚖️ Regulation, Legal & Government",
       "title": "Senate adopts en bloc nominations resolution that includes CFPB director nominee - JD Supra",
       "summary": "Senate adopts en bloc nominations resolution that includes CFPB director nominee&nbsp;&nbsp;JD Supra",
       "source": "JD Supra",
@@ -832,6 +996,17 @@
       "published": "Mon, 14 Dec 2026",
       "published_iso": "2026-12-14T17:33:33",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FTTJ3TFFzbjlTam1QNldkalBYc2tXV214dXJfX3I4aVY2SUpCTEZIY3ZMZHNYVy14c19ncVdsckNoZldvdzBDUlFEb3NWS2VYQm1SOTdCMGJNeW15TlhTN2xzcThtUTFmM3lxd3I4WUsyZWx3YUpRZmNBbw?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
+      "title": "CFPB Drops Controversial Provisions From Final Mortgage Servicing Rule - CU Today",
+      "summary": "CFPB Drops Controversial Provisions From Final Mortgage Servicing Rule&nbsp;&nbsp;CU Today",
+      "source": "CU Today",
+      "published": "Mon, 14 Dec 2026",
+      "published_iso": "2026-12-14T17:09:14",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejdRWkZ5ZVNrbnVWRzhfWVhjMW5yTmVoMmdwekUwMFMwVTFDVlA0STQ1R3FPS1JHRTk4amVtY2pMQjl3dG5FVDdXeFZEQUN4bFViMlVlVng1eWFkTmlmcmNiQ1NBeXNGeHdVNGI1aFV0ci04Z0I1Z1FPSnNsa0pERnFCS2FLZkRIWTN3N0hvaVRRUUJRNzljeUxsdTBHVnJiZDFPcDBkb2VJZWM?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -866,30 +1041,19 @@
     },
     {
       "category": "⚖️ Regulation, Legal & Government",
-      "title": "Efforts to Dismantle CFPB Have Cost Americans $32B, and That's Growing, Says Report from Waters - Credit Union Daily",
-      "summary": "Efforts to Dismantle CFPB Have Cost Americans $32B, and That's Growing, Says Report from Waters&nbsp;&nbsp;Credit Union Daily",
+      "title": "CFPB Says Finalized Mortgage Servicing Rules Changes Will Prevent 14K Foreclosures, Save Servicers $2B Annually - Credit Union Daily",
+      "summary": "CFPB Says Finalized Mortgage Servicing Rules Changes Will Prevent 14K Foreclosures, Save Servicers $2B Annually&nbsp;&nbsp;Credit Union Daily",
       "source": "Credit Union Daily",
       "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T10:38:03",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOW1nQVdBT0tQTU11Zm9RR3R6S3lrSXlzZDVQQTM0emM3Mzl2SEh6RndsaVpBcW53S3ZTVTc1SWExR1lIbHBSanRkLVMzal9zRDFIYTVGQ1E2T0ZmQllqUlpkMW1NVWxFdl95d2x1ODVRdVRyZWJxZDVpeFVTVlpXLU5WaG80cmhfVXRpQzQ1QnFaRmoxSzlhSUI1NGVtck9RazJFZDFTNmwwVjlwM1YzUkt3?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "⚖️ Regulation, Legal & Government",
-      "title": "CFPB Finalizes Mortgage Assistance Rule, Drops Biden Safeguards - Bloomberg Law News",
-      "summary": "CFPB Finalizes Mortgage Assistance Rule, Drops Biden Safeguards&nbsp;&nbsp;Bloomberg Law News",
-      "source": "Bloomberg Law News",
-      "published": "Fri, 11 Dec 2026",
-      "published_iso": "2026-12-11T18:03:00",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEF5bWxJNV90T2s3RjRXcWRkanZybW1tZ3U3cVhySXZQNjBtQ2ZPX3NBMmJPdnFsX3o0eXpRVGFnWFpTVFZPSUlFVjBHdEUyaXp0eWsxMWRYaDFNc0g4VTN5UWxZY1RWYTk5UkJsd1hBMnNIMDhjZVhuODVNYm9PRXJxSDNQWHdlZWh3R3plZF92bUVTTGJDdzVpNERLOFIyX1pGdkxvWQ?oc=5",
+      "published_iso": "2026-12-14T10:48:06",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGlQY2Vvdkw1MFpzMEpmOFM3WGlneHVoQURoMUEyVzVnYTM2M3Z0SU5MRmtYb0VSa3kzWkhnNU5xTEZEcGc3TTlMVUUycjVMT1FCRkVsWGFLUEZWd05pdDN0YkE2bERwZU1oQnU4NWZyT2VTUVlaZ3NwNzJ5S1pkSGZDMVRhLWFzZmk2OEZ4cXhtS2JadE8yWGIzV2NINUc0MnI2MEVXVkN4VDVOc0pnSC1JYmVBdGM0aEs5TjdJZTdXNXpNVjQ3SHF3?oc=5",
       "coverage": 2,
       "also": [
         {
-          "source": "CU Today",
-          "title": "CFPB Drops Controversial Provisions From Final Mortgage Servicing Rule - CU Today",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQejdRWkZ5ZVNrbnVWRzhfWVhjMW5yTmVoMmdwekUwMFMwVTFDVlA0STQ1R3FPS1JHRTk4amVtY2pMQjl3dG5FVDdXeFZEQUN4bFViMlVlVng1eWFkTmlmcmNiQ1NBeXNGeHdVNGI1aFV0ci04Z0I1Z1FPSnNsa0pERnFCS2FLZkRIWTN3N0hvaVRRUUJRNzljeUxsdTBHVnJiZDFPcDBkb2VJZWM?oc=5",
-          "published_iso": "2026-12-14T17:09:14"
+          "source": "FF News",
+          "title": "CFPB Slashes Mortgage Red Tape: New Regulation X Rule to Save $2.3 Billion Annually - FF News",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWpiU0ZZS0hLbVJFWWxPV2hKMFROM0RqNUFjWXVXM241NjZlUE5tSWlOUUdILWdET1Vfa01tTDZLVGd5VFpvMTVtU3hJRHgzcDhsTW1UUDJURDBMbmV2azd3X2dkVVBsYWQ3V1pHeldYcVBkd0w1cm9weFhNc1ZQWmNCS2NiYkNrb2dEcy1tV216U2ZHMkhHNWptX2hnd0dDRl9wZng4eHJIQVlHT3J0dVRRQQ?oc=5",
+          "published_iso": "2026-12-14T17:50:30"
         }
       ]
     },
@@ -923,37 +1087,13 @@
       "published": "Thu, 10 Dec 2026",
       "published_iso": "2026-12-10T05:00:00",
       "link": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/",
-      "coverage": 8,
+      "coverage": 4,
       "also": [
-        {
-          "source": "National Mortgage Professional",
-          "title": "CFPB Eases Servicing Rules, Projects $2 Billion in Annual Industry Savings - National Mortgage Professional",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSThDaVV3Y3BKb3NhbzUzbjk1NEZNWldQVXpZemJFZVpMT1pjR01ZQU8zNG5OalJaeGVNU3cxa09CaWJONVZpM2ZWNUp3VnJSVlNNU2doQXBaR2h2ZzVhbDcyeC1UVUx5S3BnX3JpLVl2ZF9MaVNLMlpHX1pNWlI2RnhDTmJxV0x3ekd2cy1rdWtaUzhDbWZBbzMtbU45NENGN3d4aHJTQjJNa1U4OTZLTW4xbHprQQ?oc=5",
-          "published_iso": "2026-12-11T13:50:53"
-        },
         {
           "source": "HousingWire",
           "title": "New CFPB rule speeds loss mitigation for distressed borrowers - HousingWire",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb20yT1h0dXVDbWFpelV1Tm9HejdRc2hJaFByNHgwYXpPcHdaaGVka19XOHVnQ2dPY3FadGNLMnV5aHR3c25ZNmZRZWRfQkZwYnBhT3FGVVh1ZUVnckp5eUpabUhIYkI4NmRIUGdRN2ZkeVBCX3pLaGU1V3VTeWNFX2VQdzhqbHpCTUJ1XzZGbWM5UWM?oc=5",
           "published_iso": "2026-12-11T21:20:44"
-        },
-        {
-          "source": "Scotsman Guide",
-          "title": "CFPB loosens mortgage loss mitigation rules for servicers and borrowers - Scotsman Guide",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdktKdkdsY0xiRThKY2NWNEgxbnhPWWM4SzMwU1d3RmtfakQxbVNNY3Vva3lPM0FCZXlmS0VxMkFtTGZyYUdOeGtMT2NzRV9JWi1CSHh3MVdYU0hpdWZNaG03SVh0MjMwZXgxa2FGa05BTVNRamxtUGhjUjZBZDhtU2FSblJ1S3lEOXhqRURVM3BNUUdkSXhLUFRnOV9lRGRJb2NUQXk3ZTJMZDg?oc=5",
-          "published_iso": "2026-12-12T07:05:13"
-        },
-        {
-          "source": "Credit Union Daily",
-          "title": "CFPB Says Finalized Mortgage Servicing Rules Changes Will Prevent 14K Foreclosures, Save Servicers $2B Annually - Credit Union Daily",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGlQY2Vvdkw1MFpzMEpmOFM3WGlneHVoQURoMUEyVzVnYTM2M3Z0SU5MRmtYb0VSa3kzWkhnNU5xTEZEcGc3TTlMVUUycjVMT1FCRkVsWGFLUEZWd05pdDN0YkE2bERwZU1oQnU4NWZyT2VTUVlaZ3NwNzJ5S1pkSGZDMVRhLWFzZmk2OEZ4cXhtS2JadE8yWGIzV2NINUc0MnI2MEVXVkN4VDVOc0pnSC1JYmVBdGM0aEs5TjdJZTdXNXpNVjQ3SHF3?oc=5",
-          "published_iso": "2026-12-14T10:48:06"
-        },
-        {
-          "source": "FF News",
-          "title": "CFPB Slashes Mortgage Red Tape: New Regulation X Rule to Save $2.3 Billion Annually - FF News",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWpiU0ZZS0hLbVJFWWxPV2hKMFROM0RqNUFjWXVXM241NjZlUE5tSWlOUUdILWdET1Vfa01tTDZLVGd5VFpvMTVtU3hJRHgzcDhsTW1UUDJURDBMbmV2azd3X2dkVVBsYWQ3V1pHeldYcVBkd0w1cm9weFhNc1ZQWmNCS2NiYkNrb2dEcy1tV216U2ZHMkhHNWptX2hnd0dDRl9wZng4eHJIQVlHT3J0dVRRQQ?oc=5",
-          "published_iso": "2026-12-14T17:50:30"
         },
         {
           "source": "PYMNTS.com",
@@ -992,55 +1132,20 @@
       "also": []
     },
     {
-      "category": "⚖️ Regulation, Legal & Government",
-      "title": "CFPB Tells Congress AI Use Is Fueling FCRA Complaints - ACA International",
-      "summary": "CFPB Tells Congress AI Use Is Fueling FCRA Complaints&nbsp;&nbsp;ACA International",
-      "source": "ACA International",
-      "published": "Tue, 08 Dec 2026",
-      "published_iso": "2026-12-08T19:15:57",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQVlNV1dieDRJdFJrYzM2YnpYVHNLTWRQQlpCaXRQTjdyOHM1S2ZTLVgzZFczMGhpZzhVNlhxdkxaNjV6M2dzVkJvYm5WWmtSVEphZ1I3bHpmXzEtdDNXS0hfQUZ0NkJGSFpWN01ManMtcmk3Ynd4SzFVMzNuT0JNSE1yZUJOMlBsdnFNLU9TZ1RnMHhwQVRVUzY0MXo1bEdRUnc?oc=5",
+      "category": "💻 Auto Tech, EV & Innovation",
+      "title": "CATL unveils seven solid-state battery patents targeting key cell design problems - CarNewsChina.com",
+      "summary": "CATL unveils seven solid-state battery patents targeting key cell design problems&nbsp;&nbsp;CarNewsChina.com",
+      "source": "CarNewsChina.com",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T11:02:00",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUxwUERhZ1ExRGZQeUp1LXBNcXdkV0hzUzJWQl9aQnNWdjVyMGRPSkFtd2RRRnUxYWU0ZWkzWnVsV2RkTDBQc2pEaTk1VUR5eDNiSDlRZUw5NHJaZEZaeHFkQlA2WGNuNWRGMkdUNzhNX1o5QmNZR0F5QWNOOGtmcW5kN2Z6eS0tYlBPdTZvN2Z5ZXp1dk9tQ2psNjF5SE9JX05fR0ZqNzBQWDJGTk9FRzAzV2lMN1VtaVE?oc=5",
       "coverage": 2,
       "also": [
         {
-          "source": "JD Supra",
-          "title": "CFPB reports to Congress on credit reporting complaints - JD Supra",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWEI5bmdHRklMS1l5Q2NkVlJvakpfekdwaGtHZlJUN2xNcHFRTWFxQk54bTlONWRKUC1UQXoyRlBTbGk1MVRkQ1FjcXFsZTFuMU1uaWJiTi05R1pjdXFaa1FJREJPVk5KY0FpVmRUdkFEZGk1UGZMZWpNcXFmNU03Slk1RQ?oc=5",
-          "published_iso": "2026-12-14T20:43:37"
-        }
-      ]
-    },
-    {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "BYD challenges design rights to JLR’s Defender in UK court",
-      "summary": "The challenge follows a Dutch court ruling that barred sales of BYD's Ti7 in the EU after concluding the design infringed on JLR's Defender.",
-      "source": "Automotive News",
-      "published": "Tue, 15 Dec 2026",
-      "published_iso": "2026-12-15T13:34:32",
-      "link": "https://www.autonews.com/byd/ane-byd-legal-challenge-uk-jlr-suv-1215/",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "Stellantis to halt production at 9 plants to clear crowded dealer lots",
-      "summary": "On the Dash: Stellantis production cuts will hit nine North American plants in the first quarter of 2027. Windsor faces\nThe post Stellantis to halt production at 9 plants to clear crowded dealer lots appeared first on CBT News.",
-      "source": "CBT News",
-      "published": "Tue, 15 Dec 2026",
-      "published_iso": "2026-12-15T11:41:26",
-      "link": "https://www.cbtnews.com/stellantis-halts-production/",
-      "coverage": 2,
-      "also": [
-        {
-          "source": "Automotive News",
-          "title": "First Shift: Stellantis scraps sale of idled Brampton plant",
-          "link": "https://www.autonews.com/video/first-shift-stellantis-scraps-sale-of-idled-brampton-plant/",
-          "published_iso": "2026-12-14T20:29:54"
-        },
-        {
-          "source": "Automotive News",
-          "title": "Stellantis to halt Jeep Compass production in Italy for nearly two months",
-          "link": "https://www.autonews.com/stellantis/ane-jeep-compass-melfi-shutdown-1215/",
-          "published_iso": "2026-12-15T14:27:48"
+          "source": "Business Wire",
+          "title": "Adden Energy Unveils Zero-Pressure All-Solid-State Battery Cells - Business Wire",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT2NwSEZsRDc5Yk5kUEJ0cUNfR1pVekJBR1JvWVI2X3V4WkZWNXl3QWYwN1Q1bEZwMC1rYlhMTmo3T2tjWjgzdjJMVjNRMjB5UmUzRGNwZHB3Snk4NUd5cURTcUpUWlJEQ3VJOWFaV0NDWDBkTUxTSzdRSmtXZUtwUlNNbldBRG9HTm9zbFFNUnNCajVUUG0xM0c2OWdRYVBUcURPQjJ1ckRmdW1oSzczSGJTS3ZlN25vaEp0aTJR?oc=5",
+          "published_iso": "2026-12-09T14:00:00"
         }
       ]
     },
@@ -1057,87 +1162,21 @@
     },
     {
       "category": "💻 Auto Tech, EV & Innovation",
-      "title": "\"We should not let them into our country\" — Quote of the day by Ford CEO Jim Farley on Chinese EVs - Yahoo Finance",
-      "summary": "\"We should not let them into our country\" — Quote of the day by Ford CEO Jim Farley on Chinese EVs&nbsp;&nbsp;Yahoo Finance",
-      "source": "Yahoo Finance",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T23:00:00",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE1qYVZ1dFE4bkdzTm1RYmMzMW4xVFRsOUJMYkVmakRSNHNQdGxwaGFKUENLUTRFcTItUXYzV1RMQ0tCemY3YU5vdERaNmxPajY2dFpoSU5VZW9NRU95VWdZa3dNaUMtYzZyNUZCWGdwRHUwLW5TdDBYTUdaVVJmMWZLM2stMXVieEZmWmw4TjFtUG1MQkE?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "BYD’s Longtime California Bus Plant Threatened by China Car Ban - Bloomberg",
-      "summary": "BYD’s Longtime California Bus Plant Threatened by China Car Ban&nbsp;&nbsp;Bloomberg",
-      "source": "Bloomberg",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T21:18:30",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlZyekNIQmFoNzZkUVpUTXA0cVhXeWRmVUdXaWFGLVBCOTdLSnpfLWFaZ1V4MnJsUU96WXpHbVNqVXFBWW5iLTZyOUg3QzhMSnMzdmM3U2dQLVhHekhRQnBpYUo4NTRReHFFd19JSTJ0RUczU1FDZDRodHJOazcwYTEzMmNteF9LeE9pSWNaMWVmV0Yxa2JxOG9TUlR1amxjbmhGT3pGY2hJWVZBaTEtQmZJTnA?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "Rivian takes $8,000 off the R1 Quad and throws in its Tesla FSD rival - Electrek",
-      "summary": "Rivian takes $8,000 off the R1 Quad and throws in its Tesla FSD rival&nbsp;&nbsp;Electrek",
-      "source": "Electrek",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T15:42:00",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fQXcwZjNXMk9IRzVBS09lLUpDLUdDbXVzQmtfVTNyRjFIaFFZMXJEMHlSOG9FWkxWdi10WWNKNTZwaXBsNUhtbmFyUWN5QVpGd05mOXRwMjJ6WHp6UHBkLVhoa1FEalNzeUo3aVBhQUI4TkkzZkxsU1ZXa3J0TnM?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "Rivian Stock (RIVN) Rises 8.8% After Stifel Note (Dec 11) - Gotrade",
-      "summary": "Rivian Stock (RIVN) Rises 8.8% After Stifel Note (Dec 11)&nbsp;&nbsp;Gotrade",
-      "source": "Gotrade",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T03:00:00",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWXYzX0luX3pFZ29mRWg2c0ZhYmhseGdZcVcwV0JERThzSzB4bzVleERSa1g1RWQzOHdwcnh1bjZwMWxyTlE3Z3FyOWtMNlVHUUtQUlRCeWNzOWplUjZuMV95SkZ3RUlpODg3ZWVNXzF3T3IzdnNJNUN2SWFJNEdxaw?oc=5",
-      "coverage": 2,
-      "also": [
-        {
-          "source": "StocksToTrade",
-          "title": "Rivian Rises 7% After Stifel Repeats Buy Rating - StocksToTrade",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uR3hwLVBxdGdQMHpDYkd2RFVQUVNLNDZjNVBhdEZKMG9MNzMxOVRNZW5oV2dSUUtTSkozVDlyMEhGQ0RkV2w3aERjZWx0V0JEcl9pTVE1ZmsyRmFUc3ZEOHVGQ1QwSFFwUHVNamR1MVY2a21GWlE3NmItc0RMZ28?oc=5",
-          "published_iso": "2026-12-11T14:35:00"
-        }
-      ]
-    },
-    {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "Rivian Automotive (RIVN) Gets Double Win From Analysts, Investors - Yahoo Finance",
-      "summary": "Rivian Automotive (RIVN) Gets Double Win From Analysts, Investors&nbsp;&nbsp;Yahoo Finance",
-      "source": "Yahoo Finance",
-      "published": "Sat, 12 Dec 2026",
-      "published_iso": "2026-12-12T02:32:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTV90em1XSElhTUJDY2dFZnAzd0ZnTG5YVHpacHc3TlpsYmhHcmZrSk8yeWFKVkdib3I4WXFuSklPT2k0azBBTDF0WGxoOWhLTE5lWWhHWk5pXzlXZWdJNE9XMGdtZVB3NkpKdFRyeGJ1a29VTmd2a2s1MUdES0haVzNTSEotZTIyUkh4Mk10a3FibldwRnRhZ1lpUC1hcUtm?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "Rivian Software Update 2026.46 - RivianTrackr",
-      "summary": "Rivian Software Update 2026.46&nbsp;&nbsp;RivianTrackr",
-      "source": "RivianTrackr",
-      "published": "Fri, 11 Dec 2026",
-      "published_iso": "2026-12-11T19:27:17",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5c2pNekpEems2MnJVYk1qeFptYjFvV1JXbzhUSHVvUnFQZkNoZzJxSHA5QV9EZVV5VWxCQ2VtajF4blB5WDdjMA?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "💻 Auto Tech, EV & Innovation",
       "title": "BYD deploys world’s first sodium-ion-powered driverless cargo vehicle at China port - Interesting Engineering",
       "summary": "BYD deploys world’s first sodium-ion-powered driverless cargo vehicle at China port&nbsp;&nbsp;Interesting Engineering",
       "source": "Interesting Engineering",
       "published": "Fri, 11 Dec 2026",
       "published_iso": "2026-12-11T11:04:00",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRVhmaWZUSXlmeXpybUhjWGVFZTZaWGxGX1NkLXpOaG5ZdVRUZzNYZU40c2x0aktHcENiQlpEQjJvYktFUTY3NEkyRTVyMGhIdmdnSlE1ZlpqZDZkRWpXOXVXVmNLZ2k4VDlnZ25JNmtCWkxHVHZjbGNoN3cwekVseFVDSENkb3BLQWc?oc=5",
-      "coverage": 1,
-      "also": []
+      "coverage": 2,
+      "also": [
+        {
+          "source": "CnEVPost",
+          "title": "BYD deploys sodium-ion batteries on Qingdao Port AGV in commercialization push - CnEVPost",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUnk4UEx2SjF6WlNGUEUzY1ExX0NaRXhlV3ozOERadUMzbTgtaDJ0VlBoT0NzUUtUeTJYSlJiZXZYTFNrcVloa1c5VlhDV3BocWFrN3RCM0FjdTBMOW1tZ2pYWlJyS0NRSnc2V3hPYVFlejYtSHN1UGp2TVU0TlVSYlVDcHJoUS14VGc?oc=5",
+          "published_iso": "2026-12-11T02:37:00"
+        }
+      ]
     },
     {
       "category": "💻 Auto Tech, EV & Innovation",
@@ -1163,30 +1202,12 @@
     },
     {
       "category": "💻 Auto Tech, EV & Innovation",
-      "title": "Adden Energy Unveils Solid-State Battery Cells That Need No Clamps - The EV Report",
-      "summary": "Adden Energy Unveils Solid-State Battery Cells That Need No Clamps&nbsp;&nbsp;The EV Report",
-      "source": "The EV Report",
+      "title": "Rivian Debuts Point-to-Point Tech, Driverless D2 for Uber - Kelley Blue Book",
+      "summary": "Rivian Debuts Point-to-Point Tech, Driverless D2 for Uber&nbsp;&nbsp;Kelley Blue Book",
+      "source": "Kelley Blue Book",
       "published": "Wed, 09 Dec 2026",
-      "published_iso": "2026-12-09T17:48:23",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPai1UdTFUNmN1VkJoNFhJd3l1TjVYS1Ytakc4WTNqRUN1TGtXRnVLOV92YVRNYy1SUDZkdkFGMW5XdTI2SUtoZ0VoYlpiQ0h1RW1sYzNjbWFDMnFyRENBZ1NhdnBPWG5FOHNrZG1XMVJMc1RwOTBuUnB3YndjelVlUzZB?oc=5",
-      "coverage": 2,
-      "also": [
-        {
-          "source": "Business Wire",
-          "title": "Adden Energy Unveils Zero-Pressure All-Solid-State Battery Cells - Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT2NwSEZsRDc5Yk5kUEJ0cUNfR1pVekJBR1JvWVI2X3V4WkZWNXl3QWYwN1Q1bEZwMC1rYlhMTmo3T2tjWjgzdjJMVjNRMjB5UmUzRGNwZHB3Snk4NUd5cURTcUpUWlJEQ3VJOWFaV0NDWDBkTUxTSzdRSmtXZUtwUlNNbldBRG9HTm9zbFFNUnNCajVUUG0xM0c2OWdRYVBUcURPQjJ1ckRmdW1oSzczSGJTS3ZlN25vaEp0aTJR?oc=5",
-          "published_iso": "2026-12-09T14:00:00"
-        }
-      ]
-    },
-    {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies - CNBC",
-      "summary": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies&nbsp;&nbsp;CNBC",
-      "source": "CNBC",
-      "published": "Wed, 09 Dec 2026",
-      "published_iso": "2026-12-09T14:00:23",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tLURkYkpDaWNZRkNleklmaU1yNTJrdHNwam1pUER6LVdBU3FyUnNoZDBaY2ZkQnB6M0RpZEZBVUhYdGl4VnhiZHVNSGJXdUNnempLRmVFeUEwVm9LSDZzNzctMjNfZDNPNGhj0gFwQVVfeXFMUHNIRUNmZkM4U1FrZFM0Tzd1QWJGT0pHTEwxblRaenpQMlhkSkh3bGY3OG0zWFBlNlhpYWh6TmhVM1pCcGkzTkN1RThsX3NSaXFRcUJfYzZ3cWoyaEt5YlpNTGVDaVVuclZBWldfall1WQ?oc=5",
+      "published_iso": "2026-12-09T17:42:19",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFlZVGJnWExjbHVYa1dXeURYb2tFdWM5NTk0ZTFNQWRfd0luR1N2X0lzelJONURUb3RHV3RxMkpYTmJ0MjlaQmJFTXFUaDQxU0t5SDVUUlNiQjVZcElYZUNzTktSTzV6aHAyRUdHNGFOV3I4R05oakQ5VzA2c2lkWktCc0I4cGxUcndMMFBQSQ?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -1213,105 +1234,15 @@
       "also": []
     },
     {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "Rivian Autonomy & AI Day Returns December 9 With Point to Point Expected - RivianTrackr",
-      "summary": "Rivian Autonomy & AI Day Returns December 9 With Point to Point Expected&nbsp;&nbsp;RivianTrackr",
-      "source": "RivianTrackr",
-      "published": "Wed, 09 Dec 2026",
-      "published_iso": "2026-12-09T08:00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPazR3UUd6MGgzc2NKUF9IVkY0dHpHZzlCYjVFNERETlJsNUVXRnU4MVhJUjkzZGs2MmM1N1Z2azhfMW1RbkpmSWI5WU5PSlI4bTZOc2taT2hMUVhla2V5T1F0S2hQNXV1UEI5UWNFc2hwVHhjNnJ1clNYT2laTXBKVGFjTkEySW9KNW1v?oc=5",
-      "coverage": 6,
-      "also": [
-        {
-          "source": "Edmunds",
-          "title": "Rivian Point to Point Autonomy: The Best Alternative to Tesla FSD Yet - Edmunds",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQmdIV3JaQmZld0tCMlNlNV9VUUlMWEl2eE1GS2ZzelBhYTBzR1FJSGRYLU55bHFhTHNRNGdodExOTVlFai1qX3pNcXROSmg2NXRmZGF5MEppXzJIZElKZ2s2NVRUeFhjWHYtWUdoVzZUcWNsaGdtWlQ2VzVNZnotLS0tOS1TMzctOWNrdA?oc=5",
-          "published_iso": "2026-12-09T14:06:41"
-        },
-        {
-          "source": "Kelley Blue Book",
-          "title": "Rivian Debuts Point-to-Point Tech, Driverless D2 for Uber - Kelley Blue Book",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFlZVGJnWExjbHVYa1dXeURYb2tFdWM5NTk0ZTFNQWRfd0luR1N2X0lzelJONURUb3RHV3RxMkpYTmJ0MjlaQmJFTXFUaDQxU0t5SDVUUlNiQjVZcElYZUNzTktSTzV6aHAyRUdHNGFOV3I4R05oakQ5VzA2c2lkWktCc0I4cGxUcndMMFBQSQ?oc=5",
-          "published_iso": "2026-12-09T17:42:19"
-        },
-        {
-          "source": "Gotrade",
-          "title": "Rivian Stock (RIVN) Falls 8.7% After Autonomy and AI Day (Dec 9) - Gotrade",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZHFLN1RNb1k5MlRKbWticExUU1lodkRxOVpLMTJkRFJudVpEUlRWRGtwY0dTeTAtMEh0SENwNWx1a1N1ZkR0cnljWl9RTVVwOGViVExTQzAtQUpwN1pERUhhZ1pfR3FNMnNZV0hmRXh3bGNHeW9HdXZIQmlmWVpXdg?oc=5",
-          "published_iso": "2026-12-10T03:45:00"
-        },
-        {
-          "source": "CleanTechnica",
-          "title": "Rivian Autonomy & AI Day 2026 - CleanTechnica",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGTHctbkxBVGpFMEg0QnphQ2xCSGZHdzVJaVhvVjJxSWNDUVRjT0cyNV96ajVLNTlIbVNFM2ZCU21hTGF2Qk11YWxSeXktWlA4SmhFajJmOEdoMHpwd2tBQ1dmZHV1V3c4b1A0TUVMendrdmc?oc=5",
-          "published_iso": "2026-12-11T04:50:27"
-        },
-        {
-          "source": "RivianTrackr",
-          "title": "Rivian Autonomy & AI Day Promises Graded One Year Later - RivianTrackr",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zYThfdDZfbHRVNzNvVEc2MXA4aFJHMkNtTWlBT0p4VC1wWURPRm56ZmVaendDSFpYaW9HODRkNVJubzktaFRmYjBnVEtqV1R4YmVFcFFXUVRhdFRtUmVGZXQ5Wld5b1FhbnIxandnRlVBaDVfNGdXMQ?oc=5",
-          "published_iso": "2026-12-14T21:45:47"
-        },
-        {
-          "source": "Cryptopolitan",
-          "title": "Rivian unveils D2 robotaxi for Uber and launches hands-free driving - Cryptopolitan",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFZF9yUTRvYmJ5elJDdUp6UlR5cmRISGVNR05icnh2RXZxSDF3d0JoRmF3VVdDWG01SHVVQ0tQYXROY1NDVzZlN19IR0Z2SWNpLUZFWmFscFRCdERVcWRyUElLczFEb2ctNGVPa01lNlFiZ2xQNmY4T3ZibmtOdw?oc=5",
-          "published_iso": "2026-12-15T01:29:53"
-        }
-      ]
-    },
-    {
       "category": "⚡ Breaking & General Auto Finance",
-      "title": "AFSA & Cox Automotive see auto finance getting sluggish as 2027 finishes",
+      "title": "AFSA & Cox Automotive see auto finance getting sluggish as 2026 finishes",
       "summary": "Separate measurements from the American Financial Services Association and Cox Automotive showed the auto-finance industry is slowing as the year winds down. According to results of AFSA’s latest Consumer Credit Conditions Index Survey (C3 Survey), the Net Improving Index (NII) for current overall business conditions fell to -39.5 from -5.3 in the second quarter, the [&#8230;]\nThe post AFSA &#038;...",
       "source": "Auto Remarketing",
       "published": "Tue, 15 Dec 2026",
       "published_iso": "2026-12-15T14:59:01",
-      "link": "https://www.autoremarketing.com/subprime/afsa-cox-automotive-see-auto-finance-getting-sluggish-as-2027-finishes/",
+      "link": "https://www.autoremarketing.com/subprime/afsa-cox-automotive-see-auto-finance-getting-sluggish-as-2026-finishes/",
       "coverage": 1,
       "also": []
-    },
-    {
-      "category": "⚡ Breaking & General Auto Finance",
-      "title": "JD Power 2026 Study: Lexus, BMW, Chase, and TD Auto Finance Lead in Digital Customer Experience - FF News",
-      "summary": "JD Power 2026 Study: Lexus, BMW, Chase, and TD Auto Finance Lead in Digital Customer Experience&nbsp;&nbsp;FF News",
-      "source": "FF News",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T21:25:30",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQkUzTi0wUjhuUkE1VDdzQy1POXV5eVRFWERpeExkcFk2ajA3TnBpU2JVYy1aUGpDd0trb1hDQ2hFMVo5T0FqSTc0d3lFSEZFeHRRU0JWSFZOTTdmZTMxcXdfVGcxVWVMZGtDNEZKQjY3UHdreXB2NzlaMUNibFc1NGI1Snl4MThNbUczOEYtc19fTnEtRExNNFYyVlpmUWlwMGVFMkVsbWRENk9PYWlPcHc5Zw?oc=5",
-      "coverage": 2,
-      "also": [
-        {
-          "source": "JD Power",
-          "title": "2026 U.S. Automotive Finance Digital Experience Study - JD Power",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTdhUmFQQmV4U2hUVnFUaVg1UUZjbWQ2UU1sQXNQZzhzODNVMFBEamxjQVd5ajFoSjU4cHFPSDNGelk4YkpkYWw2a1BFZjN4SEZWQ2tFeF92dXlmNkRkMlZtVVdGeTV2OUVOb2NfTHByVW5LYlcwRmhFbzJkeUdzOExBYzFmZWVfM29tbVFPVzlyWUJXYVRtVDh2WGpJZVd3RjNJ?oc=5",
-          "published_iso": "2026-12-10T12:00:00"
-        }
-      ]
-    },
-    {
-      "category": "⚡ Breaking & General Auto Finance",
-      "title": "JD Power Automotive Finance Digital Experience Study reiterates consumers’ demand for account security",
-      "summary": "Just like when someone locks the door of the actual vehicle, automotive finance customers want to make sure their information is secure when they interact with their lender websites and mobile apps. That’s the crux of JD Power’s 2026 U.S. Automotive Finance Digital Experience Study, which evaluated customer satisfaction with auto finance websites and apps [&#8230;]\nThe post JD Power Automotive Fin...",
-      "source": "Auto Remarketing",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T15:43:49",
-      "link": "https://www.autoremarketing.com/autofinjournal/jd-power-automotive-finance-digital-experience-study-reiterates-consumers-demand-for-account-security/",
-      "coverage": 3,
-      "also": [
-        {
-          "source": "StockTitan",
-          "title": "TD Auto Finance tops JD Power website satisfaction study | TD Stock News - StockTitan",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3pqVjBNSHBrZ05nNjljOFdkV1QwbUxyTHFiZjctdFZSelJjalF3Z1liRmFsaUVjZE9hOXh6ejBYTUY3RUZzcjRVanJfMFFnLV96aEplOHBHZmxzb0M5a19BVTAyRTBfVVdJeHZMZ2FNSFNwTzN6VDZXdWFfZUFUMzB1ZV81UWlWZ2Y3OF9vYXBEdG03VkMzWGFCX0liYkRoaFpPN3JwczlQNG5uWi1BSnhKa2M?oc=5",
-          "published_iso": "2026-12-10T13:37:00"
-        },
-        {
-          "source": "Financial IT",
-          "title": "Chase Auto Ranks No. 1 in J.D. Power 2026 U.S. Automotive Finance Digital Experience Study - Financial IT",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTld3V1d4ZDFuck56WmVlU0ozeE81NkM3N2toVl9fTDU1QnRTajFSTU14MDFiOVpRUmRKaGpYOHBlTDROeGFadlltOThjSmoxSlZKQW1sSVB5ZHBxbHJvWUFseklsN18yXzRBOGVVS19VSTdwa2hsQmgzYkpHZEVjQUM4T01lekN4d1RHR0RNbDZna2ZHeUNrMkdOVGNta0dlSFVqOTNhaG5QeHVsd1FGd25DSWVrR0RtMnl2TU9n?oc=5",
-          "published_iso": "2026-12-14T15:36:30"
-        }
-      ]
     },
     {
       "category": "⚡ Breaking & General Auto Finance",
@@ -1326,49 +1257,223 @@
     },
     {
       "category": "🌎 Trade, Tariffs & Macro",
+      "title": "Audi’s $4 billion Georgia factory wins final approval from VW board",
+      "summary": "Audi's first U.S. plant, a $4 billion Georgia factory, won final approval from VW's board, aiming to cut tariff costs and close the gap with BMW and Mercedes.",
+      "source": "Automotive News",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T13:31:04",
+      "link": "https://www.autonews.com/volkswagen/audi/ane-vw-group-approves-audi-georgia-us-factory-1216/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🌎 Trade, Tariffs & Macro",
+      "title": "Auto component exports to North America rise nearly 12% despite US tariffs - Business Standard",
+      "summary": "Auto component exports to North America rise nearly 12% despite US tariffs&nbsp;&nbsp;Business Standard",
+      "source": "Business Standard",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T13:28:40",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbm1SdVNNd09uZzNtS2tpMnVsWGdKOVVtT1h1SVVLbW5mRTViY2Via1pkc2U1RnBzaC11UnZKWnF6MzBLaVhOVXpxVzFhbEhnQlpOSk1oajBLYUN2My1sWW1DQlhCTE9pWDlYTFJOS3N4QWlzcGY4NlFXN01GRV91NF9lZWhJRmZXcGlPMU9ZTWZtN2dWWGpCMVBkT1NuelVXUkdzRm5zaFQ1ZVlvWGtyTk5aRE02TjJIV0hOamxyVWIxaTREV0E0SFg3WHBSWnI1OUJsVEQxc9IB3AFBVV95cUxONGowWUM3ZUs4M3ZkVElpNFFBd3BvTjhZQ19HME9MVHhOUF9ibHZhN1laUWVaaVBqNEhGMWFnNG1lTG9tV3d4SE5vVVZucTltTEQ4eG9odC1zRWp3QTRnOVVmQWZIU1NZZEZ1dlZSRUJFb3E2UURHV0s1VmRCbkU1TzRsb21zdGItUHZ2WEQ0bzlMbUtpbWRjQi15cDZBUHV5MEt6OUtDNVE4LUl3WktqTlR3SlA5c0VlV0Y4SGc3dDJhaXRRUUxjeW44VDZUMnhRcF9wOGZXNWNZcDho?oc=5",
+      "coverage": 2,
+      "also": [
+        {
+          "source": "Livemint",
+          "title": "Auto part exports to North America grow at a four-year high despite tariff turmoil - Livemint",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDhSZFBZLV80MzBJWEtWemNNQWhrT2ZGVl82YWtVVHE2UlRhZnhJT21RNkp1VG5NTmY1TG84Q3VjS1lmLVgxSVlyUExfZDlDR1NZbGJMS1dMbHhRUkMwYTBHajdXVnRyOXN3M0FxTDhDcWEtOHRqeUo3STczMndteDlmV3l4T2dTdy1haHg3OE53UjI1aW1DSEJ1ZnpEMGlDNk9PQk1PRTZGdkZxMlHSAbMBQVVfeXFMUDlGc2FpSU90ZzVrYW8zRnlmeUZvY3FSU3JmcG85YlN0TEloMmJMcnprdy1TcnpKQUVBVHc1alZJY1ByRGhHVi1RbVdUY2tESE1DaHNSQ2ZTVWk5M3NCT241WFBNVzh2a3FnNnFydGpOSlJwc19vT2VJaS01NnRCbU44SVRMRldxdDZNUGhZYkt5QkZGM3pkU2RsVlAxdUtueE1qNUd1YUozQXRtTFFNTmdXVlE?oc=5",
+          "published_iso": "2026-12-16T14:30:09"
+        }
+      ]
+    },
+    {
+      "category": "🌎 Trade, Tariffs & Macro",
+      "title": "Indian Auto Parts Could Face Another 10% US Tariff! ACMA DG Vinnie Mehta Explains Why - Business Today",
+      "summary": "Indian Auto Parts Could Face Another 10% US Tariff! ACMA DG Vinnie Mehta Explains Why&nbsp;&nbsp;Business Today",
+      "source": "Business Today",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T13:09:01",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSjI4Vm9IcmNoVHBlZzBmRVg4YVZSMXd2VHVta3M1X0Z0QVNma2pJSXA3OXpmMnRLZ2tBMkhTQjZ2MU5IcVpkNTVlZWdOTkVxTVlDVW1Tdi15bWNKS2l2azN2RzRoZzlhejF6T0NLS2lLUWRkb2tQSXZ1V1NYRC00S0lmV3dwc2xCWlRubllaQ1BjZGtNRm93QVpoYjRnbFQtX01EX0p4UEI1SERXOE04MTFCcG1vTmsyY29BMG95Mk81TkNSNnBBOWxYNWlSNGxPT1dKMTV5YmlPMGdOOUoyRi1rdi1NeWEtTllhRUN5RQ?oc=5",
+      "coverage": 3,
+      "also": [
+        {
+          "source": "Autocar Professional",
+          "title": "Indian Auto Components Could Face Another 10% US Tariff: ACMA’s Vinnie Mehta - Autocar Professional",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2QzS3ExNmxFVnRVejVFRXpPLWVwdkwyX1I5Zkw1TUE3b2RfNXc0T1JpejBuYklndDg2UlpMbWtsTDFVbmRqSmdiSGk0OXFaNUZMazBpSmVfbEQ1dng1SzJOdlJ3Y0l4eVB2YzhaaFVLTkwzdE55U0VhUlVqSEtpTDQxcDFtZ2Vkd3Jaay1keW1jNHlNTVVBWExCTTZPWDN5Z2xtUHRDTUJpajVseHJ1Q0RkbEZYU0QzdEdv?oc=5",
+          "published_iso": "2026-12-16T07:55:07"
+        },
+        {
+          "source": "BusinessLine",
+          "title": "Auto components may face another 10% US tariff - BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT0lvMEFtUU9La1hUVW81Nk1fWEl6ekNkbzliXzBiajMyMDZSUmxZcGFKVzlDZzNwZUIzQWpfMEZxdUxEcnRBMzFoZGJOWkYtS3FyYnBsekRJVm1kWnZ0QXlwMTVKY2RYZFNJc2ttQi1xRFpxVDRGeEU1c3ZYTVU4al9WY2RSeUtvaktDZU03enpkNXk2QmUwQVJpa3hIdW5odVptRFRoV0tWeVJNdFI00gG2AUFVX3lxTE5abnFldUVZWEpPdVU1Z0JZUEYyTEFUd1NUb1BJTlh0WXg0N1FCVFlxNFYwajFPSUpmODVFM1hPcmUtS1lRQy1tdHNEOU8tWjNRNll6N3R6bGFvMEwyZEp5YlJ4ckJuMktXOVhubUJwMlVaZk9Ucm5lbjQ2ZTEyRF9Hcm1PQ3MxN2F3TEwzd2tRN1pCVWRNSmlTN0JpUDdsa0RUSXhpSjVmdjhQTmxZbk1oNENxZmlB?oc=5",
+          "published_iso": "2026-12-16T14:44:39"
+        }
+      ]
+    },
+    {
+      "category": "🌎 Trade, Tariffs & Macro",
+      "title": "Mexico leaves G20 without U.S. trade deal as auto tariffs stay put",
+      "summary": "On the Dash: U.S.-Mexico trade deal won&#8217;t be signed at the G20, leaving auto tariff relief on hold. USTR found\nThe post Mexico leaves G20 without U.S. trade deal as auto tariffs stay put appeared first on CBT News.",
+      "source": "CBT News",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T10:38:50",
+      "link": "https://www.cbtnews.com/mexico-leaves-g20-without-deal/",
+      "coverage": 3,
+      "also": [
+        {
+          "source": "Latest news from Azerbaijan",
+          "title": "Mexico leaves G20 without US trade deal as tariff pressure grows - Latest news from Azerbaijan",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSkJjcWRuOWxISDhqUHFNYnBCdnl2TGhCQU9fbU41YWR5WTFPR0I1R0ZOWEJlVUZHUGh6RmlULTBhdWJvbEVUc2t1YWlGMVlMVVFVUEJ0NG9wTGVwY2g5a0ZsdmZUUjBrTGZBRlJwZEI1WURXc3RpTFE0U2hGY2xWYl9mTVRwVnIwZW9ubzhn?oc=5",
+          "published_iso": "2026-12-15T17:07:11"
+        },
+        {
+          "source": "Reuters",
+          "title": "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONE9VSkhUUE5rMVptWVdQV3ZFLWNhUDZHUEdzUDNiTElnczd0WVVIYjFCb3JRUzdLTU9Sd09yaFIwRWFvYWw1TGFwR3NWdTluSzd6U2JZTVBobVJ4NVA0SDRLQk9PcVRSTFl2WVlPWk80TFRKWW5VOFFpRGRsblRpN2RYZ3l1Z21VWW9URk1XOWFVQktyYTFnbDlKRVV2bkE3bUl3Z3k4VkRYSE9PcVN6RzVEQmR3R1hPbTUtUlZMWTNwVEF3YXhIYTd1d1JnUQ?oc=5",
+          "published_iso": "2026-12-15T19:06:51"
+        }
+      ]
+    },
+    {
+      "category": "🌎 Trade, Tariffs & Macro",
+      "title": "Trump says India to slash US tariffs, buy $500 billion in American goods; coal and automobiles in focus - SME Futures",
+      "summary": "Trump says India to slash US tariffs, buy $500 billion in American goods; coal and automobiles in focus&nbsp;&nbsp;SME Futures",
+      "source": "SME Futures",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T09:54:44",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGhZOXFHcERhWnJfWmFjbTBRUV8wWWV2OFlHMlZfN01CTG83MmlNQkljYUtEZTdZa19aTjJyQ1laTlJ5alJodWY5LURtYV8wWTM4WFBiYVlfSnlJaXhaTklCRFJocjlzaGx4V3RKTHR2ZzYxRTdrM2NSR1JlR3JmY2Q2NUd6S2YwU3liQUQ5R3Z2eHBNb3F4b21kVGtGSHloQ25UTFRpbnIwTkxxQTYzdk9ycWxubTRaY1I3YzZqUF9XZw?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🌎 Trade, Tariffs & Macro",
+      "title": "Bharat Forge, Dixon, Polycab And 20 Others: India-US Deal Gives Exporters A 17% Tariff Edge. Which Stocks Stand To Gain? - NDTV Profit",
+      "summary": "Bharat Forge, Dixon, Polycab And 20 Others: India-US Deal Gives Exporters A 17% Tariff Edge. Which Stocks Stand To Gain?&nbsp;&nbsp;NDTV Profit",
+      "source": "NDTV Profit",
+      "published": "Wed, 16 Dec 2026",
+      "published_iso": "2026-12-16T05:45:02",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQa2NYSUE3S090MEVpam8yV0RFYjUweU9CZ3lmcm1JYS1ZaUtxMkNuN21aMkk2bE55eVAzS2FqN2ZFRlBTVGI2dUhCWHFIYVpod2I5cG92X1hCTUwzV0lxeXFmYnJCNzB3a3NNR3h3RG12aTNUbFRDNUZraWttamE4Ni1mZExSRnJRVkMzak5tSnJ3b1NyWC1Xd1BNSUlIUjY4cmVMd1NNdkpwOUNXN0xfU1U5NWIzYThaUVJxVS1YNTlfV09IeUtoaXFkUWRmUkJnOUFMNi1CUGJLYTBXbkJVdDNmeDRxS2dXZnlya0ZueVJudjJOR0dwM1FEeEhXX1k2dFhIU0JwOFFUOHBYVnNpU3VvSVctemQ5YmNRX0dzSdIBpwJBVV95cUxQNDdoNEowNWFJLUVoSkNJZkNzOC1vMktzdkNsZmxqODljN29Od3VWLTg4c1JWeWdzc2VtOTg5Qy1IWGdwTmttMWVDYmtSN3pLNjNHMkRqMk9oUV92aUhmRllJamlYbzNaUTB6djhITWdRcFBXbzVydUJxWURkekRucl8yWEZpT2gyck01eTVPQU9pRkVHX2c2Q0dCUzdnYnpMeDlZMkxteWdINXZEY01USTdJMkhjVjg2QjZsaVVhelBObHRyVWpiRU9VX1ZaOHlxNUFXLXQyeG1Odndub2xpVVFQdEs1M0xPdTd3WmFIUGZ1N2psOWhkOWRBLS1ESDFXWm9hS1E3N29pdDZSRWVyUUZzOUJPRjZpcDFVTGs3YUhKbXE1ZkVr?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🌎 Trade, Tariffs & Macro",
+      "title": "Carney rules out a bad trade deal with Trump, who says an agreement is likely but must be 'fair' - Yahoo! Finance Canada",
+      "summary": "Carney rules out a bad trade deal with Trump, who says an agreement is likely but must be 'fair'&nbsp;&nbsp;Yahoo! Finance CanadaTrump Slams Canada, Mexico in G20 Closing Remarks: ‘We Don’t Need Anything’&nbsp;&nbsp;NewsweekGreer to Meet Canada Negotiators Over Auto, Metals Trade Dispute&nbsp;&nbsp;Bloomberg.comCarney says Canada-US trade deal will take ‘a few more rounds’ of talks&nbsp;&nbsp;Poli...",
+      "source": "Yahoo! Finance Canada",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T22:55:27",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTTF6bEpid2RycEREXzdFQXlkQno0ZF9FYmptTmtjTVNXRmFyaWF4dDhMZnFzV1hVNFRSM0ZlbGpzR2xTamhNbVVpVHEwY0hhSVZENkZXRkVJNmxLd2xqVlY1QjNuRGFWQml4TFE2UTVZWDVGa08zY2JfUTVTd1VHejVB?oc=5",
+      "coverage": 11,
+      "also": [
+        {
+          "source": "Reuters",
+          "title": "US and Canada made no progress in trade talks since last month, says Carney - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZVp0cjVIM21xUXZfSGlsVXBfOGZ1M2J5amZTLXIycXo1MWFUbjhDZzA0cEQxb2NpN1NsV0xQaHlKdUplaHowUHNIV2wxZlMxUHpETUJTOGN2WkNCTkNUckxLM2w3bXZ6UWJEY1pHVDhzSXJRMk1fSUc1LVV6OHlwTG1xWVlPZy1OdFIyejkwRlZkZEhuWEFrUkx3a1hPY0xVVUlXTXIzWUNnR2h4ZHFiMGx4VkJudU03aXc?oc=5",
+          "published_iso": "2026-12-10T16:38:19"
+        },
+        {
+          "source": "The Times of India",
+          "title": "Canadian PM Mark Carney said the US and Canada had made no progress in trade negotiations since his meeti - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxONWlWMDBlWW9GQXZka0hnSlZwZmlkZGp4aVRsS1NVS0JKeXB0d2VjQVdNZFpTNktEejg2eXpYV05qN0dpekJXX3FSMEJtWlJnN0JFbC1GN2RKWkJORkplYU1Mb05xWkp3VEtEeTdFZ00wR2R0U09lWnNlZzk0TDhkdzNSZjZQVTVvcVdUNFdpOEZTLUNmV3A4TVBTaTdBNkJYT2I2eWZEaF9QVDBucHJlNkZqdkVkQ2NvT3R4M1VseWUzd3Uya0xtV1dZal8zRXU4NGE0R0JWZXdlN2NacGxreXNsY3M4LUg4OUVkQ25VLWNvcDZBbmlGOXA3Qk9lUGtVbnZVZXZJSUN5N0dlYmxrTVF3QklwR29RblJuNWVDS2ZfRHFRTU1vYU1vNEEzbFZtOVhEcUxmN2Q3MjFBVU1xRTc4a0EySnl0dlBfY001Q29PYzIya1Q0TUpqY0F4d1ZmWExieXRCQnVBYzd6blc1V296eUdadHZFcXQxV21PYkJsRzBOVU5nR0VPclRoaUJnbmpTeVBuZ2F3YVh0all3VjNQYVE0VkIzVXJ5dUlJNVFoY05xamp3NldSblRHbkc2TW52b1Q1U3M4bS1zNjdwSkh1Y9IB2ANBVV95cUxOYXFyWTVJUXkwNFo3VEx2cUJYMEVqV2VIX0lwUTdjZ050S2hJLVRwcjJTZVgzYWFLWTRqazdTSlRMRmxVY21XVlR1MWl6MEJxdzZzdWJIRDRlQ0FwZGt1Yi1HV2xKdlJaSGV5RHRXTTdVcjV5RTRTYTE3QVlOOW93d3gyYUxPNWtSQi1iMW1WX2dVOVVQTU5kTkE4UUlCaXZIQkZOVUVtdmhqVFNHRUhKd0h6QmZnRGVjaU14M19FaEUyTEdESTZHLXVYcGxWT1ZvTXdBY3VhTS1TZnoxcERQaVVpZ0dtc1Q2U0dIM3RGOUo0MTZtNVBTSE1Zemt3LVA2cDVCa3ZNLTFTZ01oSTdYUGYtTnlxYzZTOWhfV0l3MTBSbDV1T3A0cWVialJBbEpNRHFoS3h3NUthVGU0Mk9ac1Z4ekRET3F2UG04cEJpUTRrRndSc2lEV2E3aFlNOVlRSjRJY0VuQUp4VHdER3FaVzBWekRUTWc5ek9ldkNueURxNUt3R2Z1QUVUcTBZM2Vac2lhTlRoeU5ITHA3b08xWjczRURHMzdQc1R1VENwbGNwekRkd2R3ZHM1T3g0WDRuZlhaMkplQkNTTmRoMUUydlpxVFU1VjUx?oc=5",
+          "published_iso": "2026-12-12T18:23:00"
+        },
+        {
+          "source": "TRT World",
+          "title": "Canada rules out 'bad' US trade deal as negotiations stall - TRT World",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTaEs0bUVCVDJEVDhGREFtM1VvX2JXM2NPQ29wWGNzYVBzU3l1Q0ktbzlkaHRBMjFwRUtab2hXYnhrOXBiTWpKVVNkSkdXM3lkX0gwSk4tMjM?oc=5",
+          "published_iso": "2026-12-15T15:37:38"
+        },
+        {
+          "source": "A News",
+          "title": "Carney says Canada will not accept bad trade deal with US - A News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUGI4Q1c5UFk1YXhNM0lUNjNBZFFKeWdzR0g4a2hJejk3X1I2cW4xZ2F0SDBGcjRKSzFCYjZvcHgzQ0pSblg4QlE2NC04dzlERWllclQ3NzlRZUtzWldLMlA0cmRERVlnRDUwSWZqbXBZa3FnYy1XZ2xKVC1Hbzg0Rklzdl9YZnNLRGNtT1haUUVER29vQ0IwT05RempMNGNl0gGmAUFVX3lxTE1TNnVNRE9Dcno4TTZGS1lxUk1vaGRaNmZTNkk2TXRRMEh0a0plRkxVRWZjQkk5MFB5alZMUUdQa0czaGt6SVB5WGhPY1QzQmpxcV9tUWtGS0ZxY3dfZ0kwSmVBT3VONDlSU3lHaXhUelB0Q3dOd0FBa0FOYVg1YW4tY1NtSmQxNldtN3lUYUVlMkxaWV9UX3NKR2MyQUNSdl9iVXFINWc?oc=5",
+          "published_iso": "2026-12-15T16:14:39"
+        },
+        {
+          "source": "Automotive News",
+          "title": "Carney won’t sign ‘bad deal’ to avoid higher auto tariffs",
+          "link": "https://www.autonews.com/manufacturing/anc-carney-says-trade-deal-landing-zone-possible-cp-1215/",
+          "published_iso": "2026-12-15T16:49:24"
+        },
+        {
+          "source": "Antigua News",
+          "title": "Carney rejects bad US-Canada trade deal as auto tariff threat looms - Antigua News",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWDlPbDdnWDE3UFdHcG5QV2FLMzBBc05ILUtkZWREdTV5Ml9hZTFXRzJRb0hTamR6Tl9DUzUwWXVBMjdfSzdjWl9Kd3d3SXV0UGNvclR3d2k2M01FS3MzSlI0VDR4cmlCY3M0alBJcXJ5ckFOOFVWNnJ2WllKc0JMOGx3?oc=5",
+          "published_iso": "2026-12-15T19:05:00"
+        },
+        {
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "title": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit - ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlNGcklvc04zMXJrYVFadDNIZHFuUXpkeW1CX25yYUpDWkpBZDVfU01GUk96a3lXcTU0LVBPNWFTYXQtRjk4cTlvN0s0c3d5QmNrcWtJQnZDMjJMdk1NMVVseV95SlVseFI0Y2RDTG1lWHJEQWNmQ1JIV0l0RWlvLXctLWpVYUlaWF9MRVFDbFJxb1VNcHfSAZsBQVVfeXFMTUY4M1RkRWd2R2R1a0lFUmlQcWRLVFFzY1RmZVZZWEs3M0tJckk3ZGJtVHU2REF6b1JWaUxUUjZTWldUcE9OQk0taHlORHlzaERaM2xPT0FXTGxWdEhhTnJGZGcyak5QNkhvZGYwbnBQWUVCbzZ3QzhCaGpvR0FZNkdpOWo4U1VhanU4cFRpTFJJNzhmbnpQZDdFWUE?oc=5",
+          "published_iso": "2026-12-15T19:51:04"
+        },
+        {
+          "source": "CBC",
+          "title": "Carney says he won't sign a bad trade deal just to help U.S. auto industry - CBC",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WLV8xV3ZmVFdSTWJuSVBYSzd6VGFDSVNJdXB2ZWpFQkRLUGhMZU5WNjdzQUU1NWkwSWNJR1UwNXZpVXZoaGpUbENLTHRLcWpMS2FqUWVQcUNlQVN3YU1NSUZ0TDRUc1loVDJ6a1ZOanp5bHRCeWJ4dXVydTM?oc=5",
+          "published_iso": "2026-12-15T20:06:51"
+        },
+        {
+          "source": "India Today",
+          "title": "Carney says no progress in US trade talks, 50% auto tariff looms for Canada - India Today",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkhUaFBOSV8yQnl4M3RrNVVTUFpOOUNKQ0UzS3UwV2JaejlDMUNqMGo3MDczT2FFMTBYdmlNbnlmdzI1Ym50VnhRQ1JoakVYWjA5V2lVSWh1WWV4TmRYTkVLaGJVbnlkY2xRUjhERFpWYVFNRnAtbHJDUWVPWkxHM1NfNUNDZDZidWpEMy1BRXoxd1F2RUNjWkFpeHh6R2ZoSW1xRGFXa3diUnROdHpNNm9ZNVc1Z1NscU1uRlN3NGRRZjTSAcgBQVVfeXFMTUEwX1p1bHBySW5oLUN3bzM4YjJmVVMxWGZhcWhzeWlaMVNILWxuNHZFVDNQampjdExRNXZHY09xNVNYSWJPbTVfUzFMdUZDY3FnTlN4cjlva1BseU9JNk9vd2tLSi0wV0lMVWJacjdLeUhzcjFBbWVWR2xMeVptYTFDeWRteU1tS1ZLRDc1RWtSUHNBLUtBeW1wYmR2RGpEQkJUdmJTMk9UNVRsaVhKY204WVlTOGMwS1pGcmozenItbFVuSEIxYmw?oc=5",
+          "published_iso": "2026-12-16T06:33:23"
+        },
+        {
+          "source": "Philippine Canadian Inquirer",
+          "title": "PM Mark Carney says Canada will not accept a bad trade deal to help U.S. automakers - Philippine Canadian Inquirer",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkxmZktRZDZkY3BGcTdVWC1LX0pxR0ZwbTh4NGw0YWp4bGNIZmttV0hCOEVvcC1oOXhnZjFsRG5tRjdiaHN2a0pHNkpBSzVVdU1ha2FGOUxhZEtxMk5ha1E1UXo1SWExV1d1ZmNhcDZ4b0lhMWwyYWdoaUZEVHRSUTQ1YWdVRjNEbmo2aDlaNHNHQWNGQ3czRFBHQmlfQVRydWJSMExYdXBsajlUWDYxQ3NnRDA0NzlHSEZ3Z3Q0ZFo?oc=5",
+          "published_iso": "2026-12-16T11:46:45"
+        }
+      ]
+    },
+    {
+      "category": "🌎 Trade, Tariffs & Macro",
+      "title": "Mexico Automakers Seek US Tariff Relief Amid Section 301 Risks - Mexico Business News",
+      "summary": "Mexico Automakers Seek US Tariff Relief Amid Section 301 Risks&nbsp;&nbsp;Mexico Business News",
+      "source": "Mexico Business News",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T22:37:07",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFdveTB0ekNpdm8tNlFEckJsdTlpRjNZQThzUW8tX2M0YkJKaHBZQlFoN1pRMTBfRkptZXdQUzRYemVUN3lOdGtuQ2tNbXNLVFprbHQtS2JvOEtGQVVZSkVxNU11NjZkQ0RuZmhvY2NVTFc5VEFCdE5VWHN1Rnk2c1FGUkwyc2VyTDg3X3Z3NnU4bkZNZ2VvX1dhRWNYNHA0anlGeWk5WVozUQ?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🌎 Trade, Tariffs & Macro",
+      "title": "‘No bad deal’: Carney draws red line as US trade talks remain in limbo - The Times of India",
+      "summary": "‘No bad deal’: Carney draws red line as US trade talks remain in limbo&nbsp;&nbsp;The Times of India",
+      "source": "The Times of India",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T14:53:00",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZnVoOHFWVFBRNmVja19XMjZWb01kRWxablFiMkoxLTNRdFhEZ0U3Mm1HZTRSMGlLRTBxcTRQSHc2LU8taWdIYlR4bTBsN2dPdno2bDIwRXhqZWRhRGQ0VlNZUUdxR1duOWhSR1puV3UwOXRpUTRoNERlSjAwaHU2bXg1U2hjMXFuekNNcjBwdk9ITFRTcHUtS1BUS2RZMmRjSEhXLU1tdWNrc0ZlcllUVmp3MEZXRkZzQTItVUZTZXdrOUtmdWVnZWJ0cGNncHMtRkpoa9IB2gFBVV95cUxQUjlicVdWZEVrRFpPeFJDcDlYbnF4V0VDT0I2RHlvRkhGbFBKcFVqeUM4RVJMZlV6R1FBVjEzRDdKVC12VUFkNmh4MHA0RV9IYmU0ZGYtVF9ucWlaZ2RzZDJ4bGRSeEFqVzlpOFZIeXl1Z2wxc0t3MFlSRDNaZjVGVmVCV3VXc3ZYQTAzMjZTWklFS3lRVXhGVkFrY3VJWE9hLXFqTjN4c2lpdXFsVEl1R2l4LVRIZzgxelZOMENuc196RjZtYmhIWHhsM1cxM3o1VG1rVFNuYVdHUQ?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🌎 Trade, Tariffs & Macro",
+      "title": "Stellantis to halt Jeep Compass production in Italy for nearly two months",
+      "summary": "Stellantis will suspend production at its Melfi plant in Italy from Dec. 21 to Feb. 10, citing supply chain problems and planned factory work, Italian trade unions said.",
+      "source": "Automotive News",
+      "published": "Tue, 15 Dec 2026",
+      "published_iso": "2026-12-15T14:27:48",
+      "link": "https://www.autonews.com/stellantis/ane-jeep-compass-melfi-shutdown-1215/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🌎 Trade, Tariffs & Macro",
       "title": "Preferential tariff rate quota for Indian auto parts, Section 232 relief for aircraft parts: Here’s what India gains in FTA with the U.S. - Fortune India",
       "summary": "Preferential tariff rate quota for Indian auto parts, Section 232 relief for aircraft parts: Here’s what India gains in FTA with the U.S.&nbsp;&nbsp;Fortune India",
       "source": "Fortune India",
       "published": "Tue, 15 Dec 2026",
       "published_iso": "2026-12-15T04:21:05",
       "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPZGRzQ2IzLXhyUWM3Z2dORUV6R0VkOG94UEJvQ21ZY3dISENTOGNrdmZManFUam5QUXV2d25CcGJYLU5ycWtwT0lfcnFFOEFvN1RBS1piWi1qTERDNjVlb1VTcmdSbGRwQjFqbWlUYm9MVEFnZ25MM21kRUpHRHZlQXphUFdyUmlhOWczSE9Zd05vZWQ1QTkxSTZRaXR6WXhXSEtpSnprVERwZHM0RkxUTjBuNU53cEFlXy1ZYkp6azEzM2RfZzBrV3RhV0psU2pBdnd5RVpmWTlpQWVLU1hJR3FHVTNVYXZNRFItVzE3UHpXRVZmQWJTejMyOXJ3TlFtbUR4YlUxd0ZNUmNCQnQyTGY0NzdzZ0JyZmZEWEVNSG5XUThTZzExcmRObEU4Z0xqeXlVaUlmYW93ZDJVTmMyZzRB0gHPAkFVX3lxTE9la05tQTJWLUZ1MDRFUDFkdlFfZ09JZ0hfVGh4UjFDMF9PeEVGMldVRExzZHlhYmpNSUx5R3NkaHlrYVVTbDNmNDFjMHBiM2EzNFcxY2tKTkZNcGlWZ3c3d3JDRmV6SHR2cHJwNHhQNTRJZURXd2M3Qi1tWE9fSnhSbjhSUXZ6c2lTMmZ5OEpQMEw0Q0Vvb25LVDFRQ3g4Rmg2VjJzSHpmY3ZIRlZaT2pDRWo3MkliNkI2ck12S1pJS0hCdndFek1HVG4ydzdmSTg1dGd3VEJiRXhsQVlRdW9LV2dOVG95QzNzTDVRczA2ODJ3WlJYeFZWVmUtMGNKU2ZWNmg2LUM4SVlzdXFNM0ktMkxvQkt2dXA1NDBnbk9ldFprSzdQa0pQQVJ5N1FYZTgxZU5kdTg3cGtMdWxfcF9VcnBIdmZVUloxS0tUMnNN?oc=5",
-      "coverage": 11,
+      "coverage": 9,
       "also": [
-        {
-          "source": "NDTV Profit",
-          "title": "India-US Trade Deal: $500 Billion Shopping List, Tariff Cuts And 10 Big Takeaways - NDTV Profit",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR2x5bGN1dGZIbF8tSEpnQnd1MGJUZmtGWkFMTTJWQkRmX0NaWVFBOXJlYXJGRkZnMzI1ckVBa2tlR1pXRFNaREVmQ2I4MGVvQkFpNkZXWVhjT1lSS3ZVYkI0T095RjAzTk82SXFMQjJGbzlKU1ZNOTZONjJOREtDQ3lWNmVuTGY0RTg2U2tyZEVucklEZ3NjUVJldU1rYUpHOXVLMEUzNjVtYy0wRDdoQ016Zmc2bHlqUV91SW1ETdIBxwFBVV95cUxPczRQa0VZUGZMa2VHWGJqYTdBSFVIM2g3ckVSa2lveEVrTzlZYk5ubVBwNWFBN2g0MUVzb1YzWnc0aW9QOC1HR2VlcHRiS1V2MV9WdFk3dnRncWJZWWdtS3FXdEdBZEZfVXRSV1JQUlBrekdtWnRxUFlHN2QxV05sYW43ZXByM2RDOE9CTWxGRFR5OGlDWDNhMVFHemxIdlQyLUVUQlZzc2QtOXRiU0FsX0JiUGlfTlhsWXpJUXpLUlAxaGcxT09j?oc=5",
-          "published_iso": "2026-12-14T21:55:22"
-        },
-        {
-          "source": "The Times of India",
-          "title": "India-US interim trade deal signed: At 17% tariff, how India benefits from $500 billion agreement - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdkNHVlppbUdDQWk2d1FJUWN1Q3p3ckQwLXNuaXBXdlNtd0JISnJUeENORzZ6RnV1U3pwdXJVRldIc1lQNDJBUFpUVmxLcF9EUmJGUGhCNWx0a2dKemRfMlM2SkczMXZXYUJ6ekUxd1J4b2J2VnlsT1BUMUFpY2o5QXJhckFPMVFOT3RLVUZKMEw1a2ZVb2p6RkpYVGZ6WmcwUnBBZ3VmbEFmNTBzNW9mWGt3dW1vLVcwdFJqQ0NTSnRLYVV6ejJHRFFVWnAtM1hkUGwxVnZjYnh1RGhLZlRvMW5ZSFgweTdFNHZjb1JJR0dFQ2NkMDRyZVNYVUtqbGFvbW5FWGJPR1VtVzjSAZACQVVfeXFMUFMzTXdxckhVejNLSVI0RkV4SFg0cHEyWjNpYzVhUHZpMG1rc1IweXhPSmdZS0N3aDRsSjJ1Q0NWMlNPX2tyVFJPY2NMX19pbHVaMVZjUF9lM3dGZ0x5am5PVWpBZGhCZEQ2MGcySUlhX2JUa0tzSFRtYVNRNG1vZkpUcllUX05zRVd1Sy1VanY1MHROcUZ0R2Z1TFBpOE1VZ0l6OUo1ZUswcWdOem1FYXYxMzlQV0QtVXZRSG1PUktOWWVEbC0tNUx1eTBfSkVDdUxRQ2RrTmVPb3NqRWIxSHVGdjlsdnBGblFMbHFSdk5QX0NpbXU3LU9KRUhXNFR3aFdocjVUU3JBMV9DaWlLT0Q?oc=5",
-          "published_iso": "2026-12-14T23:14:00"
-        },
         {
           "source": "Autocar Professional",
           "title": "India, US Advance Trade Deal with Tariff Relief for Auto Parts - Autocar Professional",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclZmMTRuUUZYb3NzdUNRUkV3Ty1EOVNXM2RycTNEUlpmS2FSdURubGNjWmFOcVpLRlhIX2tRdl9HWTJPNEtyc0lKc0JySFNnRElSVHhUVE42WUFDMHE2Z2pTR21LWEVJWG9jMnVoZGZSMmwyckJLN0dKOTUzZzRqbnZ1Tmw3bE8wcTl1SUVzdDFFcTBXc2hXa2I0Qkd1d2Ru0gGoAUFVX3lxTE50Q0tPa0UyOFpKWVo3MnFDY05uNkNMWHlmYkZxOTE0eWtfUl9TQTNJeXBwem1RMXQ5YTh2Z0RCTlJpY0p2Rm14dndiZ2F4NDFKdzFqQkxjRFlNMGUxT054NmdJWFZVbnNuS2hrczRtRVVJcDZrbS1IajNMWFZvYThPdmZDOUdQNDJFT0FuX3Fvck9JMXZOOWU4bzZBLTRrUDlGUTMxRzBZdA?oc=5",
           "published_iso": "2026-12-15T03:50:32"
-        },
-        {
-          "source": "Automotive World",
-          "title": "India and US agree interim trade deal covering auto parts - Automotive World",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb2JzX0ttWFNUcDE2M1lvdzN6Sk4yYlZiY0J3NHVIWHNGZjFDVlNqejlVNkg2eVNzMHlyWjJHSUNNcjFSeTh0OUh6dFZkLTdnNFR6dHhiTGEtV1RYbDJVRkZTXzRWV0ZKTHNzSXdqOURfUEpwQXhXcnRhZE1MSDhIdTlLTXdTTU5HSkJjeDY0ajBiM3JYSW45Tkh3SQ?oc=5",
-          "published_iso": "2026-12-15T06:00:25"
-        },
-        {
-          "source": "The Times of India",
-          "title": "India-US trade deal: From jewellery to automobiles, sector-wise impact explained - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcXJ3c1RVT0xOUlEtSk94Z0VVbEFBeHNTQ1NXTmNoR0Z3RXdFN2hLRTl3djVhRzBvS2hOdG1PVTNDS3pNT1JvTEtJRk8yMUlqU3A0ODU3eEtFSzB5dlJJS3libHVlQmxMUVQzbVJGTGxJbDMzTklmdEo4WDNVc1JRWG5NSVhuWDZIZ1hfVTRYdVNhVGJ2Z3UzVXZXa0xvNXBESjEzRXE3ZW8wMEhxVmtweUdYV3NqcnZ0T0VSZzBybzcwTGVsUF9MVkFnRzRQMHN2cFB6T01FXzRzemRSZExQZ2t5VW1ZcmxVTjZJbVRwcEdMOGFWUno40gH8AUFVX3lxTE1oVUUzay0xM0M2Y3BhNS02ejRwS1BLZ2lVLTdaNHR4Y2dXcTB2UVA3Ym84ZTJFdV9JOVlaN1doYmhCYjUtT0dXQlc5ejBlWFZXbXJTQzUzVVg1aVhncmNLcy00UElGOUFvTHNVRG8xV1NFNk8tMzVPVExXMXE1aDRqdlRtR3oxQVplZGo2NGEtWEZkY3ZiUkRIVzZqTmxwTnpVYW8wOGtYWmpod2dDa19QX0Z6eVN5SVpobzdWUzhnQ2tnYnVhc0E2OUVFQW1xcFZJOHdmNG5ld0NsOFZvRkZIR1d3RGtWdXV0bThPNnJ1RmN3MlZyZm9XUkFCVg?oc=5",
-          "published_iso": "2026-12-15T06:15:00"
-        },
-        {
-          "source": "The Economic Times",
-          "title": "India-US interim trade deal: Motherson, Bharat Forge & other auto ancillary stocks gain up to 4% - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVkpTcFVpUC1lcFZKQ0RpM0RXaDBLM2Y2NWItZC1xbENPSUFhbFBzTmtDS0tvbXQyamk2TFZoQ19udmdkWHc3Vkw1QS1YMkl5SFM3WVNKZmw1OUF3bTZBX29vWjR6aWJoTlZBXzhuSkhENVJhM2FEdDk0ejN1cGo0MzU1eWJxYlZmRFhjcVlkS0dvVGtZYUJIcXNSSFZWczYtQVdhWkRMMUx1WGJiTV9zR1J3bl9SZTh6X0lPTjh6T3l3Tks0czhVMmVvdXBRT21kQnhhdUtIb0Z0LW5IenpZaXY5UHJfMUlpMU43T1dheWF2MXd0c1hkZtIB_gFBVV95cUxNc1JHMFdQOGNSYXBUNkpQcTdkamdOOXNVb21IQUI2UGU5ZFlRSzFzNDdKSUFKWGFBTVlCUlNPZXR5SmRBZW5TSmI4MWc2SjNEUTVQV0lnZkNySnhEV2kwX2E5a3FjeGlCb1I1bFhjMm1wNGJrX21WaF9ldkwzckdYMVNzQjBMVTJxZjhJWGVnT2hRQUdkZmR2QWxhQjVlZ21hZzJTelRna0pHUFFHUzhlN18yWEJKclRzOWx0UG05YkVYRFRYd2E2TFFRWUtoNmdNbVhqQnZlWDc3ejJRN211dDAxNXBIXzhuSE5UUExTdUdWemg0alEzaVRybFloQQ?oc=5",
-          "published_iso": "2026-12-15T07:19:30"
         },
         {
           "source": "Autocar Professional",
@@ -1389,47 +1494,36 @@
           "published_iso": "2026-12-15T08:21:00"
         },
         {
-          "source": "ANI News",
-          "title": "India-US trade deal to boost electronics, auto component exports, strengthen supply chains: Industry bodies - ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOa05vbTk0bHhGbTVULTJLZkN6QVFQMHM5Ty1mU1lURVJJZXltdXRScUZJcWR0NmUtMVFiaUl1bUJhOEFrTnU3Mi00WE9UNXhxUmpkTlV5V2VzUzdfOWExV09Wa3daWFlQa1U0c1JxNk5tN2lVSjd0Zm50WFI0Umt3UVA4S1NXVXoyS2dCb0hMb3c4OUJ2cVlDc3ZtT3BTeElFM3l4SlEzejZITXBDSHR3QkhwU2lQUlBMdUFJeGthbmNPUmYyYzVtRFZMZ2RFdXFTaHdwZnA3dUpiR2wyNGNuUzhYQ18walNuMGltWHZpMVA?oc=5",
-          "published_iso": "2026-12-15T08:49:00"
+          "source": "The Times of India",
+          "title": "Auto parts makers eye US relief, Canada expansion: Preferential tariff-rate quota for Indian automotive c - The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPLTBabHVZY2JyUkhianBpbWlWTzBmZ3ljeXZHVHZmc05rWjRoNXZoY2s0Qkd3MHlNSjktVmluaDlRdFdxUHRpZFlTSmVlcFM0X1paNmg1N2ctaTh5QWtKTkNpVVBoNnZ1Ny1VUkQyS0FsSjVJTllJTFJHbVRMSHo3VGw4VGlJVFBZbUJ5bmJpNExjb3ZXODZNeXlUU0lROU94WEJFcm1lbEt6WlY5aFVNdS1qQmZQNENCcUNvelZyWEsyTVRfTFBTdHhlYzgwZTE0emk4c2xpXy04WG9qWjZrREJxUjNNdm5jMk9zU09vMXdYZ2oxeU56NG5YTUNrY2pCTFo2eDAyRHhFZG9kT2VvRGoxMkpSSTBkdEZjcUJNMGQxWjJFOExJTExCdlVpa0pnSnBkR0pYNXNkRU9NZWtXQdIBxgJBVV95cUxQRVN3alhaaG90OWZYQ3U0T0g5RzdlczRFM1gydU5mVFVoWE1QaEs1QWdKazZyVVhpSllsa1BMR3E5cDBFMHdaLW5GQktVekhZeE5vb0RYcDg1dVdiOGlNRVNqWlQ0QTVZeV9ZcTVNZThBeTAtMngtakJ2QXlLOUlsVkJFLTQxdkpSWDhjT1RUMG9NeXZ1MVZKY3ZrU0xadlBsSG4wSjhaanNjN1VNeEJVTlROTThOaVE5MmdqZWlZLUdMTldWd2pkRkJXQTVMLWhqazJOUFNsUzlVTWJmSFVza0ZJVWY1T0p1ZXRQbUVkNEVfOS1kZFkzTTJWUnYyUXhpRzR3LXkyVG5fcFZsa0duY2Y1S3NoNTBQbGFCei15VWVUT0JwRTZDTVFONGYzeDlSNEc4UUFpd09xU2V6VVFXNVd0a0ktQQ?oc=5",
+          "published_iso": "2026-12-16T00:20:00"
         },
         {
-          "source": "FlipItMoney",
-          "title": "India-US trade pact raises hopes for tariff cuts, exports, and auto sector - FlipItMoney",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbERWTkNTdnBCYjk1RlNxelhndmVKWi1SaUhZeW5xTHBoZVh1SzgxdEFGaGhzVEZpb0VrX0dVSmNkSmNlS28zdWN2SVBzOWpyQkl5bGpIbTh1UDktODV6VGZfdnlTbEQ1cDljbGRaVHZySEhqQko2Y2ZiWnZwdmh3dGZ6NzZZZnR4SHdlZUE0R2pYWXU0eGNCRF95WTUxbFJT?oc=5",
-          "published_iso": "2026-12-15T09:07:11"
+          "source": "Rediff.com",
+          "title": "US Trade Deal Offers Tariff Relief To Auto, Aircraft Part Makers - Rediff.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkRsdWlub2puaXBSNXdMY3EzQThfc2FJa3gwVkZKdmRpYS1jVXE1MXRiRWVYMTcyVFZ0R0RRbWlrbG1UeElONDFpU0REdmFOb0xvQW1JVUlXSkRiY3JKVEQ0RndRUFAwaTRNak1WZ2NPUkVLOTVScnlTYndXZl81NHpnRmRYMVhzQU51SVFYdE1MWUwxR1BpSXg5TXBzQlBxck4xRmU5d2hDZjNFZFV4U2lxM2J0d9IBuAFBVV95cUxOY3hHQjRFMkVReTh3OG5Cemwydm1EaXR3SXVKSGg4QkZWZkdpWTd4TkRFUG1RR3lZU2twbzJqZ1dhaWF5QWV3NFhybmRfczZSTHVwYnVjbGYwVDhEVzloWDg5S21FWF9xTjZ5Vy1DUHR0Y3Nka2s2by1rWGxIcnBOaEsyODIwMTJWb1BoWHh3RmhUdTBkc1hwX0hWMkJkbko0SmdBRWZ3cjF3NXpudmUtVTB6TlFwVVFN?oc=5",
+          "published_iso": "2026-12-16T04:33:08"
         },
         {
-          "source": "Cityairnews",
-          "title": "US offers tariff relief for Indian auto parts - Cityairnews",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSlc1LTRMckp0M1NjYUtGT0txQTRLVHl3WS1rU1FtamExQmU3ZzFyLVA2SXBWZ3M2cEVlclExWkVaTGZVSnlPTlBlcmF4VHFSQkZfY25pcWIwcm1yVzFGSlBrek5EbVlBWEZTWGxEQ2tHR0FQajZxYnN2ZUluaHJoUzZqR1d5dDRs?oc=5",
-          "published_iso": "2026-12-15T10:53:12"
-        },
-        {
-          "source": "ANI News",
-          "title": "India keeps sensitive farm products out of US trade deal, limits concessions in auto sector to quotas: Commerce Ministry - ANI News",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeGk5S1p5SU9WeDBFcmRNMy12OEszeWMwYl9NdmQ3Q1JTbEVxZE0tUVdoVFhscDFPOG5KV19xUW9iNE5La2VQSEFteWVMWHRZNU9fM0FfTzI2V1VxUkNmVU9iVDlVenNsbVgyWklLakpkdWJtZVg3Mld0WVpsV1BxWFNuVjF0UEdoRjNIMHpoamt1ZFhBd2dLMW9fa0l2Wmw5aGZtSG9Oc2lPZkppMUZCOXUtcEd2LWROTmRTQjFMX04zTTdMWWt6bUxMLTIyME9UNTZuX2Y5OGktUnQ0cDFrQlFyd1o2c0FjOGtBdmowTDhPRkpVLW1SaDVrU2g2TkU?oc=5",
-          "published_iso": "2026-12-15T13:43:00"
+          "source": "Rediff MoneyWiz",
+          "title": "Indian Auto Parts Face New US Tariffs Amid Excess Capacity Probe - Rediff MoneyWiz",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcnJvQVVHQldnaXhXckZmNE5WLVFNZmN6S19fWjN4TWZTTnhpOVBHLUJGOThhdENCbXF5ZzdwcUY3YkxSSy1GVlVMQjdKS1V5VWlZblBHdFJnMmpuS2R1UmZCYVdQcGhMY3ZMeTV5NDRYb2hnVURhNE1fYWIxRGo1Qll1c25Wbi1RUGdYUWlNX1ZzdlY1UG0xUlFDWWZoWHRyOVE4T0JnRnM2Zk1faVlvLW4yc3M3UDDSAbwBQVVfeXFMTzNWaVVpcUE5ejd5WDR5ekZjYVRCMWx4VThHRnNnbWpLa1ZNSFp4dDFFQlNrVXV0UnBBdDUwX1lzaWwya0F0ZDktXzY3OFlQMDFCRVljNHp1ZFJrcm1TRng1dkJZMnI4NHRQZ1FWN19rMUpnVDZVMnZkb0V2LTFhSWlETWFibzYyUXRnS3VCdXRpdl9tRy1tR2czXy1oOHM2czI5dk5RR2M0VkN2aFNrMDFIbFc0Xzg3V1FkY3c?oc=5",
+          "published_iso": "2026-12-16T13:45:07"
         },
         {
           "source": "The Economic Times",
-          "title": "India-US trade deal could boost auto component exports - The Economic Times",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMjk2WjlhRXZpdVE1YmNyTjVILWd2TzJ5cHJOd0E2dXcxb2IzNmp3S2hfV2dScVlhUVB5b05XdEpWRFJDZS1HWWdnd0xOWHoyVVp1bl9sRVF3RHdvLWhfMUxUdk8zcXpDTk56am91SlVpZUo2ZEhRbk54TDdtelI0WndsSUlTbzMySFcwMVk2VWlZT3hUSzE2T29ITGxGNXJUSXFERklVaWlobU95S1RWQWVreFgxRVZfMjBpUzRiNXNGenRVZ3ZWM0hWbVNLbjI10gHWAUFVX3lxTFBwdXk5anNUNFJCcXYyMGdLUUtTOW9TckFZVEswTmhBcW9WSnltZHFMZ285aTlCQmFQa1hIU3dUcXhyb3pzcVI2c2FPbFdfdEY1d0VBNDFIQXhlYzFLVWVIamxQV3E0ZDdPMVRBdWI3ejRMZzFxbjZZSTA3RWNEOE9UTUw1M1NpODUtWkNvMXZIVTB3YXJKNFdJWWhCeVk3Z055aDJfTjhIVWhraFVma0hscUQxNS1xUzF4MWFWOWFiQ243N21uNDBWa05LZlZMZEpiMzY5alE?oc=5",
-          "published_iso": "2026-12-15T14:03:38"
+          "title": "Indian auto component exporters may face further US tariffs amid excess capacity probe: ACMA - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUmZfakNKRDZ5azF3UXhaVGo5WGhPYzQzUV9Fb0hTdy1XTkUxR21sdi1YbHVfQXhBX0tsaG5ibW4xWEN3QW56TFlPMFNmMHdrVEIxVzNFZGt0cEdDcUVVQWlSeDBYRW5FM0RnakFMWUdOVUc3S2VXREFGZ2M1MXVVZnVHcmI1QVptaHpjejRiNFQ2SUVhS1MwVk1VTHRkRTFoYzJFVlk3QkJZMWRYQnFRU0U0T09IOWhYaXVZWHhER1poT05ZM0VWNXpfUTdvOFlvV09pR3JfNXRzQ3IwSTNfTGJTNkNCdk00UTdwQmhWR19qWEl1U3ExbEszekF6UdIBgwJBVV95cUxOQUc5a0U2aFhJNVhNMU1EVVJ6ZGVfRGNSamVraDg0bzVmM1JhRGNDcWd1aWM0aE9QVFY0REF4OE9DV2psZ3ZzYXJORG43YnZ5ZTAyQV9IS01IeVU3Z2tRdDgzaU1KRVB2d3JvazFQazhEeXh3WUlGWjBUVWxKc3ZadXdDTUVwMWtfbm9fanc4RmU0dVRpSXJKNWxCRlVrdllGX0NmT2UxeUFHVXE5MHRUY0dtOWJ1US1MYmk2WkptTFNxZXR0ZUZwcVl6Rk1hdmpFWG9PREFQR0o4bTVsSnB5aGtOaXQ2bWRhdDdKTV9xS1h5S3hvdUxwbjRXa1FjU1FJaE9r?oc=5",
+          "published_iso": "2026-12-16T15:03:50"
+        },
+        {
+          "source": "BusinessLine",
+          "title": "Indian auto component exporters may face further US tariffs amid excess capacity probe: ACMA - BusinessLine",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUk9yRXNaTjFHSFBrZS1kRHFSRnZOZTltcDhBdnVMZ1FubnhBYVVOX3ZvYXlmYXR1SldUN2lUR253M05fQ0tjNWVrT0dqejl1bjdtM2EyUm16UVdJclIwZlVCaFU1Zkx6UkluYTRuX19Zajczc3BueUg0WUNOUTdnSUt5bEx6anUxVi0xMGI2eVlIOHJXQW56YUdUUDFqemFQaS1LVlBDaGsxVlZJc25WRDB4dWJWbWFiQWFERHM4aHptLVVlbDZIdG1UWFlMZE5VSHBKcTVmTnV1MGpMc1JSUGdxRWJtdmk0SUtFN9IB8wFBVV95cUxPNVFfb09KYjVMNDNmcU5LQ2dsbFppUER5ZjJyQ2NWMG5Od1liWU9EOWV5TFVldkRTTFBsSk91TmlNakRZTUZFZ3BGX3RnZTAtT3BjZ1BjRkFnRHJWT0lGZzlyRURDY0dFZzR1ZUJhbm9sRmd6RmR6OG9yT3R2c3dtX3FBempoQ0pKSG8xZkRjTXRYU0xGczhWbWU0dkNnbGpsb0VkSGwwZWlMakNGeVNZandYUWJ2aUhaT0k0ZFVHcVVNX1ZkdlU5WUhsLXIzS0pQMFV1U21wdzBtZWxiM0FNMkE4YTFoTUU2Wm5YLWh1ZXJvT0E?oc=5",
+          "published_iso": "2026-12-16T15:39:35"
         }
       ]
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "Trade Deal done, India secures tariff gains on $30 bn exports - ANI News",
-      "summary": "Trade Deal done, India secures tariff gains on $30 bn exports&nbsp;&nbsp;ANI News",
-      "source": "ANI News",
-      "published": "Tue, 15 Dec 2026",
-      "published_iso": "2026-12-15T01:07:00",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMnQ4X2IxODFzRHRyUTk5YzZYcXhtV25EaHBuUV9YaGpxMjFrWlZrRldSTnNITUNrTVpRTl9Xa0lGTUlWYkFFVVBTNWpZeVlreENoak1La3N1OUQ4dkc3Y3FjcGFkWXNKcnB4T3lnUmFrOGQxcFBkOVlPMFVNeWxkeUlEQ3dPVUVKQS1KNURsTndWdDFBRnFtTFJVd1l5a2xqU2pocHNvNjl2V01GU3FhSg?oc=5",
-      "coverage": 1,
-      "also": []
     },
     {
       "category": "🌎 Trade, Tariffs & Macro",
@@ -1439,17 +1533,6 @@
       "published": "Tue, 15 Dec 2026",
       "published_iso": "2026-12-15T00:29:52",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeDBoemVCSEtEdDI3YlI2WV9xM2ZTX3MwMWpXdEtBdlJRN3F1Xy01T0hreXJnWDJMTXVUNGFMdUM5alZBY2xXZjNfX2hBS1hDTmRaVzMwcXJpS2FiOXhTNDdIVmdyWDRFOVlYNjdMSkVBWTVMc05iVWhXakIxNU03Y251cE5TcUo0MlJxNGhha3kwWUxqVWR3Mm1ILTNtbEo5ZjN5TjRXdVJ6OS0zNlNUM0ZSMVNvQzAzSzhYZUU0cVZSZUZyQnV6X0lvdUdZSk00OXppbWNYTXZETVpMc1R4N3FhaFRhdkXSAewBQVVfeXFMUEt1MU1RYVNNQkpMN3plcS1YYzZJd2ZTUUVDMG5JWXR0cWxlaTlBeF9HM2F4UW5VY3VkT0wxOW10b3ZuOHNFc09vUDByenVPbW1NNENSTHZjZVU0ekZ3RVBLNWtJVmZod3ZFWGVJenNZMTM5MElQNm1sU2pnOV9CYjA3YkVZZGI5aFVRUWhDU0NZQWg4RC1LREVjN2dWWWpIRGoyenFzZUI0RDBucFNVNi1CbjN3Q083bE9UWFhoZ3RzQ0taVDJZUzc5TXp2QXJIb0RmT010OUxGaExfUzduempSdEVJRmlBZzUwUzI?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "This Is How Tariffs Can Work: The Section 232 Auto Case - Coalition For A Prosperous America",
-      "summary": "This Is How Tariffs Can Work: The Section 232 Auto Case&nbsp;&nbsp;Coalition For A Prosperous America",
-      "source": "Coalition For A Prosperous America",
-      "published": "Mon, 14 Dec 2026",
-      "published_iso": "2026-12-14T13:48:59",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzVBT05lZ002RDI0VjJqY0xUanpELU5YeG5ROHk0V21QNm0wUF9IaU03U3hoeEpjbnN4WDhhaEYwbi1KRHJYQ25waFFFcTNpVVRVN2JnRG82MWgxRG9Ec3pfN0VrTGh6al90YVhVUkFkakxQOHpwRE9wTUlzejZIM0FURWlfQUpBaV9MOXNR?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -1484,75 +1567,12 @@
     },
     {
       "category": "🌎 Trade, Tariffs & Macro",
-      "title": "Canadian PM Mark Carney said the US and Canada had made no progress in trade negotiations since his meeti - The Times of India",
-      "summary": "Canadian PM Mark Carney said the US and Canada had made no progress in trade negotiations since his meeti&nbsp;&nbsp;The Times of India",
-      "source": "The Times of India",
-      "published": "Sat, 12 Dec 2026",
-      "published_iso": "2026-12-12T18:23:00",
-      "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxONWlWMDBlWW9GQXZka0hnSlZwZmlkZGp4aVRsS1NVS0JKeXB0d2VjQVdNZFpTNktEejg2eXpYV05qN0dpekJXX3FSMEJtWlJnN0JFbC1GN2RKWkJORkplYU1Mb05xWkp3VEtEeTdFZ00wR2R0U09lWnNlZzk0TDhkdzNSZjZQVTVvcVdUNFdpOEZTLUNmV3A4TVBTaTdBNkJYT2I2eWZEaF9QVDBucHJlNkZqdkVkQ2NvT3R4M1VseWUzd3Uya0xtV1dZal8zRXU4NGE0R0JWZXdlN2NacGxreXNsY3M4LUg4OUVkQ25VLWNvcDZBbmlGOXA3Qk9lUGtVbnZVZXZJSUN5N0dlYmxrTVF3QklwR29RblJuNWVDS2ZfRHFRTU1vYU1vNEEzbFZtOVhEcUxmN2Q3MjFBVU1xRTc4a0EySnl0dlBfY001Q29PYzIya1Q0TUpqY0F4d1ZmWExieXRCQnVBYzd6blc1V296eUdadHZFcXQxV21PYkJsRzBOVU5nR0VPclRoaUJnbmpTeVBuZ2F3YVh0all3VjNQYVE0VkIzVXJ5dUlJNVFoY05xamp3NldSblRHbkc2TW52b1Q1U3M4bS1zNjdwSkh1Y9IB2ANBVV95cUxOYXFyWTVJUXkwNFo3VEx2cUJYMEVqV2VIX0lwUTdjZ050S2hJLVRwcjJTZVgzYWFLWTRqazdTSlRMRmxVY21XVlR1MWl6MEJxdzZzdWJIRDRlQ0FwZGt1Yi1HV2xKdlJaSGV5RHRXTTdVcjV5RTRTYTE3QVlOOW93d3gyYUxPNWtSQi1iMW1WX2dVOVVQTU5kTkE4UUlCaXZIQkZOVUVtdmhqVFNHRUhKd0h6QmZnRGVjaU14M19FaEUyTEdESTZHLXVYcGxWT1ZvTXdBY3VhTS1TZnoxcERQaVVpZ0dtc1Q2U0dIM3RGOUo0MTZtNVBTSE1Zemt3LVA2cDVCa3ZNLTFTZ01oSTdYUGYtTnlxYzZTOWhfV0l3MTBSbDV1T3A0cWVialJBbEpNRHFoS3h3NUthVGU0Mk9ac1Z4ekRET3F2UG04cEJpUTRrRndSc2lEV2E3aFlNOVlRSjRJY0VuQUp4VHdER3FaVzBWekRUTWc5ek9ldkNueURxNUt3R2Z1QUVUcTBZM2Vac2lhTlRoeU5ITHA3b08xWjczRURHMzdQc1R1VENwbGNwekRkd2R3ZHM1T3g0WDRuZlhaMkplQkNTTmRoMUUydlpxVFU1VjUx?oc=5",
-      "coverage": 3,
-      "also": [
-        {
-          "source": "Reuters",
-          "title": "US and Canada made no progress in trade talks since last month, says Carney - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZVp0cjVIM21xUXZfSGlsVXBfOGZ1M2J5amZTLXIycXo1MWFUbjhDZzA0cEQxb2NpN1NsV0xQaHlKdUplaHowUHNIV2wxZlMxUHpETUJTOGN2WkNCTkNUckxLM2w3bXZ6UWJEY1pHVDhzSXJRMk1fSUc1LVV6OHlwTG1xWVlPZy1OdFIyejkwRlZkZEhuWEFrUkx3a1hPY0xVVUlXTXIzWUNnR2h4ZHFiMGx4VkJudU03aXc?oc=5",
-          "published_iso": "2026-12-10T16:38:19"
-        },
-        {
-          "source": "The New York Times",
-          "title": "Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc1RMc24xcW9hRGVNNnY0eExOb2xoYUtGcS1hMExBYTRaMVpLVzNtQzFtNE5QQm9FNG5uYnhiREhFbDZoNW12RGlySllESG1hWnRiZHFRSlJ6QjRnYW14QlpBZ2tldnJoMW1RelYxeDBfcktGSHM4MS02bFljRzlnQTlqZDVhLVFwMWc?oc=5",
-          "published_iso": "2026-12-14T12:59:35"
-        },
-        {
-          "source": "The Times of India",
-          "title": "‘No bad deal’: Carney draws red line as US trade talks remain in limbo - The Times of India",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZnVoOHFWVFBRNmVja19XMjZWb01kRWxablFiMkoxLTNRdFhEZ0U3Mm1HZTRSMGlLRTBxcTRQSHc2LU8taWdIYlR4bTBsN2dPdno2bDIwRXhqZWRhRGQ0VlNZUUdxR1duOWhSR1puV3UwOXRpUTRoNERlSjAwaHU2bXg1U2hjMXFuekNNcjBwdk9ITFRTcHUtS1BUS2RZMmRjSEhXLU1tdWNrc0ZlcllUVmp3MEZXRkZzQTItVUZTZXdrOUtmdWVnZWJ0cGNncHMtRkpoa9IB2gFBVV95cUxQUjlicVdWZEVrRFpPeFJDcDlYbnF4V0VDT0I2RHlvRkhGbFBKcFVqeUM4RVJMZlV6R1FBVjEzRDdKVC12VUFkNmh4MHA0RV9IYmU0ZGYtVF9ucWlaZ2RzZDJ4bGRSeEFqVzlpOFZIeXl1Z2wxc0t3MFlSRDNaZjVGVmVCV3VXc3ZYQTAzMjZTWklFS3lRVXhGVkFrY3VJWE9hLXFqTjN4c2lpdXFsVEl1R2l4LVRIZzgxelZOMENuc196RjZtYmhIWHhsM1cxM3o1VG1rVFNuYVdHUQ?oc=5",
-          "published_iso": "2026-12-15T14:53:00"
-        }
-      ]
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "U.S. and Canada Near Compromise on Automotive Tariffs Ahead of 2027 Deadline - NewsBreak: Local News & Alerts",
-      "summary": "U.S. and Canada Near Compromise on Automotive Tariffs Ahead of 2027 Deadline&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "Fri, 11 Dec 2026",
-      "published_iso": "2026-12-11T23:28:51",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN1lBMFpMaWRiZGpGUnBSMzdtMXNSRHFJQ2h4aGZCRUtQSkZYUXpfZDQwLWtaVEFBWHJRZ1BUeExqdk9kTG5WdUd0QVhKTTQzSU5TSjNiTzh6NW1LazZXeGpENVozZ01oRkJqbU5Sazd3X1pSSjJlQkV0ZzhGTnJaaE9MQnVfNmNrWjJKb3JTT1dTTS1SLUZ2ZTRIeUtNNTJMRTBzU2RjZ1d3VVVsSmc4MThJcG1aVDdCcUhMU0VMTDhfaUowWlJqVHc3RnRWNEkz?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "Hoekstra says there’s ‘high probability’ U.S. increases auto tariffs in January - CTV News",
-      "summary": "Hoekstra says there’s ‘high probability’ U.S. increases auto tariffs in January&nbsp;&nbsp;CTV News",
+      "title": "Auto industry hopeful deal can avert looming 50 per cent tariffs - CTV News",
+      "summary": "Auto industry hopeful deal can avert looming 50 per cent tariffs&nbsp;&nbsp;CTV News",
       "source": "CTV News",
-      "published": "Thu, 10 Dec 2026",
-      "published_iso": "2026-12-10T02:39:00",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM0lDUkt0QWpzSXBmcFVaZFJJOTNjNW5kOEs1c3VPWE5wVXR2QlNHVjN4TlVjdm1zLU1FN3pHMWVQbm4wTzc2VFVsNmxGUHE3QXAxSERrS3AwOEtndEdybW1yb1FGbDBqbWdmZy04TFFIaDR0RzRXLVRFNFgwUkg3QlpsUjlIVWhxSkdWUDlrdk5UTzl3OHZ4ZTlhSWpsT1ltMWZ1YkNCZ0wtM1lUSFVWTVlCRm45YllwSFluRzl0dGhDNURybXYwRk9FUkxldw?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "U.S.-Canada Trade Talks Collapse as 50% Section 338 Tariffs Take Effect, Threatening Agricultural Supply Chains - Oklahoma Farm Report",
-      "summary": "U.S.-Canada Trade Talks Collapse as 50% Section 338 Tariffs Take Effect, Threatening Agricultural Supply Chains&nbsp;&nbsp;Oklahoma Farm Report",
-      "source": "Oklahoma Farm Report",
-      "published": "Wed, 09 Dec 2026",
-      "published_iso": "2026-12-09T10:17:39",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJX1ZscHZzaHhEaVFvMkZGY0FUREFvZVAyMG1CTnJ1WkRwZ09vUlhUSVd4ZTdQRzBCdUpXWmxLNG9UbXJmdUgzUExGTXR1UXV2MG04WGV1WTNOa3Nqa2tN?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "Trump administration moves to cut military ties with Canada as 50% auto tariffs loom - Yahoo Finance",
-      "summary": "Trump administration moves to cut military ties with Canada as 50% auto tariffs loom&nbsp;&nbsp;Yahoo Finance",
-      "source": "Yahoo Finance",
-      "published": "Tue, 08 Dec 2026",
-      "published_iso": "2026-12-08T14:06:58",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2tOSWdHS3pWa0hBMzVuNEtIUFZreGNqUE40NFpMTHF6VG8yUW4yaUtyaC04RGYwVG5RUDRGbGppdDUtY3VsUzNjZEkxbF9pekJtbkdHeHNNTTdMUm9tbTNvTjFGOFp6c2laMU5SaEtLVnJ0dWN6YzAzQkhHNXM4RXhmaW1BcnpFWFhqWFdHd3N6TGVlbDNFdlVVMnNZRmREU1pOWG1jQ3o2NDZRZi1oN2JhcTBZSURZV3pfc0RGLWhqRFVUT3BEc1lrRzlDMDV1Tmtjb1hMbw?oc=5",
+      "published": "Fri, 11 Dec 2026",
+      "published_iso": "2026-12-11T02:09:00",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3V2dTI3empvNnVEWEJfd25HSHpyLW9nRVI3Szh3REhoalhkajBJRzZQMUNhVVRabjlCc1Y1azBOdmpDbDJ0MU1qUUdtNFdWRV9Pem5HWnM3aGM5Y1pLYk53MUx3d3hOd3JidFlfWU9tRVg4ZTRFU3M2aVNraE12ZmxTMDhhM3ZLejBIa1ZFaW51RE1XVGNQRGdJNDNOOUlSMDlSSWduNA?oc=5",
       "coverage": 1,
       "also": []
     }
