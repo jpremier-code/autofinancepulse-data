@@ -1,16 +1,84 @@
 {
-  "date": "Monday, December 28, 2026",
-  "generatedAt": "2026-12-28T10:44:24.004193-05:00",
-  "total_stories": 96,
+  "date": "Tuesday, December 29, 2026",
+  "generatedAt": "2026-12-29T10:39:48.615249-05:00",
+  "total_stories": 84,
   "stories": [
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "Amazon Autos inventory soars 2,300%, now lists nearly 200,000 vehicles",
-      "summary": "On the Dash: Amazon Autos now lists nearly 200,000 cars from 35 brands in 150-plus cities. Dealers still set prices,\nThe post Amazon Autos inventory soars 2,300%, now lists nearly 200,000 vehicles appeared first on CBT News.",
+      "title": "Dealer pricing settlements trigger refunds, Hyundai earns 18 safety awards, Judge closes $40M Tesla fund",
+      "summary": "Top Stories  Refund checks coming to car buyers after dealer pricing settlements. Read More Hyundai Motor Group earns 18 IIHS\nThe post Dealer pricing settlements trigger refunds, Hyundai earns 18 safety awards, Judge closes $40M Tesla fund appeared first on CBT News.",
+      "source": "CBT News",
+      "published": "Tue, 29 Dec 2026",
+      "published_iso": "2026-12-29T12:00:44",
+      "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-29-2026/",
+      "coverage": 1,
+      "also": [
+        {
+          "source": "CBT News",
+          "title": "Refund checks coming to car buyers after dealer pricing settlements",
+          "link": "https://www.cbtnews.com/refund-checks-coming/",
+          "published_iso": "2026-12-29T11:48:57"
+        },
+        {
+          "source": "CBT News",
+          "title": "Refund checks coming to car buyers after dealer pricing settlements - CBT News",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KWWxoMFdld3h0SjhTMzFTbFZsd2lHZkd2aXJOTjR4dEk1MFdZOWd0Ymd0Y2I1V0JYR2M3RDY0aGloRXdOMkFIdTBRbzMtMk9QeDlrSkRnSDE?oc=5",
+          "published_iso": "2026-12-29T11:48:57"
+        }
+      ]
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Car buyers welcome stronger fraud protection. That’s good news for dealers",
+      "summary": "For years, I have admired the instinct and grit of auto dealers. Experienced dealers often know when something doesn&#8217;t quite\nThe post Car buyers welcome stronger fraud protection. That’s good news for dealers appeared first on CBT News.",
+      "source": "CBT News",
+      "published": "Tue, 29 Dec 2026",
+      "published_iso": "2026-12-29T09:59:31",
+      "link": "https://www.cbtnews.com/car-buyers-welcome-stronger-fraud-protection/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "The name on the building",
+      "summary": "Every dealership starts the same way: a family, a handshake, and a name on the building. The founders sold cars\nThe post The name on the building appeared first on CBT News.",
+      "source": "CBT News",
+      "published": "Tue, 29 Dec 2026",
+      "published_iso": "2026-12-29T09:58:14",
+      "link": "https://www.cbtnews.com/the-name-on-the-building/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Dealership Acquisitions Grow As Buyers Eye Quality Franchises. - Insideradio.com",
+      "summary": "Dealership Acquisitions Grow As Buyers Eye Quality Franchises.&nbsp;&nbsp;Insideradio.com",
+      "source": "Insideradio.com",
+      "published": "Tue, 29 Dec 2026",
+      "published_iso": "2026-12-29T09:00:00",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWlGc3Nwb3BJTS0zNkQ1VmxpZXFqSF90R2d5TE1jTFJvSFdZLUt1NGlRVWxNR19rX1NIdWd3emQzR0pxMTRjcHdxUlNwdkNfZHVuNFVoNVhkZFkyOWtZNkk0SEZYV0tmZ0hMNTRZQXpYTXlHd2RSQXV3dXlmLUlSQ2dOMVNXaGNTY3NGS2Y0WWJ2UXdsS0s0cWdsY0dwdVpnT2pWQTRsMW1mQTZhcl8xZXdkeHpuM0xhc1ZPSnpjVDFpVFhGY3FOWXRxNExGVGZqbmxjUjZKTnNBOEM2?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Dealer buy-sell market shows no signs of cooling heading into 2027",
+      "summary": "Dealer M&#38;A remained hot in 2026, with no signs of slowing in the new year. While high valuations have many\nThe post Dealer buy-sell market shows no signs of cooling heading into 2027 appeared first on CBT News.",
       "source": "CBT News",
       "published": "Mon, 28 Dec 2026",
-      "published_iso": "2026-12-28T11:31:34",
-      "link": "https://www.cbtnews.com/amazon-autos-inventory-soars/",
+      "published_iso": "2026-12-28T17:45:04",
+      "link": "https://www.cbtnews.com/dealer-buy-sell-2027-panel/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
+      "title": "Record New-Vehicle Prices Set the Comparison for Used Car Shoppers – Dashboard by NIADA - National Independent Automobile Dealers Association",
+      "summary": "Record New-Vehicle Prices Set the Comparison for Used Car Shoppers – Dashboard by NIADA&nbsp;&nbsp;National Independent Automobile Dealers Association",
+      "source": "National Independent Automobile Dealers Association",
+      "published": "Mon, 28 Dec 2026",
+      "published_iso": "2026-12-28T16:05:30",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNEFNM2tVWWRDQnRPZ3ctUDl0akxhV082bWo2X3Jkb1dmc0xON2VQTF9lc0dmbFBRZE5FNVlQQ3RBZlcwaVNsWXd4WktMTWQ1LTJFVHctWGtMNnhwWnBjLXNRcHRZN2xLcXRqSElHRjRfS1V4WDRoYTlpMjNub0dFOURTQ182Qll4ZzJMWVA4Y2ZpdkZ5U2w3LXdwRQ?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -38,28 +106,6 @@
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "AutoNation Customer Spots Chevrolet Colorado Listed Online For $34,000. Then He Tries To Buy At That Price - Motor1.com",
-      "summary": "AutoNation Customer Spots Chevrolet Colorado Listed Online For $34,000. Then He Tries To Buy At That Price&nbsp;&nbsp;Motor1.com",
-      "source": "Motor1.com",
-      "published": "Sun, 27 Dec 2026",
-      "published_iso": "2026-12-27T19:19:30",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZV0tBSkhMYk1BZkkzU1oxa25LekNkcEFaV2x4TEtVYVkyVnhBMVhLbWZaVUxMa1c5akdlaW1ZcHY3ZWU5LTA3cnBHdUpjNHNXY0NoSE5LbGl4VW40VE1OY2ZfTHZTU2hKTzZONXJrWTMwQ1JsWEE?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "One Dealer Has 11 of America’s Last 12 New Chevy Malibus - Autoblog",
-      "summary": "One Dealer Has 11 of America’s Last 12 New Chevy Malibus&nbsp;&nbsp;Autoblog",
-      "source": "Autoblog",
-      "published": "Sun, 27 Dec 2026",
-      "published_iso": "2026-12-27T15:15:00",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMUlRMDRGMjJMRmw0TjdmXzB2QVpya1d1eFlNTDdHMy01ZUdmcGJoeW44WW5oYmpMekFkNDFsaEdwb3Nkd2hWV1FkUk9tYzRmQzk5TjZWMGwxZDhvUlA3Q2E3N04wMmZLOUJHYVpETEpZUHRJSXJ1LWVOMVpMU1UzWVJTZVlUY2R5blBTeVBR?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
       "title": "I just bought a new car, and now the dealership is threatening to repo it unless I pay them another $12,000. What can I do? - MoneyWise.com",
       "summary": "I just bought a new car, and now the dealership is threatening to repo it unless I pay them another $12,000. What can I do?&nbsp;&nbsp;MoneyWise.com",
       "source": "MoneyWise.com",
@@ -71,36 +117,32 @@
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "NIADA CEO Jeff Martin on Advocacy and Collaboration - Underhood Service",
-      "summary": "NIADA CEO Jeff Martin on Advocacy and Collaboration&nbsp;&nbsp;Underhood Service",
-      "source": "Underhood Service",
+      "title": "Asbury Automotive Is Cheap, But Conditions Warrant A Downgrade - Seeking Alpha",
+      "summary": "Asbury Automotive Is Cheap, But Conditions Warrant A Downgrade&nbsp;&nbsp;Seeking Alpha",
+      "source": "Seeking Alpha",
       "published": "Sat, 26 Dec 2026",
-      "published_iso": "2026-12-26T14:25:44",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX21IMy13SGF1WkJIMkJxRVM1MmNQRXFtbmUyTERmNkY5cGx2clBaelFDUVRDQURvdVF3MnZCTWdTa1BEV2tMY0syWGJuWTFBY245bnNKZVdLako3Y1ZMRHd6Z1ZPcmM5eWVSVzM1U0t1ZzRTbVNON0ZsTDUycHhfYmlYU0JpRmdpajIzYjF3?oc=5",
+      "published_iso": "2026-12-26T13:56:03",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb1FBYXdKTzFyVFBrZEdENFpFMFF5czJKTEF2bE5nRzNwTjdjWlBHVDhrZG53RVJBa2c2dWdsWWtMTndYSGhfR01zWWpCeVI3OXRDQ1A4ZUF2UWthdEYyN0YxOTJ5T0MzMVd2UE5yZnFmRlNnTTFnMjJzRE9Da3pNUWJvZXpzd1NJRm9PNU40MFN3ZXAtZHQ3TA?oc=5",
       "coverage": 1,
       "also": []
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "8 Reasons a Brand’s Reliability Score Isn’t a Used-Car Warranty - NewsBreak: Local News & Alerts",
-      "summary": "8 Reasons a Brand’s Reliability Score Isn’t a Used-Car Warranty&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "source": "NewsBreak: Local News & Alerts",
+      "title": "Is Asbury Automotive Group (ABG) Worth More Than Its Earnings Suggest? - Yahoo Finance",
+      "summary": "Is Asbury Automotive Group (ABG) Worth More Than Its Earnings Suggest?&nbsp;&nbsp;Yahoo Finance",
+      "source": "Yahoo Finance",
       "published": "Fri, 25 Dec 2026",
-      "published_iso": "2026-12-25T22:02:28",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd1VEY1cyRG1qMkdxc3p1RENlSUxqXzFLWDJtR0NoMDVFUDBHY1htMXJSSEF5dXh0VnlyRVRmSndYRXlNQTZobTRrWEI1cC1mNHl4WVdNVEdLUFJGYi16THpybE5DNnZJTGJLVFYzZkRnejh4M2pHSTRYNXNsNlZZd1NqZnQ5YjgwWDFsc2laUUlObEFRcjR5VlY1V2h4UUZZd3VhdXBwTS1zMl9NMEdLdExXaVNWeVNkUm5zS1o4REg?oc=5",
+      "published_iso": "2026-12-25T15:08:30",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDhDTE15Q0tnS0pmOHhSdUV3VW9CcWgzQlRZd2kwY2UzY1R3b0tkNTRORTRIMXNETTk3aHRUQU1kekRVSXZIOWpPWWs2UGhaTEFKbmNvMVdsZUZHdXNDRTF5bEg5SzlIWHBQcHFOUWd4S09sdUZzT3ROS3hibTBtcUZvS2VwZHpDWmt5cW8yT2Z1bktxVFRKNHRRWVM4ZXM?oc=5",
       "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Buddy Auto Group acquires Walter Jackson Chevrolet in Ringgold, Georgia",
-      "summary": "Buddy Auto Group acquired the dealership assets of Walter Jackson Chevrolet in Ringgold, Georgia, from Danny Jackson and his family,\nThe post Buddy Auto Group acquires Walter Jackson Chevrolet in Ringgold, Georgia appeared first on CBT News.",
-      "source": "CBT News",
-      "published": "Fri, 25 Dec 2026",
-      "published_iso": "2026-12-25T16:19:40",
-      "link": "https://www.cbtnews.com/buddy-auto-group-acquires-walter-jackson-chevrolet-in-ringgold-georgia/",
-      "coverage": 1,
-      "also": []
+      "also": [
+        {
+          "source": "Yahoo Finance",
+          "title": "What Makes Asbury Automotive (ABG) an Investment Bet? - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSC1kQ1o3RTNJTGFad2xVTGNDeDlLZHJrVTFwMGZmaVYyT1RWbHFxeHFDZE9LX2VfYTgxckhjeVo3WnZ0NWd4Z25sTHZDazhTakJVVHgweW90NnF4QmdISU5uZlFTQjFpMEJFYVB4TTM2ZHFVbHFwcXNGSmZyaFhpZk5uZDg5d0V4Rkh5UGhLT19zSzZBM056aDljaXBrVmpYaFBVbXRB?oc=5",
+          "published_iso": "2026-12-23T18:35:44"
+        }
+      ]
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
@@ -110,7 +152,7 @@
       "published": "Fri, 25 Dec 2026",
       "published_iso": "2026-12-25T12:18:56",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjJSVHJfVVYzNF92Tkp4dkNFeTJ5SkpHTzZfdFRmNDc2dEV3OF9NcGY1RnU1N2N6UFJCYm04ZDYzRmQ3dkRkYUZjdnR0cC12NUFBNzdRaGozTmRJTUg1bGZQUEpmem5IN2hEX3JzaVVKN0hjaGxINHU4dGtUMUx0VnJsUURGbDNMeTJHNHpBQWE?oc=5",
-      "coverage": 3,
+      "coverage": 4,
       "also": [
         {
           "source": "Benzinga",
@@ -123,17 +165,23 @@
           "title": "Penske Automotive Group (PAG) Stock Chart - StockTitan",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HMkt5dlU1NDdlelBNMVVyUWplQXp3NmJrUFBVWnpTREIwNVlxUjBnb0tLM3ZyTjVHVmhhQ3pvUEpNODdLMFRZZUNaV3dnYjg?oc=5",
           "published_iso": "2026-12-26T19:34:44"
+        },
+        {
+          "source": "Quantisnow",
+          "title": "PAG: Amendment: SEC Form SC 13E3/A filed by Penske Automotive Group Inc. - Quantisnow",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVFQbmpta1pVdWMzN1E3MDlMTzhtVy1UOEJ3NlFXUUxpdDZrcnJneG1wUkYyYXIwWno0OWdPaHVjb3AzbmVGM3A4VFVnNTJEVnhLb3dnZmJSVGJnaXEyTEs2RXNySW1KbFprY28zaW13MzVCQi1DNTZscGFBR2RobkpxeHFNTEFzSm83Nmd4ZVhqMWF3SzVfTjRfZkVNS1dBak1KZ253?oc=5",
+          "published_iso": "2026-12-29T03:05:33"
         }
       ]
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "Become ‘Unstoppable’ in 2027, free virtual event helps dealers start the year strong",
-      "summary": "On today&#8217;s edition of CBT Live, Glenn Lundy, CEO of 800% Elite Automotive Club, joins us to discuss what stores\nThe post Become &#8216;Unstoppable&#8217; in 2027, free virtual event helps dealers start the year strong appeared first on CBT News.",
-      "source": "CBT News",
-      "published": "Thu, 24 Dec 2026",
-      "published_iso": "2026-12-24T18:28:26",
-      "link": "https://www.cbtnews.com/unstoppable-2027-preview/",
+      "title": "Group 1 Automotive, Inc. Market Cap – NYSE:GPI - TradingView",
+      "summary": "Group 1 Automotive, Inc. Market Cap – NYSE:GPI&nbsp;&nbsp;TradingView",
+      "source": "TradingView",
+      "published": "Fri, 25 Dec 2026",
+      "published_iso": "2026-12-25T09:09:17",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tcFNIcERXYTduZlpkZVFHX0hzQVFmTVowLXR0RmtTelNFNHRrWDV3SmUtdzl2LURJeDlpUWtycUxJc2M1bXZoM2JhYlVDenlzTmRnUy1lZ2NraG1sUW54NEZSaVNDTmZtWjN6Yi1lOEtaamFlcWc?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -150,23 +198,30 @@
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "CBT News and 800% to host free virtual automotive event Jan. 4",
-      "summary": "CBT News and 800% Elite Automotive Club will kick off 2027 with Unstoppable, a free virtual event bringing together dealership\nThe post CBT News and 800% to host free virtual automotive event Jan. 4 appeared first on CBT News.",
-      "source": "CBT News",
+      "title": "NIADA CEO Jeff Martin on Advocacy and Collaboration - Brake & Front End",
+      "summary": "NIADA CEO Jeff Martin on Advocacy and Collaboration&nbsp;&nbsp;Brake & Front End",
+      "source": "Brake & Front End",
       "published": "Thu, 24 Dec 2026",
-      "published_iso": "2026-12-24T16:16:02",
-      "link": "https://www.cbtnews.com/cbt-news-and-800-event/",
+      "published_iso": "2026-12-24T14:25:34",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzJocTUyYkNmZWFxY1ZoU2stS09pMXpzX0ZfUzEydHBYX1l2QTBzZzFEdlQ4dHdvMlFySVRmNjBRQTkzMjlYM0pYWEJuYzdaY2x4ZUxkTUR2SHNWQzZjSjdqQklVSlB4QTVJcXBNYTBSQzB6eGNuQVdZc21XNUY4bHZHOXZHUkZ2QzJ3LW5n?oc=5",
       "coverage": 1,
-      "also": []
+      "also": [
+        {
+          "source": "Underhood Service",
+          "title": "NIADA CEO Jeff Martin on Advocacy and Collaboration - Underhood Service",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX21IMy13SGF1WkJIMkJxRVM1MmNQRXFtbmUyTERmNkY5cGx2clBaelFDUVRDQURvdVF3MnZCTWdTa1BEV2tMY0syWGJuWTFBY245bnNKZVdLako3Y1ZMRHd6Z1ZPcmM5eWVSVzM1U0t1ZzRTbVNON0ZsTDUycHhfYmlYU0JpRmdpajIzYjF3?oc=5",
+          "published_iso": "2026-12-26T14:25:44"
+        }
+      ]
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "Toyota November 2026 production and sales analysis",
-      "summary": "On the Dash: Toyota and Lexus U.S. sales fell 8.1% in November, so dealers should watch days’ supply and turn\nThe post Toyota November 2026 production and sales analysis appeared first on CBT News.",
-      "source": "CBT News",
-      "published": "Thu, 24 Dec 2026",
-      "published_iso": "2026-12-24T15:49:16",
-      "link": "https://www.cbtnews.com/toyota-november-2026-production-and-sales-analysis/",
+      "title": "Licensable picture: Penske Corp. and Penske Automotive Chairman Roger Penske speaks during the Detroit Free Press Breakfast Club on Tuesday, Jan. - Reuters Connect",
+      "summary": "Licensable picture: Penske Corp. and Penske Automotive Chairman Roger Penske speaks during the Detroit Free Press Breakfast Club on Tuesday, Jan.&nbsp;&nbsp;Reuters Connect",
+      "source": "Reuters Connect",
+      "published": "Wed, 23 Dec 2026",
+      "published_iso": "2026-12-23T18:36:00",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPc3JzUkh4elNHWjFKb0taLUQxM21RQmhnVXozOWV2akNURDhQUkNDelJFWEpORS1EVEd0U0pwNVRILWZlY1lYbVUxbVg1OU1OdUFaWDNpcUdieHh4UFJWbXhLcUxUQW1tZWJ5UEk4V1Y2dnN6OHBpMVlXUjZLdk1HUXJsdGJ4aDdJSGVCYnVTam85dlQ2d0JYbjVja21JQ1NWV3dtQ2E2QXFsUFdhZGgyX0t6aHRKTU5MMFRjM1dWUjE1WG93Y0s4U0pHb0xlRUhzakRTU2J3TmJEN01zdWJGVGNNWkZOdTRFZ2FVRmQya2xvbHhFU0FkTG1Rd3ZxSzdiTDRXRFRWSndvTWl0cWZoSWVONklJNzlVemlKR1V0NUw4eVQwc3lmSThhLTFCR1N2SjU2YTNUTE80MEZ2cXdVWTBYZVk?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -201,6 +256,17 @@
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
+      "title": "Dealers turn to F&I boot camps as front-end profits fall - Automotive News",
+      "summary": "Dealers turn to F&amp;I boot camps as front-end profits fall&nbsp;&nbsp;Automotive News",
+      "source": "Automotive News",
+      "published": "Wed, 23 Dec 2026",
+      "published_iso": "2026-12-23T11:00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRG9sZ2lfX0Z2QUQ4aEdOcU9vVjAyaFVfZVowYjRfYUVJUWJ5WWswbFBOSGt2bG1vQUVFYUtBdXkyVGRlWXhveXA0MVplTDRfSHBOZmxsaml5c0lmazBSNklNRkJuMkxQNWdFQ2VuX0VsczhZZmJDNHZoeE5Tekluc2dubWZncno1TzFmdG9RTE13NDFKQjZRUEdGLW9zckU4eFp6Z0QwZkQyNkE?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏢 Dealerships & Retail Auto",
       "title": "Penske Automotive Group, Inc. Market Cap – NYSE:PAG - TradingView",
       "summary": "Penske Automotive Group, Inc. Market Cap – NYSE:PAG&nbsp;&nbsp;TradingView",
       "source": "TradingView",
@@ -223,12 +289,12 @@
     },
     {
       "category": "🏢 Dealerships & Retail Auto",
-      "title": "12 Price Bands Where Dealer Inventory Changes the Deal - NewsBreak: Local News & Alerts",
-      "summary": "12 Price Bands Where Dealer Inventory Changes the Deal&nbsp;&nbsp;NewsBreak: Local News & Alerts",
-      "source": "NewsBreak: Local News & Alerts",
+      "title": "Asbury Automotive Group Inc Market Cap – NYSE:ABG - TradingView",
+      "summary": "Asbury Automotive Group Inc Market Cap – NYSE:ABG&nbsp;&nbsp;TradingView",
+      "source": "TradingView",
       "published": "Tue, 22 Dec 2026",
-      "published_iso": "2026-12-22T20:15:45",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2FhMjNScWhITjJRWHo1dkMzTTBzVGR0Zm1uNW12TTROQVFOaTBLRktCMUhTX1B3cXU3T2ZLZVRDU3hHcjVRWFlyZWw1ZkJQZkdJd0lLMk42QXljTUd3Y3VERWp3cUxTbTVXQ1pvWFhrczFNb0ZfU2lFcEcwbkpnb0JUUGJMZ09FVk9DWFJHZkhEaC1KY2hGWVV1SzA0V2pUMjZ1U0lrbWhvdDdndnVkUVlKQVQ?oc=5",
+      "published_iso": "2026-12-22T20:52:24",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmbHdKaGhVcEJBX2I2YmdaRUZKVTdTTU5IbjNNVmo4T3JhbXQzelRfT1VjcU1kQkRkN3o3aC1uR2l5Z01lX1piU3JiaHhING1GNmg1eDg4bDJibFc2VmRKSzd2b0tiMHB5clE5eFlnMS01VzZicEE?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -251,28 +317,6 @@
       "published": "Tue, 22 Dec 2026",
       "published_iso": "2026-12-22T12:00:00",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUh1MVI5dW9rNHdPY1V3aEdnUzJVWGlGMEY1ZE1zVzZacHlqS2pBbUVWdEoya0RLbTFJUGEwN29pd0g4bUxxcXhTbTE5NFhDTWxhQ1hTbEJSTzFHdERGLTZIU0RvZVBMOVVWRnF5VlZDVGpLUHFwNEhBTHgxVE15eWx5Z1NBeng2WF80bXhqM29qSWVYS0E?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Toyota Dealer Reportedly Sells a Lifted 2019 Forester With an Extended Warranty, And the Warranty Later Denies the A/C Because It's \"Modified\" - Torque News",
-      "summary": "Toyota Dealer Reportedly Sells a Lifted 2019 Forester With an Extended Warranty, And the Warranty Later Denies the A/C Because It's \"Modified\"&nbsp;&nbsp;Torque News",
-      "source": "Torque News",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T23:30:11",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYm9QT2NzWG9fUkF3YmZtbHdQdlVWdHZ6TmRNODdiemxTczE2emVWVzZjVWlGZW56aVh2enlIV08tdDN1LXM2cWYwNTVfazItaWwyb1BLVmFwRXl3OEFaZTV0WWJwazBtSlpOMkpxSUlkQzZtV3ZtcFZwN1hBamF2S1g2bHJHS1VBTGFkbXNHd2taQlNhNTNXNHJpSm50dFpIbjhLcVJDTFJXaUgxWEEzNmZCV0ZlV1JwTURVWFhB?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏢 Dealerships & Retail Auto",
-      "title": "Oregon AG Targets Electric Vehicle Pricing at Two Dealerships - Consumer Financial Services Law Monitor",
-      "summary": "Oregon AG Targets Electric Vehicle Pricing at Two Dealerships&nbsp;&nbsp;Consumer Financial Services Law Monitor",
-      "source": "Consumer Financial Services Law Monitor",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T19:15:31",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbEpXX1lpWlB1U2NLN1o3Q0RBQVpjaHFfOEoxaHNzaGRzZ2Mwb1RONEFhNkRHeExNbWstRGZzREwwTlRYRFZ4WE51THA1X2VFVnI0WXROeE9jQllyOFA0WVY3VGwzRzFHSmNLb1pkWHZOeWlQVXk0TFVqc1AzYXJlNEZpTDFkS2RkZm52TVRoZWlKR1BFcEVrR2lWWW1RYnNsMkJoNWp4OVhMeUoxeWdrdGdPNzZpM1pmOVRreW13QQ?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -322,34 +366,23 @@
     },
     {
       "category": "🏦 Lenders & Credit",
-      "title": "Former Dubuque credit union worker sentenced in car scam - KIMT",
-      "summary": "Former Dubuque credit union worker sentenced in car scam&nbsp;&nbsp;KIMT",
-      "source": "KIMT",
-      "published": "Sun, 27 Dec 2026",
-      "published_iso": "2026-12-27T21:00:00",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUIwb1p4ZnN3dlVSeWExaHVkTFF3eksyQUJPTXpZTWlTZ2RpTHRnU3NZT0RMOUIxcFJfeE5ucjZPR3VqTU93cTQ0WHVDLVMtUEtaT2xtWmVMYm4zR3QtelVaRy1KaVg2emtyd2MwZm5JRTBoTjFRT3VTNExpYVBnb1Z0ZjRzZXpoV0Y4b3hOVUxUdzk3dWFHRXBWQVhETTVvZVZIRmVUWU92UWJEZ3p3V2NfbTZlWC1jVjhiZ2FpTi1SV3RBcFJDZVExWW8?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏦 Lenders & Credit",
-      "title": "A Record Number Of Americans Are Taking Out 6-Year Car Loans - Motor1.com",
-      "summary": "A Record Number Of Americans Are Taking Out 6-Year Car Loans&nbsp;&nbsp;Motor1.com",
-      "source": "Motor1.com",
-      "published": "Sun, 27 Dec 2026",
-      "published_iso": "2026-12-27T18:30:59",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyLW5tYUc3TFdvSmY1RjAzUnNqNzF5cURzUWpheVM4VmhyUTBuTDFlRE94TkR4R2ppckNOY0FTNllUN2lGSHdYZlFJSGVBcEJaN3JRcWxlRUZoeWFLcWw2Tm5rcHdvOTgtaFY5eHdENWN0Zw?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏦 Lenders & Credit",
       "title": "Consumer Portfolio Services Data Breach: Who Got Letters - openclassactions.com",
       "summary": "Consumer Portfolio Services Data Breach: Who Got Letters&nbsp;&nbsp;openclassactions.com",
       "source": "openclassactions.com",
       "published": "Sat, 26 Dec 2026",
       "published_iso": "2026-12-26T17:42:00",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQV9vMThuTDQ1cUt0blZQVmVtUHJ0M045ZndmS3N2ZzBTbGlGQTJsU0lRMkVQeEZURWdXcUpRc2xhUWt1S0xxaUVVR2RIc2U3WnBQYXJpMjFveXRzaVl6VlA1NklPZFprQk9WdlF5U2xfQkhmVFg2TEhxWmxtUXJSY05Xd192YTg3R2Q2UXd6eEUwNjRCcDhFbHNndmY?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏦 Lenders & Credit",
+      "title": "Toyota Financial Services Names Tellis Bethel President and CEO as Alec Hagey Announces Retirement - https://hrtoday.in/",
+      "summary": "Toyota Financial Services Names Tellis Bethel President and CEO as Alec Hagey Announces Retirement&nbsp;&nbsp;https://hrtoday.in/",
+      "source": "https://hrtoday.in/",
+      "published": "Sat, 26 Dec 2026",
+      "published_iso": "2026-12-26T02:24:06",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV3lLaWFhbmpsS2k4YUpFTEJzSEZsalpwNHhrUl9ZVGNJX29KdVlVRHBoanlxTkNUWXRGWThFQzE5SzMzbGlOcDdJMmFjcExneTViZS0yRkdEc2tYQWVIRUdReFlmWHBjbk11dHdzZ2lOU0VfZVFGeUcxZnloOGJQd1dJWTBuN0VnOVVFRUVOSTBUOFZyMHVhNkcxSU13YnNka3RyLVUzOWZSSDFGdFB4Q0E3ZVlxVmhIX1E?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -366,23 +399,23 @@
     },
     {
       "category": "🏦 Lenders & Credit",
-      "title": "Agentic AI tool cuts days off Del-One Federal Credit Union’s loan booking time - Auto Finance News",
-      "summary": "Agentic AI tool cuts days off Del-One Federal Credit Union’s loan booking time&nbsp;&nbsp;Auto Finance News",
-      "source": "Auto Finance News",
-      "published": "Thu, 24 Dec 2026",
-      "published_iso": "2026-12-24T22:38:24",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzFrWEZtUWk1VXdDRXdLeUxWNGZpdkxsZ0Voa2RXWk1BSVFhOG9fQUFYQzIzQml1NW1qNElDWTFSOEF2c19kT2E3UjJscl9WbXVvVkJjNHhJN195UHlWLUkxNTNTYXoxTndLRkItc1dsX0hRQlR2TTdHMFdlSXVETUl4NUh1Ym9LLUg1LUdCNnlIUDBEdFdWYnRTUjNmbVJqU2lSWHh0Uk5QNGRsUGxFQ3k4aU1iNUxxU1pwTkluWEZrNFVtVUdpSmRn?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏦 Lenders & Credit",
       "title": "Ally Financial Hit with Vehicle Repo Debt Forgiveness Class Action - Top Class Actions",
       "summary": "Ally Financial Hit with Vehicle Repo Debt Forgiveness Class Action&nbsp;&nbsp;Top Class Actions",
       "source": "Top Class Actions",
       "published": "Thu, 24 Dec 2026",
       "published_iso": "2026-12-24T21:11:14",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSGtKSl9kZ1FDSzh6cm5BRVNUQ3dwRjl2QkxuaGlsUFE2OUxJOTV2R1hLWDNjY1VtS05xWjhuaEFBcTRiTzl5MlotcEhXN2ZnaEtQOXktekVlRkVJTk1KOWkxMW8tY19lMXRtS0l3ZHkwN2JhLXpLb2taTWxrenEzQTNCX0FLdkpmZXVraW5DN3hoam1RZ1pIUjFGY0hISVpUNjhwTl9vUDd1N2VkR2NVVTdrc0o3T016T0plWEpWSHg?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🏦 Lenders & Credit",
+      "title": "Credit Acceptance Corporation (CACC) Company Profile & Facts - Yahoo Finance - Yahoo! Finance Canada",
+      "summary": "Credit Acceptance Corporation (CACC) Company Profile & Facts - Yahoo Finance&nbsp;&nbsp;Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "published": "Thu, 24 Dec 2026",
+      "published_iso": "2026-12-24T18:00:01",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91dW9BcmFLYWVCbFRDYjZlenNVa1p0a21ONEJrUjdOTnRERTR5dDdKTDJhcTVVTlB4VUNSTTBsRkxnUTJPeVpwcFlhOHNxQkR3cURFbXl5bjBNUmlT?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -421,17 +454,6 @@
     },
     {
       "category": "🏦 Lenders & Credit",
-      "title": "Ford Credit Seeks $4.5 Million From Ex-Dealer in Latest Floorplan Suit - Electric Vehicles",
-      "summary": "Ford Credit Seeks $4.5 Million From Ex-Dealer in Latest Floorplan Suit&nbsp;&nbsp;Electric Vehicles",
-      "source": "Electric Vehicles",
-      "published": "Wed, 23 Dec 2026",
-      "published_iso": "2026-12-23T21:42:22",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnBQRG9lOUYzZXB3QjRuOWdxQW9hbC1YRGNVYjVKWnJSNl9tRXctMl9NSGlPU2hlbERaOElHN3F6UUEtY1NTRTRkbWJocko5eXFKOExORTdFT1ZtMGtEMDNleW1sZDQ2b1g3TDlHR0ZKV3FTalRnaUdLb3EwcHhGeTdCZ1p3Rk1JMkE0YXhDNElKU3NndkoxbG50Sm5JTUQ3dVJPT1ZNbw?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏦 Lenders & Credit",
       "title": "Ford Motor Credit sues for $4.46 million, alleging dealership sold vehicles out of trust - Automotive News",
       "summary": "Ford Motor Credit sues for $4.46 million, alleging dealership sold vehicles out of trust&nbsp;&nbsp;Automotive News",
       "source": "Automotive News",
@@ -456,17 +478,6 @@
       "published": "Wed, 23 Dec 2026",
       "published_iso": "2026-12-23T08:00:00",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMRkc5X3RBMVduOVk5ekJwTTJTQkNlWjhrNGIwR1M2MmhCMzlIcl9jTmJHSXdOT3I0dTBqbUNqT21aUlp4QWg1NkVzQVJiaU8wWTFxSlR2U1NUOE9IU2tGcUZPdG0wQUQyelJSU3B1c9IBdEFVX3lxTE4tZVMzdS0tdFMtTlBBb0otTjBvaWI4bHVHWmxNUi1wMkM4R0JWSjdrcnhrdjlVOHJuakJUNFV5YlY5M1pHeG9ZMDRINzlucm1Cb05PSkgwQmc3NkNxU0Y0Sm9hS3k4Ymh6d2dfa3VPLS1lNmZl?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🏦 Lenders & Credit",
-      "title": "Beachman questions Ontario moped fix ahead of May deadline - Auto Finance News",
-      "summary": "Beachman questions Ontario moped fix ahead of May deadline&nbsp;&nbsp;Auto Finance News",
-      "source": "Auto Finance News",
-      "published": "Wed, 23 Dec 2026",
-      "published_iso": "2026-12-23T00:09:55",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQlA5dk9PNmliYkowUjVIVHIyM2NnTWQ2VEFHMEdqRFA1OXFCVGQwN1ZHZzZQeTJLc0tsbGRWaGlCeWFodGEweXhCMGtfQV9EcTRlSk93NklsY1FYZ3JYTFBaVVpPbUtBWGIwNDN3dGl0WTJVMHBLeVNMUnUtUUI4UHJteVNyR2EyRkRmS1NiNFgtQ1BXVnU2aFJZSER4UmFWaS15VFMtc0JITE4xakhON2Zn?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -506,43 +517,13 @@
       ]
     },
     {
-      "category": "🏦 Lenders & Credit",
-      "title": "CACC Shareholder Notice: Credit Acceptance Shareholders are Notified of the Pending Investigation into the Board's after $700 Million Settlement with AGs - Morningstar",
-      "summary": "CACC Shareholder Notice: Credit Acceptance Shareholders are Notified of the Pending Investigation into the Board's after $700 Million Settlement with AGs&nbsp;&nbsp;Morningstar",
-      "source": "Morningstar",
-      "published": "Tue, 22 Dec 2026",
-      "published_iso": "2026-12-22T10:36:00",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOb2dGNkdnSENXZmw4NUpQM01rcVBSSUtKdUczaExIRDVHNGpNeGU2ck9CLW9BaW1TdDduNnh6d1VXTjFjc0lHNTVZQjhQWmZNTk1tLTkzZF9sTWNRb2JKZ2hpUXA5VW9xZ2tCUW9WUHc1RWliZDQtZGZUUk1XTXMtdmU2bnNDNUlweE9pYkN6MTZpdDRPOVhqbUgzNnZhUk5WWWdjYW9PSkJuRkU1cHZvaGxjZ0VRSVlXLXlpeWd5aGtrV0ZGRWJGNmk0V1FXQ1RIWFVsSmx2bE9ENXlHWHBNMF9XMHFyR3lNcEFXc1JCZk5IdHhXOW1tVm1BLV9tdkJLdWdqQlBlX3dYbUlNRjgxRTVxa0djYVJLTzJvMTR1VGJuTl94UHgySzFzbWJjWUVMZ0Q1cTln?oc=5",
-      "coverage": 4,
-      "also": [
-        {
-          "source": "Business Insider",
-          "title": "Credit Acceptance Corp (CACC) Stock Price and Data - Business Insider",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qMHB0d29rbnRyMlJ2VnZpeEVYWU15QzN2ckZlTy1MNU9uN3d3YlZ5M2tubG9fZHRYVzdocktCVkNiVVV2NXctN2lSaGYzbzFMQmoyelA2b2Zhb2VwcTdIVklEdWp5Y2xU?oc=5",
-          "published_iso": "2026-12-23T21:15:01"
-        },
-        {
-          "source": "Yahoo! Finance Canada",
-          "title": "Credit Acceptance Corporation (CACC) Company Profile & Facts - Yahoo Finance - Yahoo! Finance Canada",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91dW9BcmFLYWVCbFRDYjZlenNVa1p0a21ONEJrUjdOTnRERTR5dDdKTDJhcTVVTlB4VUNSTTBsRkxnUTJPeVpwcFlhOHNxQkR3cURFbXl5bjBNUmlT?oc=5",
-          "published_iso": "2026-12-24T18:00:01"
-        },
-        {
-          "source": "GlobeNewswire",
-          "title": "CACC Shareholder Notice: Credit Acceptance Shareholders are - GlobeNewswire",
-          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOVUFydXd2dGxodjFFRUNiNzJxUEo4NFhMOE9VenRYeXBRQS0zUjJ2Um1JTEhiYzNnVTZCZzlWeGp4Rk1oWmIzVnlRazd1eGpERjNWU0t4UDdSQkVxX3VoU1pjMXY1b0VqaS15cXpfYkJndGhnTng5cWN0ZHY3ZmlkaXBNelZfdGt4NE1yRnF5Q2kwd3RlSkFvaWlHdVAxejNwa0d3OFFQeWIxNHNOUk5yVEd6YWJzSklHLWxQRDl4ejMzRXFzc2p5aE1yMFNEeEhhSFY4VkUxYW8wOUxEeTFEekFjYkdrTFpPRmdLYlRJY2F4NEt3cXdoMHdPRTJvYlY1dkRyWFp0ZEpONlRab1FDY2wtbkp3TlAtWkRDOEl0cFgybEwydkl5ZzVJNHEwaU1pcThNMk9mMXdGMTFjaXRHdEVWV09ER0FWaU1GX09EOFdQMUFlRGtNNGxBUjhvYWV3b0E?oc=5",
-          "published_iso": "2026-12-25T21:07:00"
-        }
-      ]
-    },
-    {
-      "category": "🏦 Lenders & Credit",
-      "title": "Credit Acceptance 10% Owner Watson Reports Gift Activity - StockTitan",
-      "summary": "Credit Acceptance 10% Owner Watson Reports Gift Activity&nbsp;&nbsp;StockTitan",
-      "source": "StockTitan",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T22:03:43",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWjhNbjA1aHgwMmNKR2I2RGt4UllONTRScGcyM3Vid3U2ekpjX3FEa1FvdGtZc2E2U2xqcHJHMmQzQ0c5clh6cnREVi1MbXdKMEY5dmNfdnNIT3VXTWk2OXQ5RkswcHFzUk9yZzJvd3VkVnRyQ1ZnRldxNGFVQkZwXy1sdmQ0TzlvNTZwUWxJZVBBMHZWNUsycnF4eWk2dkpYT2lxdkZTSHZ2S2FCTUVjczNraEh4MUk?oc=5",
+      "category": "📈 Investors, M&A & Lead Gen",
+      "title": "UFOFLEET Acquires FleetMaster from Cox Automotive, Accelerating AI-Powered Modernisation of Fleet and Mobility Sector - WBOC TV",
+      "summary": "UFOFLEET Acquires FleetMaster from Cox Automotive, Accelerating AI-Powered Modernisation of Fleet and Mobility Sector&nbsp;&nbsp;WBOC TV",
+      "source": "WBOC TV",
+      "published": "Tue, 29 Dec 2026",
+      "published_iso": "2026-12-29T00:50:00",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQQnJLUG8xTUhQcmYzTUNHZGF2LUprMnliX3kwUm0wb1pqelFqLUUxTzRxUzBQVTRaNzFOeW9EbEFyX0lySTY4NkxKRVBSUEZEMUh0VDBhNzliLVcyX1ZfUjJNTHk0ajhqWGJqT1R0N1V3NFFhUUthSXZZQUVZd3RXbGFVbktOdUVZcUZfcVdDV1B3VW9GYXFEVjhzUXd3dkxGMk5pY2hBRUxqTml4akJRV2ozRmZPcDlfTUhHYXdJV0tubmF2V2xSdkJYY0c3Q0RiU2FXZDdJTFlpU1lpbXRjdE04cWxXV2djd2ktZnRhY1lvZm5Wc1BFT1p2eFoxbDhVeTZGSWNLQW4wQzhFRlgwOGd1MnB4QWhqVW5NM3FWSVNuWnRTRVhzOTRUUE5FVHQ4RmZoeENLNnRwZUh5NWlz?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -559,12 +540,12 @@
     },
     {
       "category": "📈 Investors, M&A & Lead Gen",
-      "title": "You May Be Owed a Refund on Car Add-Ons Like GAP Insurance. I’m a CPA: Here’s Exactly What to Say - Money Talks News",
-      "summary": "You May Be Owed a Refund on Car Add-Ons Like GAP Insurance. I’m a CPA: Here’s Exactly What to Say&nbsp;&nbsp;Money Talks News",
-      "source": "Money Talks News",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T13:12:02",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUE9BNUpxQ09HUFpvLUVUZHpuMlQyMXlGeXZOMWhDRmVtR3JFN0hBb2VkLXNST1hQZjduNGp1aU5aSDdxdWxhWGRwR2lMSkt2UmVhdHBON2xpbWtzM1B1WWpZUzJrY180eVJGVUQwWEJUU2V1S2IyOXF0b2lLVlBUeHlwTV9UNWxTWHIteHc0Uy1OQVFpMkZ5TDJ1azcwOWdMUmpvNXhIaU9qbjBNc3dEZ3FIVk8xeGlRbTc5bTU5Zk5jS0U?oc=5",
+      "title": "Kanmon Acquires Canopy Servicing Platform to Support the Full Lending Lifecycle - Yahoo Finance",
+      "summary": "Kanmon Acquires Canopy Servicing Platform to Support the Full Lending Lifecycle&nbsp;&nbsp;Yahoo Finance",
+      "source": "Yahoo Finance",
+      "published": "Tue, 22 Dec 2026",
+      "published_iso": "2026-12-22T14:00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHhGTk1ET0hUZUdyUU1jcnd5UEZOTGlRenE2VkRva2FKaF82a3R4RXEtWE5yME9UVTdfQkNaZmpNTDEwbUJCaDRjeGpRUklval9Ld2owWlFoSnJlWl9aLTROUkZwRnZ3MG5JU0RTVmkwT2pleDREQnBUdTlyU1JlMHM4U2k3LVFabGh3QXZXNXAtVGNDSmE4LXRJTGo3YmtwakdxWUducFd4QQ?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -581,354 +562,25 @@
     },
     {
       "category": "📣 Digital Marketing & Consumer Platforms",
-      "title": "'Search Is Dead:' TrueCar's CEO Thinks Car Shopping Is About To Change In A Major Way - Motor1.com",
-      "summary": "'Search Is Dead:' TrueCar's CEO Thinks Car Shopping Is About To Change In A Major Way&nbsp;&nbsp;Motor1.com",
-      "source": "Motor1.com",
-      "published": "Sun, 27 Dec 2026",
-      "published_iso": "2026-12-27T19:04:21",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wVjE1Q2hJczFZa3NXTGQxcVdVOFA4ZUxfNTlBMmZQNVNuVG9hVm03V3VnX0VsUXB2VHJuLXRYY3FLcWFxY0pRVG9PMFpxMkkzSGNBWlJKbzJHaGhGSGFuSXgzdnhsWTlTeTd5NTlxVQ?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "📣 Digital Marketing & Consumer Platforms",
-      "title": "Why Cars.com Stock Shot Higher Today - Nasdaq",
-      "summary": "Why Cars.com Stock Shot Higher Today&nbsp;&nbsp;Nasdaq",
-      "source": "Nasdaq",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T15:50:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5peUN4OVh0NWZDT3NFRWpfcEFCMk9nQ0lTeE9tLTYydE1lT21lanhZUXd6VXhGUnMyTTRxYjlBbF9LV0t4LS1qR18yT21EVndpQmlaOC1TNHlaYXR5ZUpnZDRYYTFnVHBTbGdhNDg1OGFrMndILXc?oc=5",
-      "coverage": 1,
+      "title": "Weekly roundup: Capital One buying Cars.com, New-vehicle payments reach record high, Ford dealers face higher floorplan costs - CBT News",
+      "summary": "Weekly roundup: Capital One buying Cars.com, New-vehicle payments reach record high, Ford dealers face higher floorplan costs&nbsp;&nbsp;CBT News",
+      "source": "CBT News",
+      "published": "Sat, 26 Dec 2026",
+      "published_iso": "2026-12-26T10:01:25",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUDlQTE81YjdLcDE2YllIbmZmV29mLWN4NkllOEMtRVBuTklWY0tTVll6SG9LbnM0QU1oR0tCTEktTEtTRWNMLWxwUDlhcktQaEtBWmNSbzVqXzlnUmxOLXZTZHNMZ0dqNWppVDdIQkV2OXJac3VpX19ocDVoYm5WY1phYnZJNDJZQ3RYZ0pxUklOLUFDMURVLWFzYzFZeDFKcEs4RU5rYzhtWTJMOW80ZThmNDdIVnJ1YWtxUVhLSHRWSTdtdF94SVp5UFZNdG1RQ1ROYTJoR2lrOTFnT2dIYWVReDNqTjJXMmVrLQ?oc=5",
+      "coverage": 30,
       "also": [
         {
-          "source": "AOL.ca",
-          "title": "Why Cars.com Stock Shot Higher Today - AOL.ca",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGSV85SmJsZHBEV2JzU2FiOVc3REx4Y3lUM0VXUjl2WkF3VWlaUjA5M0Z5TGtzRDJDcWhTN1ZWUG1mMFhVS1JXMEVlRkVicUtUYjJDRHRNNVM5QVIxU1Q5Y3VFOU5IZHd1bWFPSzViS2thX1lK?oc=5",
-          "published_iso": "2026-12-21T15:50:33"
-        }
-      ]
-    },
-    {
-      "category": "📣 Digital Marketing & Consumer Platforms",
-      "title": "Capital One to acquire Cars.com for approximately $993M",
-      "summary": "Capital One bought more than that consumer car loan at your dealership on Monday morning. Capital One Financial Corp. entered into a definitive agreement under which Capital One will acquire Cars.com in an all-cash transaction for $17.00 per share or a total equity value of approximately $993 million. Monday’s development closes a tumultuous year for [&#8230;]\nThe post Capital One to acquire Cars....",
-      "source": "Auto Remarketing",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T15:12:55",
-      "link": "https://www.autoremarketing.com/ar/retail/capital-one-to-acquire-cars-com-approximately-993m/",
-      "coverage": 74,
-      "also": [
-        {
-          "source": "Business Wire",
-          "title": "Capital One to Acquire Cars.com - Business Wire",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbUZnblI5NHZMQmtUemxMWmJVQlhCSkY3VG9jSFNPUUpjR0s2SzFUMjFLM0J5X2xneE41ZnVvY3h4eTJLYTVMQkpNWUdXaW1tU1BiWGt5UkxhQjJWNEY1NFg5ME1wcnF2d291SHJsbnhzbGpnSUtQLVZvNERNamd0NUJyLUV3dUFJdVE0TlplRW9RUQ?oc=5",
-          "published_iso": "2026-12-21T13:00:00"
-        },
-        {
-          "source": "FinancialContent",
-          "title": "Capital One to Acquire Cars.com - FinancialContent",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMjV2bGZsWWNONHdia29vblVhYVJQbXMwbVNMWncxY2JEZDRZVUdnbjVLb3ZEZnlEV0ZUWHowcnpEZjYxemNOQnhyWktBcHpBTDJ1cFdKX3Fkc3pVdU00OGlXMUJsaDY2YTlyZlRTU3JPcmxTTWt6TlhXdE5PdFBJQlhEbmVXT1ZyTmNJMFFjVTBtVFVLTk9wUkRyLWFlbnh6WmVz?oc=5",
-          "published_iso": "2026-12-21T13:00:00"
-        },
-        {
-          "source": "TradingView",
-          "title": "Cars.com shares soar on report of $993M capital one bid - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR2wyTjhWNFR6Um1Hcm9rTmRuaDdhQmctd1Rtd1NKRTBPYWdHX3BMOUV4amRaVUJzc00zaEdXd0doWXVzbFBuSk1Ydng1anFkV2M3VjFqdDdRRjBTWV9LQkxCa1VSMURZMUlKRXdmUjVtbHdxUG1zU3VKZTcza3RxQV9QeG1NeUdSbmpyWVJFTUxTelRmNUZmUkxXU1FmalhNSUZ4TmxGM0s2ZVV6andfWURrb3o4TVZ5?oc=5",
-          "published_iso": "2026-12-21T13:05:50"
-        },
-        {
-          "source": "Quantisnow",
-          "title": "Capital One to Acquire Cars.com - Quantisnow",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56b3NReW5hbHZ5SW9xMnZGeEhfYUN6alk1RWpHLVVxMm9NU0hQNFl2ejBqVUxpU1huVVltSzBxcVNXR2ZuODVVUERMXzBGbXhzZ2RlUzhSU2c4c2FZNUtGMnVlbGpYR1c0SlBBXy1jR1FCeHRJcjk0ekF2OUNXZw?oc=5",
-          "published_iso": "2026-12-21T13:09:33"
-        },
-        {
-          "source": "Dealroom",
-          "title": "Capital One to buy Cars.com for $993M in auto-lending push - Dealroom",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZE94cDNMN0pTUDVIZnZudG9IVlhjb05OenFhRi1lcEJ0VGRNSHBWU0RZcWZzR2x5U1IxNHFIeGxlY3lDY19DdE96U08xd2xNVmpuZ0tnTWxFN0xTUlhDMEtvc3ZiRkxkaGNtakhBUmY0UmVsTjRHN25LcGwwLVVrQmJWRDlCUmNJNHlYU3Bsa2cxU0w0Rnc?oc=5",
-          "published_iso": "2026-12-21T13:17:35"
-        },
-        {
-          "source": "The Spokesman-Review",
-          "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push - The Spokesman-Review",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjI3U3RTYVZrRUJFTm9WdHF0RDVhcEVKODJaSTgxODNVQlVNUEFZTFVNYUVCTk9sR3V5WUItbmtDVHVlQThoLWJSVWFLREVyRmNTOUtRVlNpdXJPUFE0anNSS3c0b09iZzB4WndHeHhOOHRqSTZpVW1OU1VjZE5lRHl0Ti1SU1JQcmI3Q3J0X2NXYTl1VTlFLXZWekdmQQ?oc=5",
-          "published_iso": "2026-12-21T13:48:00"
-        },
-        {
-          "source": "Minichart",
-          "title": "Capital One to Buy Cars.com for $17.00 Per Share in $993 Million All-Cash Deal - Minichart",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM3VuSVNwWVBFUnFFNjJoMFdpc1pJS2YwUG0zUVMzbGtOWkxuYlFEek16cmUxWURwVktXRG9IT2hfckRxWnUxMWY4S1BoekUxX1hib2ZaLVN3LU5aYW9YRlRubE1LZFl6Tl9Mc2dpVkVBbjNRWkFoNFlRWkdJSTk4QTMwOWtyS01iSzIwUnRWcFJfWk50Z2N2TnVNZGtaVDcwcXJDMDZ6Rjl3SGNRZFc2dFVVUjdSa0E3dTdv?oc=5",
-          "published_iso": "2026-12-21T14:10:00"
-        },
-        {
-          "source": "93.3 The Drive",
-          "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push - 93.3 The Drive",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUlpWOGlLX3hEb0FMcFVWUlNxLVlwMnpZY3h5Q0k1Q3ZoZlYxZXMwTUdwMFUtaTJpM3JmWVVodXZ5NkExeWhYcmQ4NnNtb3pOM1FGQ1AweW5XNHg2YXBJcFpqXzN0MXBGSzhBUXViUFN4aTlvbC1KbnZHcVRMRHhOZUE0bjBjaVZ3dk91dDhCaE5XMldiUXZvdHJOMTF5VWVUd3A1cjZaWmtlVm1FWTNN?oc=5",
-          "published_iso": "2026-12-21T14:10:40"
-        },
-        {
-          "source": "Automotive News",
-          "title": "Capital One to buy online retailer Cars.com for $993 million - Automotive News",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lTGhvQkJrS2NKdE9zbG9pZ29uc3p5UExUdDFMRUxqSWQzdHlRVHBqa0dhN3NEcG1mV2x2TzJ5ZlVKVnNkZnNna0Mzd1JlVnFDbGdZTTg3WnpVSTBWUW9mNW1WM3lCYUc4TG4ybTJvSXo2NHpMOUpmRlI1R0pZQQ?oc=5",
-          "published_iso": "2026-12-21T14:14:00"
-        },
-        {
-          "source": "citybiz",
-          "title": "Capital One to Acquire Cars.com in $993 Million All-Cash Transaction - citybiz",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOWdGT01CUzkxdmNJbjNvTkZpbjlfNDVIZ29ELXRJSGI0bWx3NmhtWWVScUtJMm5mOFNTQmNfSzA2Zk9OeUZ3cC1qN1huNTNxSzFfSjhNb3V3aEhxSmlEOFFOMGlWQ2xlUmRNNTRSbUUwTkVtUC1GSUZvc21Qb09NU3ZzQkJCdkU1YWdEV3JMTW9YUWlLMjNVMGVfQk4wYzRwWEh1SzFxeGw4QQ?oc=5",
-          "published_iso": "2026-12-21T14:16:01"
-        },
-        {
-          "source": "Bloomberg.com",
-          "title": "Capital One to Buy Online Seller Cars.com for $993 Million - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNU53ZmF3Yjk1aS1sekRsSmNManpMWDZoNUJsYm1VcGFMdGFGQkM4MHZpN1NmbnUzQkF5YXFmWHBIQjNhMzhocXd5RGFuOVdyS2hlMUlZa3BYTDVMREtfLXNjeEVVYUxHU3hKWVNaR3VPTXFQSHMtNC05UGxIZGNrZXp4NDNoWHJJSjgxOVBBNWg0WGY1dk54TG1hdjh1Y1ViMEJUblphMVJLNEl5WlgtZFpjVQ?oc=5",
-          "published_iso": "2026-12-21T14:35:11"
-        },
-        {
-          "source": "CNBC",
-          "title": "Capital One to buy Cars.com for about $993 million - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xbjNoQXhSNF9TT3d6bUFxQlNuZ1hEN1ZFOUM0REE5M2tIQUt6Q1R3Z2FUVENQdDV0SFd1Q1NabTJrdnVnR0dJOEY1RUl5R2ZwNEN0SGxzaWNIc2hFRW5lSjJTZS01cXRaUC1uVE1GWHkySEd4eVZpMlpHUm1uQdIBgwFBVV95cUxOdjRvZzh1dlNBaFAxVkszSlBPdGVTSlVxYk9SRC02UTc1R3BUOFp2NS1rZktQcGYzTVFoVmtZWHU3XzQ3cnRzZFVyTWFxTjFjM0I2c3haZGRXcE85VWR1d3k2VGw1T1BWcl8wSTVMcGNrTHRlQnFqV3hmU0lQSUl1ZElMUQ?oc=5",
-          "published_iso": "2026-12-21T14:43:00"
-        },
-        {
-          "source": "TradingView",
-          "title": "Capital One to acquire Cars.com in $993M deal - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1JTNXV3cEdIZjZPWXFFaF9hWEIxdkpMT3dEOWxNYkJmLWc2YTZoTS1TcFhuOTF5YWtrcXBGdGcyNVdsdVZodzQzN19JNG5Pa2l3eWhkdFViM19nejduRld4UnlBU3FwSHJFaERmSWM1UzAwclRKckFRQUJvbEdPLS0yekxNQWptbFh4R1FaTnNER00xVWM2ZUJPV1pRUzI4TThKZmYzckxYU2s?oc=5",
-          "published_iso": "2026-12-21T15:00:01"
-        },
-        {
-          "source": "UA.NEWS",
-          "title": "Capital One to acquire automotive platform Cars.com for $993 million — CNBC - UA.NEWS",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV2hkbnFUUzRva0lMeTFNZjhhOTFnbnRmWlNEc2x3aTZNN1Q0VGdUZ3NLSnVrLXFTdG9wN0l0dTYyNmtUMkJIMHh2aWFNYlVtaTNfeUtLUU1SeWlmOFYzUDRhdVcyZ25LbXZvWXZseUhldHNLQkI1SUFGdjd6aU5IRVRXUWRsZzhjZHpxWUhWbGlTNGtuczFLOEloVG9GV2lYbFl0TjNIWFRxcTA?oc=5",
-          "published_iso": "2026-12-21T15:03:39"
-        },
-        {
-          "source": "cwibc.co.id",
-          "title": "Capital One Acquires Cars.com in $993 Million Deal - cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VbV9OZ3BDSnB3RWdjMllCbERVdUY0M2Z5SXJwRWYtUEhfU3BhMmdwUGpLY3d5Vk82T3prQ1RKVFdRRGhnbnJkaHVtUnBBVDU3SlZzY2ZBMVVFRVAyb2xyWnln?oc=5",
-          "published_iso": "2026-12-21T15:11:11"
-        },
-        {
-          "source": "Virginia Business",
-          "title": "Capital One to acquire Cars.com in nearly $1B deal - Virginia Business",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUnZLN21SMS1faHlmcHZQSnBjZzBzX3o0WWNjRDVFcmNZdDFyckpNalhhWXJMNE5rMy1iRDNFT2ZLZkRaM2xWZEpweXZ5cEhtekpyX1NDMEtSOTlzMDBNY3NvckpKWjlzQ3FfNnhDODJjR21IUk0yS3RIRE1nVWxCaWNVazF1UQ?oc=5",
-          "published_iso": "2026-12-21T15:15:38"
+          "source": "Admirals",
+          "title": "Capital One to Buy Cars.com at $17: End of CARS Stock? - Admirals",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZjJBMk1RcWNjXzJHT0xIdjRJNXFiY3N3bHFjcGJaWV9lZ3hZMHVJTTFBa2xLZWZWSEp6OXowMVZpcDVqU3pLdXo0Tk5nNXcwY0JuVDlsRUtPbDF3TFk1TDVuRmFlT2pVWnF6eUJIZ0lGV0dSekJwRllLcVAwNlZvNndRdVhyci1qZGpYVEtzMA?oc=5",
+          "published_iso": "2026-12-22T11:26:24"
         },
         {
           "source": "Yahoo Finance",
-          "title": "Cars.com Soars 33% on $993 Million Capital One Deal: Fairbank Vows to “Transform How Cars Are Bought” - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVlBmVk14Q3VsRDVYYUhXNjg5SWExbi1lTDZyaEdmN0h6QndCdEpxX05WMk12eTUtd1RpOHBkel9SdUlMWDJDcjNDZXNmT1lRN3NIYm5TUjI1RURDS0xYTUVmRWJhcUo3c1M3Y2dpc21ZZWZwUmFsWTVmZkthU1hMSTIzRTkyUTJRMExsWE1sZw?oc=5",
-          "published_iso": "2026-12-21T15:20:18"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "Capital One to buy Cars.com for $993M - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbkpBQzZqNkdWRHlqVG9CR3ZkalIzdTlJZ1N3OGhOdkJYY0RIWlhqSk1LcjY5MTMtZFJEbXNJWEFxbEZ4aGdfU2J6WVBkcHVITzVYcFNzcXIyYVhSc3ZVUWhJN3BhOTItbUcydkZvNC1lQ0hSbndRT25RbldSdmdULXNVdlY3VjlxRUd1OFZCWl9VQ0U?oc=5",
-          "published_iso": "2026-12-21T15:43:50"
-        },
-        {
-          "source": "Barron's",
-          "title": "Capital One’s Purchase of Cars.com Is a Brilliant Bet to Make While Auto Sales Stumble - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeEQ2ZjNGaGRBTl9hU0xZSDl4bG51V0VaR1p5TVMtdXRDeGhfOFBTWnUta1dxeXpXdG90aTBsajJBYlNrVFhrQm5faGtQOHVLTFo3Y095aUhDelFrMG51alNNTUxNOGdUMGdNTHp6OG1yMWdieTRuR0pVMnB1akJJQjVB?oc=5",
-          "published_iso": "2026-12-21T16:04:00"
-        },
-        {
-          "source": "upi",
-          "title": "Capital One announces acquisition of Cars.com for $993 million - upi",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVTBNMFdVczJXVGxKWU1sSEo1LTJfUENKOG5QTTZkM0hSSkRFWnU4MjhuTi1zcU1hMEFHX3lib21hTEJ2eDZBYjFuUVFRWklBeGptOGxYRS1ZbnlIdHNvbUc5aHo4SDUzX1htR1l2QWh0bEQ4akdUZmN3TkF3bWZuRVdJdTBRTm93MWZscFZ3MmFDdDF5MWdj0gGcAUFVX3lxTE5PYlQ0ZnYtUmZQWkpJcWhtRFBNc1BINWpRenBxNThpeTNqWm9fQy1FeW9QZzE5TG96ZzB5RWR6b2hKdmFNRl9hR3B1SlJ0Y0ZpczNDZGdsNWFyWk5uNzgyVFhNS3hoQmhnOW5JeVktemlWS0VvMWYybEkzMnpXb09nSHg3djJuOHVBY1A0U19lZ0FVdzQ0UUI3VGRJdw?oc=5",
-          "published_iso": "2026-12-21T16:06:56"
-        },
-        {
-          "source": "DailyVoice.com",
-          "title": "Capital One To Buy Cars.com For Nearly $1B: What May Change For Buyers - DailyVoice.com",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTFBOWlYtZGYtUXZnNnhheXozSnI5c1Y4d0ROU1JnNDAxY2RJRHNCeG1pWlBJRmZyb1QwOUROVWE2YnJ4YmtoZ2JJdFZoNXRoWkNaTEJYbFhIODBRUDdueHlaeGNqaEVkaG1qcXEtbVVUNVllcVRXSHo3dzVIeUJxbURTRmFUVTJyVnlRXw?oc=5",
-          "published_iso": "2026-12-21T16:19:10"
-        },
-        {
-          "source": "AOL.ca",
-          "title": "Capital One To Buy Cars.com For Nearly $1B: What May Change For Buyers - AOL.ca",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wWUpJSHdKQ2xkTGY1LVpfWkJuRG52cldnRDRmMDk4V0VIdjlHaWtaOFg2djZRQTNxNVVtbFEzVlNjSi0xWHZoVjZoWWxYcmZNbVZuNzM3YWNUV25PbnZfRHlJNFlobG1EMFFzQWpIanN5Y1dzWGc?oc=5",
-          "published_iso": "2026-12-21T16:19:10"
-        },
-        {
-          "source": "theshopmag.com",
-          "title": "Capital One Agrees to $993M Cars.com Acquisition - theshopmag.com",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ja0JzUU1OU1A3TVJvZHBRSlFHZ2k0ekxvX2JROGRMQXA1SW5KWlYwN1NQZFRnMVZyY0xJa0JpMFA2RnNwRnAtaEpBMExfWW0zNEt5cEN6V2Vub1NHa1NpWUotU1o4UlE?oc=5",
-          "published_iso": "2026-12-21T16:38:21"
-        },
-        {
-          "source": "THE SHOP Magazine",
-          "title": "Capital One Agrees to $993M Cars.com Acquisition - THE SHOP Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ja0JzUU1OU1A3TVJvZHBRSlFHZ2k0ekxvX2JROGRMQXA1SW5KWlYwN1NQZFRnMVZyY0xJa0JpMFA2RnNwRnAtaEpBMExfWW0zNEt5cEN6V2Vub1NHa1NpWUotU1o4UlE?oc=5",
-          "published_iso": "2026-12-21T16:38:21"
-        },
-        {
-          "source": "Banking Dive",
-          "title": "Capital One to buy Cars.com for $993M - Banking Dive",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb1ZxX1JUUlBmOVhYYkNBNHNMekZVT0htUFFoazNXa2JjbE5RTkVNUzdQazBWWDQ0ZGJvVUNueFc2WVViNFhDUkJzQ2RqTklOY18wWVZJbU82ZS1scDMtYWR5d3UxMV83WUxDZDJxWnBSdFlzZW9objFDOC0xTnBYa2p1SDA4LVhFckt3bHdOSkRFd1JtR0EwZXoyYw?oc=5",
-          "published_iso": "2026-12-21T17:02:37"
-        },
-        {
-          "source": "cwibc.co.id",
-          "title": "Capital One Agrees to Buy Cars.com for $993 Million - cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zZ0NvbkxXUEt2RU5PbnRMUUhoMmVvOWIxZENLWWZVWXFaSkJPNWlXdFljNWRBY1dwVVBrVWtLaEZEZDNSNXllMk5mdThQREdKeWxtYzlSOTVMQS1aMFYwYkd4TmRqQllwRmM5LWxvRkRPbWpTaEVYdTNNRlk?oc=5",
-          "published_iso": "2026-12-21T17:04:00"
-        },
-        {
-          "source": "U.S. News & World Report",
-          "title": "Capital One to Acquire Cars.com as Americans Borrow More and for Longer to Buy Vehicles - U.S. News & World Report",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcmk2ODZnczNEUnV0QkJMdndpR2NLNWY3NWk0Smx3ZmU1MzNZNUdaTGVTX0Rpa2VRdVVfdkdlYTI5Z0dwQ0NjTHVwcWF4a1pXRmVaWTdJRmdWcElzcHdHQTRGU0s3Q29ndkRrdkVNOUhXNnh0M2pEWHRpRGpWWFV5NWt0Q0luZGVVMlBqOHF2cTgwSUpwNEZ5ZzZqcHVnMjRJeHN3OUJVNXVubkRtNlJuQlJCMm5GTTBZbUppRnNkTFFpZ1NmQ2tPNWt2SzdFdXYzSHc?oc=5",
-          "published_iso": "2026-12-21T17:12:00"
-        },
-        {
-          "source": "Nacionale",
-          "title": "What happens to Cars.com stock in the Capital One acquisition? Holders get $17 a share in cash - Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTHNRVnBQcWRJM2JwbUtVNWZXeFhnWWd2YnZWWlFzQkVwTkttaXlHMlNyNXQ1TkU2Q0M5ZHpiT3J3NTU0VXI1NXRpSWVYM1B6SUF4ZTEyNWNmaWpoUjlpcHJKem1xQmYtdTNDMVk5ckNQd2RiM3l0Y1hHbjVVYnktTzVfc2F1a1FTSEw3NzBtNlMwTmtXSy1FQWVfdFliVHNSdjZNQWxIWFRUVTAtWWl2TktkeHVEd2VUVWdVOFhfbDA?oc=5",
-          "published_iso": "2026-12-21T17:25:17"
-        },
-        {
-          "source": "GM Authority",
-          "title": "Capital One To Buy Cars.com In $993 Million Dealer-Tech Play - GM Authority",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYzhQV01leVJjNjdnUGFuSm9pLXBRUDUxbGcwN21rdE5aaDZvLTYwQTZ1OEVoT0l0Sk1Ma3U2ZThIOWJrcVhOS0ZjQjhtY3hnM2pUY2ctSUVmbzQxOWY2Vy1ETV85RUlCbzRRcXpkLUNGb21XMkhIY2RKX1ZWNWdZNkRDcTlHVE1fM0hhSzlMLWxqd2FtTmRJR1BzVHpNZw?oc=5",
-          "published_iso": "2026-12-21T17:34:41"
-        },
-        {
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "title": "Capital One Financial buying Cars.com in deal valued at $993 million - ABC News - Breaking News, Latest News and Videos",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWRRUWhmNjlzbjlQdTZuWEc3YXdlNkVKUmlMSVpLaTNINzY0cmpvTDEyZ1dtV3Q4QkJuZHA2MjhlV0d3X1hZWjJ6OEk3Q3paNjE4TU5XZ3FORHFkYmZBQ1BoSmRhZWVuRy1jd3V2NUdzb0g0LVc4TGt1M0RrcDFWNDdsdlJyMjg1VmNyNk5JU3dmcHRaUHppWjViS0tXcTk5RVNvbtIBqgFBVV95cUxNZ2d5bEJOS21FTDFvMmRCbkZyVF9TYkwtTXdOTms1SXFrTmoyM0xiR1pOaTYzanFzWXMyamY1ak8xcVEyX3ViYWhmM1B0LWhjSXY2a0Y2TldHYldLZ2VoX05ITi1kRTgyMm41NS1MNmtmT29WN2FSZUFDdTJjaWotN1ZBY3VnbWJtZF9DRFVrOW9XbGloLUxBd01ubTAzbEJNbWNEcUVBNXdyUQ?oc=5",
-          "published_iso": "2026-12-21T17:37:15"
-        },
-        {
-          "source": "PYMNTS.com",
-          "title": "Capital One Acquires Cars.com in $993 Million Deal - PYMNTS.com",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGNiM1VJNzg4MWNGbmZzQ1BhSUQxZ2xWcFp3UDJmcldvcXBvYTRkM2hveGgzQ2gzcEZwTy1NZGthQjkwNUJoTERHRkdqdHlrY2xpaDZNbE02eGdPcEFvMTFCRXJtdVRNZk1rbEc0RkZQQ1ZTcy1oWlJBclZxSEpFRVlhdEc3MkZTSFZnbnpxenRSSDJUNlcxUA?oc=5",
-          "published_iso": "2026-12-21T18:02:30"
-        },
-        {
-          "source": "Constellation Research",
-          "title": "Capital One’s purchase of Cars.com points to data, AI flywheel - Constellation Research",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbE1jeFZxRGd2Y2RPZG9uZWx5dG44NDJ3bWUwZE9rT3RHb1F3aDFyeUszMURpWFF4RGV6bGlUamVwQmd3MVlWUVRDdzF3cUtyOXIxMTFjUXVOcHJkMkJkMl9FY2lWTjdlN3NhYm93NU1BX3VISHJrUE5xSTZXenRheHlUWDdRckRPNGs5SGJzZjhXZTlITmtlU0RRZENPZFU?oc=5",
-          "published_iso": "2026-12-21T18:58:41"
-        },
-        {
-          "source": "The Next Web",
-          "title": "Capital One buys Cars.com as its CEO sees ‘pretty intense’ competition - The Next Web",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FLTFXdDRBcXBCOEVxSHlTb3dJQVA1V0F6UUhUOG1IajAyLURFakhDUnBtalhCaE1zd05BMDlYR0FzZUZuUGkwUThIdFJFRklXZDhkMnk2Q1ZJazZxNzVxM1lIVVdfaXp1Tkd3a2JmSWlqcHc?oc=5",
-          "published_iso": "2026-12-21T18:59:14"
-        },
-        {
-          "source": "WTOP News",
-          "title": "Virginia-based Capital One to acquire Cars.com in $993M deal - WTOP News",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb01PUHNfTk1nSnNsQTZieFVOWktmeTVxUV9DUUJ5X0RldUZkLURZUDdzeUF5QUdaNUtvNFpENmZZX1p6dTNub25lUkdNMU00SE1EYXNVOHNqVTNEWFRBTXU3OUlDVVVZUThLLXdpLVlDUFotY0tLN0JVSDJkMEFZWjMwaC1rVS1Pc0xYd3FVbE5oNzRpckhBUDdLMEhrR0NucUE?oc=5",
-          "published_iso": "2026-12-21T19:39:15"
-        },
-        {
-          "source": "Automotive News",
-          "title": "Capital One bets $993 million on Cars.com; CES 2027 preview - Automotive News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlRCVExWM0Y2bUdYTWh3djRnVGFia0VxQklLbTlMQXZWeWgyS2x3eDhHVFJ1dkZlNjRMMUtCMFZSMFVHWmpiRXFTNkN6SUVGMEd6YmIwWGcwYWlQT3JjZG9FODY3ZWlHeTFnbU5Va0NvSUJZOUR6dzZJTWJhWlkxc2RHZFVicm5pTDR6QTlXcWxyV3NQUC1pWGIyQk42N0Zy?oc=5",
-          "published_iso": "2026-12-21T19:55:00"
-        },
-        {
-          "source": "Mexico Business News",
-          "title": "Capital One to Acquire Cars.com for US$993 Million - Mexico Business News",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjJPU1pJalgzZGxGWGVSRTIwZzlzcnBaa1ZDUzNfN3pxT0ZPc2pJMGVDWGpwZ3p4S05vRUUzVU1JLUlhU04tYUwySDBCalFROUdSZlQ4SDhiWlpfY0dTX3BScFdIYUd5SVhDRjgxZ3N5TVRtMDJ5VXFOV0E0QjhsNFl1cGhmSXQ4MWlNZHd3?oc=5",
-          "published_iso": "2026-12-21T20:09:54"
-        },
-        {
-          "source": "Howl.link",
-          "title": "Capital One buying Cars.com for nearly $1B - Howl.link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBINU1vV042REw2U1hzcFlqUnAteXc1bllSR1dSblNBSWtKTzY4eEJtdkswYmx0LUxXX1gw?oc=5",
-          "published_iso": "2026-12-21T20:18:00"
-        },
-        {
-          "source": "Reuters",
-          "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VxZ0xxd0RsTkN4NERYQTBHUVhwRHRMRUFzcmhHSkRYQ3FHa2dyRVRCWDg0dVczbmxuSGhwTHJMN2tEcXlmMEFvLXZDRWt2LXJZNmhCLXBhZnY4SFlpSGI1UDJid3hkQmp3dC1jX3dOanMyNEl4TGlWc0hYZEtfdXZMelFGczh4cDIzcUpodWJodWVoMkFZaUNmWVppS21kcUotTDdNQkJKMklhd1gxaUwydngtNXA0RHhz?oc=5",
-          "published_iso": "2026-12-21T20:19:03"
-        },
-        {
-          "source": "qz.com",
-          "title": "Capital One's Cars.com deal is the latest in a string of acquisitions - qz.com",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXduRi1GMDJVbHJ0eXNpZkNYbnN5bHBlWHFCUGE2REFSWllIQVhGdHVGLUpWQnctM2NBem9CRkx1V2ZNYmNkelVEZmFPRzRRT3FfaHMtMm9rYjhZMEdvQnhveWhDaE5NV2tWVHdDanBKbk9rQl9DY05IOXpXSlUtR0lCQ2lPbHFJb3NzTGJB?oc=5",
-          "published_iso": "2026-12-21T20:40:55"
-        },
-        {
-          "source": "Modesto Bee",
-          "title": "US lender Capital One to buy Cars.com in $993 million auto-finance push - Modesto Bee",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zSnVPaWcxSEhwcGptNEtTRVBuMy00Qjlpd1g2MTdBa0g5cFpKdGg5NzdvSzM5aWJpaDNidVYtRWh4WWZUVkVwdjVxTjBxRl9VTGNWS3NwdHl6T1B6ZGpHVWZEN2RTbFhoZ2c?oc=5",
-          "published_iso": "2026-12-21T20:47:09"
-        },
-        {
-          "source": "American Banker",
-          "title": "Capital One to buy Cars.com, doubling down on auto lending - American Banker",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaTQyeWN2OFY5SGJsVFVMNUZzMGp5dWdrWF9yUkx1QlEtbWVTeEx1am1KSF9nZDFnZGdENU8xeUxjWHFEeFhfbVZsVFEyLWtDRTVRd3RYTWM5T1pkNlNjQmJBUnVLYjhYdHhFUFFKVF9ZVmJPdWVhbEJmRXVKbU1iTkpUZG1nVHhIWFRVNjdDVEJsRkxzZEU1Vw?oc=5",
-          "published_iso": "2026-12-21T21:28:02"
-        },
-        {
-          "source": "Newser",
-          "title": "Bank Snaps Up Cars.com for $993M - Newser",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpVDdVRkhFVHB3Z25rSmRFMGsyd1NtN0cwVmZRVlBPTDVKQlpiX2JOTTJxOHc3d080MkRJZGJlRXYtb09fbmVzSmhvQjhXSG4yanhEY2lURW13bWNOUTJoUEprQnZnblRvcnMzU2tKanhObzVCaHp2WWZDNA?oc=5",
-          "published_iso": "2026-12-21T21:32:00"
-        },
-        {
-          "source": "AP News",
-          "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles - AP News",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1JVZlhzQ0JaVlZXelhWNUhDdXlsbjRVN0NMa1lMX2l6UzR3RWkxUEFCUnlTMFNHajU5RzFfV1RHVTEza2JxbEJFT1oxM3JLbldaWlNSVzJmTzhrVTdVZ1RnRzJaTXRfNm1FVk1ITUxTWVpyTFljTWU1QTZnX25YNWZxbnJjR0R3TXdmUzlUdHJQUQ?oc=5",
-          "published_iso": "2026-12-21T22:00:00"
-        },
-        {
-          "source": "Pulse 2.0",
-          "title": "Capital One To Acquire Cars.com In All-Cash Deal Valued At About $993 Million - Pulse 2.0",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYlhWeHZTMjR5NnVZWXFmRHVpX2pZR09GSVhFclM3ek4zaklvRGFWZklqVTN5eWdLUWxtVVo4ZUdQaFBkZWg0bGtsWHNhUU83ekdKSUZLNVVTVm5ORkJham10WDVkbm1XNjRzYlc1Mk56NUJXRFpuYkhwemh5MW5WaUR0MVBSbVdEajJydWhnang3cmZ2ZjltUWcxM2U?oc=5",
-          "published_iso": "2026-12-21T22:21:27"
-        },
-        {
-          "source": "qz.com",
-          "title": "Capital One agreed to buy Cars.com for $993 million in cash - qz.com",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WUmxXMkJOZFRxSmdYVEZFTFFWdlNsVXN0aHhzQk1nRGI2RnpPYkRKS0FOTUhTUk5QdmlndkkzZDFFVXlEc3RTSEFJa19sZDZITV9qZmlxUmp6SVlJeVBNNnU5ZUZ6ck9XV3kwdVJVdXc5bXk4?oc=5",
-          "published_iso": "2026-12-21T22:34:28"
-        },
-        {
-          "source": "Car Dealership Guy News",
-          "title": "Capital One to acquire Cars.Com - Car Dealership Guy News",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80RDhMc2NmRDJwTU1jQ3E3d1BPY2FTd0tVZm02cWtLZzBqWG52eDhjUnF3NmVoRHEyenBtVTQ4Y19xNFZ3TUNwNFpBZUxrcnp0dTZGaldWT2dTWUpONTBPQzJRdHdRVXZnQnBINEE4bw?oc=5",
-          "published_iso": "2026-12-21T23:30:43"
-        },
-        {
-          "source": "Startup Fortune",
-          "title": "Capital One agrees to buy Cars.com for about $993 million in cash - Startup Fortune",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZnZiOFNMa0dhWGpzcGRUZDQ1WHJ4UjdGVXNaTWpsNXprWmpuc2Mzb1lJRFd2ZXI3NmJxRFYweWl6M05jd2VHeWZWMWNmV29pWkJRMjZiR3Btd1c3YlN6QkthVzVYVWpJcG85TlpTTFpndGd6OUxPcFpMSzFBcTVYYWI1X0o0OE9VNjdiS1Nmek1BOGJEY0E?oc=5",
-          "published_iso": "2026-12-22T00:21:00"
-        },
-        {
-          "source": "Auto Finance News",
-          "title": "Capital One’s marketplace acquisition of Cars.com expands dealer, consumer reach - Auto Finance News",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejVTZHNMZTdZZlQwYXkyUjlJaGhzV1hnS2hzUjdqenBSbk9EUFR2UzFyb3QyWU5WRl9aQkZsTGptblZKWTdUWVdUX2hRbUU3Nm1DU3NQVGc5c0tqWFVEM2ZfWU5vWG9pZXJIeUxTYVdUY3lHcTlVR1dpSU9ZOE9qRW90Y1Vibmk5RTlhVU5fNlVlRW03YWJWdFRjTnc1c3h1TkJoQ1g3bHpZX2VMeTR1LU42clFxM0FGNFJ3?oc=5",
-          "published_iso": "2026-12-22T00:22:41"
-        },
-        {
-          "source": "USA Herald",
-          "title": "Capital One Acquires Cars.com in $993 Million All-Cash Deal to Drive Its Auto Business Forward - USA Herald",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTGJxdlV6TlFJOHFJSTVmUXJxM0tsdUFyc081OW9UUDljMzgwMTgwbmJ1ZXE2YzhIWFNoMGZtX1E0ZDI2djdsZEl5SVpCRUd5bGJFUnh0OFhlODhXSFJ6aUt4QzVJUllXeHNxMlFueExUa1lwblNYMm54RTc0ZDZaTU1pTlNFMHFpX1dOeVBKLVdzQkh2aTU1UklTNmdzV3MzX0lvdnl1Z1hsYjlaR2Y1WTdtbHhkbkE?oc=5",
-          "published_iso": "2026-12-22T01:03:55"
-        },
-        {
-          "source": "Global Brands Magazine",
-          "title": "Cars.com Acquisition: Capital One's Bold $993M Cash Deal - Global Brands Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QQmE5NkozQW5QZEtoV2M3VF9QVWtQbURUU3c5NXk0MjRWTVNHZDZ5dXJlakRTY19UclN6SXZDQW5JZVItdTFlc0pya0txSTNQZXdOLVRkeVB5QzFlX0stNjBRZXBRdHZnZVE?oc=5",
-          "published_iso": "2026-12-22T04:52:01"
-        },
-        {
-          "source": "The Daily Upside",
-          "title": "Capital One Expands Its Auto-Loans Biz With Cars.com - The Daily Upside",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNS00Y1hPYWEzZGtyc0F3M3hJT1pfZ1BtNHZOWXV2SVZJUy1WMmx4ZGRPWW1EZUZsdU93VTNzR0lHNExNdDhfWlVKOGwwLVRTVFlNMHFXSF9HcFlaTUt1U1ZQWnBoaktJbzRyemV0YWJDN0xMdTh0LWpobHZHcmwwaTZVQXhWcjNybDl3ZUJBdWRYc1B4aGhnTnhFbWFveThEb0ZJ?oc=5",
-          "published_iso": "2026-12-22T05:01:00"
-        },
-        {
-          "source": "Social News XYZ",
-          "title": "Capital One to buy Cars.com in $993 million all-cash deal to deepen auto finance push - Social News XYZ",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORHo5blhGeTdTbkxmM2t5eHVJWEFqTDBTQUx0UkludFRHdG5iREFjOUxxRHJhMWZZQW84NURvbWVaenRrQ0l4cjhlbWdlTHpNd0tGSXpYMnBfaTZLc1Ryc2YtTjFaY1lyTGxlTHNhbzNGUFd6U05ncEFHdy12cWhFQ0h6V3pRWjJuMEM2Rm45Y003UGdadUJUQy1Qb1RkY3ZyRDI3TEtHRWdpZVFSYVJaT3NaQ3FKRlptaFNtLTdpZlDSAcABQVVfeXFMTkR6OW5YRnk3U25MZjNreXh1SVhBakwwU0FMdFJJbnRUR3RuYkRBYzlMcURyYTFmWUFvODVEb21lWnp0a0NJeHI4ZW1nZUx6TXdLRkl6WDJwX2k2S3NUcnNmLU4xWmNZckxsZUxzYW8zRlBXelNOZ3BBR3ctdnFoRUNIeld6UVoybjBDNkZuOWNNN1BnWnVCVEMtUG9UZGN2ckQyN0xLR0VnaWVRUmFSWk9zWkNxSkZabWhTbS03aWZQ?oc=5",
-          "published_iso": "2026-12-22T05:46:16"
+          "title": "Capital One’s $993 Million Cars.com Deal Is a Big Bet on Auto Loans - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV1lYd0lZSFZzWmxzV21qWXdXTXp5X2VPQWRfTk8tdkRKeTNjTDd0M2g3cVpCcklUQTVQUm1udnZLb0k1R2Rxal9Qc3IzMGd5a1lUTElmeDhNb1AwcFB3R2dGSDROWW9rdjRDbnpmNzNFblZjV2NjNG45NEFlc0xINTJBTkREQnN5ZGhFcWN0b25icGZLOElCQw?oc=5",
+          "published_iso": "2026-12-22T12:00:00"
         },
         {
           "source": "Autoblog",
@@ -949,22 +601,10 @@
           "published_iso": "2026-12-22T13:59:58"
         },
         {
-          "source": "Business Model Analyst",
-          "title": "Capital One Is Buying Cars.com. Now Car Dealers Pay the Lender - Business Model Analyst",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSkYtUEk0X0I5UFhNWlk3bnNvTjZtTjJIb3NUSE5xM3NKakkxNEhIZXJDOGM5QzdwVVhCbC1MbGNMcFRuMmNKV05FeUZCMTZ2aGZ0czFKZ0lyWktTdE5DWi1pSjFoaHdPU3U2dmFUNTBGS0kyWk1ZZVhBM29fcW9aQkpuUQ?oc=5",
-          "published_iso": "2026-12-22T14:00:00"
-        },
-        {
           "source": "MotorBiscuit",
           "title": "Capital One Agrees to Buy Cars.com for $993 Million to Bring Loans Into the Search - MotorBiscuit",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQUwtN1ZOakVzMkRzTWZOOURjaGJmRGJEY1ZCcXNTZi1jWEJWZmhUbUc2ZzhkN3ZTVWhyU1hvb2YwWU8ybkNOTzIteFZJOEhxaXNkWENOaGQwZ1U1dGI0UllCRnVNVVlVUE9Jb0ZkbHl6bnVFNTFJRk54MGU4UGxvRTd2dWhfczNzVzFZZWxiQmd0eGZmY3J3SUtseWlpQTJXQkwtT2RSLXF1SW5fdlV4eQ?oc=5",
           "published_iso": "2026-12-22T15:48:26"
-        },
-        {
-          "source": "indiagazette.com",
-          "title": "Capital One agrees all-cash deal for online car marketplace Cars.com - indiagazette.com",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWptVUkyR2c2a01SVy1rQldIVEVYUWU0QTJ0NGdpUkszWEtQRVc5aG15LUswNFNhQ000cW92OVc2UTIwT292eXM3WE1vLU5uLW41dzVqRGhPakJyYmNwODRWb0RxdjZUVUtKb29RM0VVZHVKTE9ubGFpNk12bHplMjFjNF9jQ2Q3TlZfc2l4ckRSSUFRMzZOOHhHX3FDeDNHdk1mQTJ5N2xWMzFCdUxMR0NB?oc=5",
-          "published_iso": "2026-12-22T16:03:00"
         },
         {
           "source": "irishsun.com",
@@ -991,28 +631,10 @@
           "published_iso": "2026-12-22T16:58:32"
         },
         {
-          "source": "Yahoo Finance",
-          "title": "Capital One to buy auto retailer Cars.com for nearly $1B in all-cash deal - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOU5OZ1FxcVl2THRvZS02RndMbTN3d0dRSGlEdkFsSm1hM2RLaW1WMUY1dnRfODFmYVY0SjVWOTc2VDZtbVpvaEhWdHMtMTdWRXNKdWkzYktJZlZGREp4dmJjZGprcWFaSEhCeXdKaHhmSXdEN21rMVp5NzNJUEJGMWFZTWRhOW9XU0xkdTVYTnFKMlZDYUwxUXZR?oc=5",
-          "published_iso": "2026-12-22T17:43:00"
-        },
-        {
           "source": "WardsAuto",
           "title": "Capital One to buy auto retailer Cars.com for nearly $1B in all-cash deal - WardsAuto",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc3ktektyUVgweENaRnV3My0zU3NZdER3QmhRQUtmZEFuNGNZLXdwS0tZMnVHczdNMjlDTkRiaWU4LWRRYXRhWi1NWm8zbndCUkNGMzNRS1R2NGtMVjV6Sk1ZcExHU0dCSnJ4R3NrMmNvTWFpNmtnbmk3MVc5NXY5ellXTHFtamtTNS1mWVktRGpyWE0yd2c0YzdhZHpUSVVlaGZxdnRwY010el9LVzFB?oc=5",
           "published_iso": "2026-12-22T17:53:25"
-        },
-        {
-          "source": "The Paypers",
-          "title": "Capital One to acquire Cars.com for USD 993 mln in cash - The Paypers",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmlWdEVWVk9LSlN4cmlseWdBSkxmTTFXVUZYUnZrbTVoZTZsd2FBdXpTbGN3TWpOcHo2Sm9selk3THg4RkctSllMRW5FLS1zOWxZV0lQQXBiNGRuVzI5Rks1ZXlKakRLUmN0dlc0aDl1UzhwWklHZS1VUzhFTzdNSlVTQ0QyUXd5QVNrb0wzMDl1SlF0U21NbzY1U05Kb0t4bEQzV1VYeWRPMHB0RVBn?oc=5",
-          "published_iso": "2026-12-22T18:01:24"
-        },
-        {
-          "source": "Yahoo Finance",
-          "title": "Capital One Is Buying Cars.com for Nearly $1 Billion - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTy1uM3duUlM5UnMwWFVlZWxtSDRheU9mQkhGWFJvMVBlNHZJdnk1MUhkUU16SFZJOWR5WDFXS2RuSTFwX2JibFNCVW1XWG5LMFN6OGxoSm5pSGZpeGFYS2NkREZzeFdSWDNILUZNeS1hMkJSMG03aFBOLU9IODUyc21ZQjhVSVU1THBqTWhkTFdibWRQR0Nz?oc=5",
-          "published_iso": "2026-12-22T18:50:15"
         },
         {
           "source": "Gadget Review",
@@ -1025,12 +647,6 @@
           "title": "Capital One Is Buying Cars.com for Nearly $1 Billion - NewsBreak: Local News & Alerts",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb2pJTzFpVWh0a2N2SFFtaWJ1aG5wcDRrbWJNb3d3VFRTOWlHQUF4VmlDQTdHdDB5aDYxMXJmM1AxM0o5cFZfLU9pS3QyNGtCNGg4ZDhPd3M4YUdId2xFMFF2UXdZZV8weVZucHZ4d2l6alFxTXp1SG5UUE5FQlZxdmxUQS1BOGVhVERncTh0Y25ZenRyS1dpX04wQTlYTUl3d2V4NGt0T3lHZlFHR0RuUHA0UktCQQ?oc=5",
           "published_iso": "2026-12-22T18:50:17"
-        },
-        {
-          "source": "NewsBreak: Local News & Alerts",
-          "title": "Capital One to buy Cars.com for $17 a share, about $993 million in cash - NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVk56WXoxUUdyd3hudFBqLXhnNU9NTGpmVDg2YzNLNzRRUXczRkxfeUhrNkRuOTdzY2xxWEZoWGdCWGR0UjZ1bkFvQU1FbFJPWTNneDVUN0kwaGZiYTMzOHpjMGZHQW9SZ2FwR3ZUNlV0RERKZGg4XzN2ckpSenplTUFEaE5KalkyV3NOSWNlRmNPMUdfV0lWbzhqa1dtWXdNYVYySXlrYVpKSnhmMzVkQWo2REFYQnBIOVNRLXBmOE9PRU83WEllYWFR?oc=5",
-          "published_iso": "2026-12-22T19:00:14"
         },
         {
           "source": "National Independent Automobile Dealers Association",
@@ -1063,10 +679,10 @@
           "published_iso": "2026-12-22T20:00:00"
         },
         {
-          "source": "The Globe and Mail",
-          "title": "Capital One Agrees to Acquire Cars.com in $993 Million Deal - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPczFTOVZ6ZjBlbzcwLWVmUlhzVEJrMHhKRmpWTTd2SVJ3bnUxQ05PTkI4LWVxcE9sc0Z4elVvNDc5ZUlLWlN2ZGNLdWZld01KX1RwRUFSNUZQZlJyUHpvM1NUWUQzUFdlbExpQk9Wc09GZ2Q0T2k2YWd0QUNBdW54bU02UTE2ZXdlR2hqVHNSYUF4M1VDTzBhbEVqcExzVDR6SjNObkpLc0psRkRJNnN4Wm1kWFFpUzZac1RUVUZZeE43dk9fNXR5dmFyRjl3YlhzSXFTclpB?oc=5",
-          "published_iso": "2026-12-22T20:07:44"
+          "source": "JournalArta",
+          "title": "Capital One agrees to buy Cars.com for $17 a share - JournalArta",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdnU3NnBkVWJIZk1nbVg5MmZzYVN1UTFkcUI3aktvNXlNVkpGUy1pdzhuQ0dQYUk0bmtRbHFLVmRQTnFwVlhJb3RtV2J5ZGVsejFuSzFqRXcyNVdGX1JBa0NDcEhaV2Q4SGJVLWNjNHB3Nlg0b2V6WnJWX3QzUC1aMEotZUlldDVPOWExWjRlVHI0bE9LbGgxMw?oc=5",
+          "published_iso": "2026-12-22T20:54:00"
         },
         {
           "source": "Yahoo Finance",
@@ -1091,18 +707,6 @@
           "title": "Wachtell, Latham & Watkins advise on Capital One’s $993 million acquisition of Cars.com - ETLegalWorld",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONVJQT3VsR3luTTg5bGhiU0pFUHJJd2ptcm9JQWRtSnVORndHRnhPaUR0M0Y2R04xTUZ5aWxOWFlzR1d1aEdkQmNVd2FWQWxxalNQaXpvNnNaR19Yc2J3ZDJPUkZTUUoxdEQtR3I2c1hxcWctVVdhcHFDT2w5WTVRNW84bWpudGZCbHJ4RWxvX3kzX09RUVo3LVN2WDhNbHhERlQtQVZmT3lhMTFjTEQ2bkJvMzA4OXdCcWFXck00U3YyUV9faTZtYW5kZnItVkx6ZkJjeHJ4RlZwb3dVcUpDNXVBdVA5dDEybWfSAe8BQVVfeXFMTVZ0bm5fX3V5cUdNaFJOSGVqNWpRUm5tbklBOEJCYW10UFpmVmNsSG9lY1p3TG9uZHBabUR2TXN0NE83QURvQnJoMFFrRkxyOEgyYnZzRjBJZ1RPMjhOODFubGNkejlDd0IwTXhESjd3THBCZXc3dVhSV05rTHpybXRGRi16V1p4RVJpVnN5cmFpczBLRHdqdkRDQ1dSeFh2LTdOQnI3X1JXUWJERmVTZUxfRThPOU5lVFc0cFBHbFBPYlhNbzFLYzZJMWlNRDlKOUVfMUhyUEoxVnI2aVhNYkdtRU94dlZDc21RRXI0RjA?oc=5",
           "published_iso": "2026-12-22T22:59:57"
-        },
-        {
-          "source": "NewsBreak: Local News & Alerts",
-          "title": "Capital One to Acquire Cars.com for $993 Million in Effort to ‘Transform’ How Vehicles ‘Are Bought’ - NewsBreak: Local News & Alerts",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWWRtSENvOG1EQmRpWUU2eG9TT1JZbGFNZjh1Q2NVUlJDdjRIcnpvRjZGVWZyUTdGZUZQa00wTy1oaDZhMWs0eTUyX28yWElMUlN6UkFPOG5taEVsWjRMX0xFbmJMSWIwcVNCdzEzT2NLYVU5aDl1ZlQ2VGJET25kTV9YVjkwRHZnRnBnZXRsaTdzLU5DN2RzMTlrdll6azJKeGVINDc3TVhlYlJXU05kTVBueDE4RkVmWDhvR0pNWVQ2MTdWLWFrXzh6M3k5WkROVU1RT1N2T1ZMWHdnend1cDNSTC1FNGc1TG1wcnVaUnBLQQ?oc=5",
-          "published_iso": "2026-12-23T03:28:50"
-        },
-        {
-          "source": "FinTech Futures",
-          "title": "Capital One to acquire Cars.com in $993m all-cash deal - FinTech Futures",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZktndVBTTGY4UDVidUNMdkx3bDdzeXBRVFRETlFLU054UFdwYzFuSVQtMWtWdThwMGRDTHVMZFdwcEh6UTduNjBrZ2FSZk1PRVE4WTlnaWs1aXJ2N1Zxei1pZTI1eW13VHVYcmo1MjRMRzhadnRwM3E2QXlEbVE1TlRNUlRYSUUxR3U1djlhMThTQQ?oc=5",
-          "published_iso": "2026-12-23T07:00:31"
         },
         {
           "source": "Credit Union Daily",
@@ -1147,28 +751,22 @@
           "published_iso": "2026-12-24T09:50:44"
         },
         {
-          "source": "Butler Eagle",
-          "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles - Butler Eagle",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3hBSmc3Ny1RLXNZZmpOVFQyMnV2V3U3bkhLb2FhOE1ZNkRSZmI0SnVneVFHTThrcHktcjFoSXpacnlEejdUdUViN3VmRGhpbG1leXBwa3lNWjZscU44TjVqa3NTbUU0YVVOU0JTb3NUbzFPUkdLNllSYnpQd3RodjR6MEVnM1VsYVRkczl0V3VBRFlIMnRjeEhkUHBKT3hhbHVsbVVaWE1ieHVQaXY2LWM5U29BU19iYzlHVktXX2w4Y28?oc=5",
-          "published_iso": "2026-12-24T11:02:55"
-        },
-        {
           "source": "Finance Monthly",
           "title": "Capital One’s $993m Cars.com Deal: What It Means for Buyers - Finance Monthly",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUQnhFS3h3RURwXzlkc3dGbnhqbDItNVZZb3k0bTFvbDgxZ0NUMXBnSlFmWEpHbHhXNzV1UmdCZ2hVRzhOby1Uem9aSjZSZXBGcFdYX3dqX05sRFptRl9JYWQ5UkI3d1lUbUZHYmpB?oc=5",
           "published_iso": "2026-12-24T14:21:53"
         },
         {
-          "source": "CBT News",
-          "title": "GM adds Gemini AI to OnStar, Toyota offers Nissan hybrid tech, Capital One’s Cars.com deal raises F&I concerns",
-          "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-24-2026/",
-          "published_iso": "2026-12-24T15:00:12"
+          "source": "Auto Finance News",
+          "title": "Cars.com acquisition could spark M&A interest in competitors - Auto Finance News",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUhqZlRISjBVS3EzMXRybE5iWnFHWnJya2JIWGFacGpjTi13bVRRNXpXWmN3ZlNja19zYkJuSTc4TDNobXJFenprZG1qV05SQXdFSVRraVd2ZG9GcmlVWk16aTdQeUZ2b3BuZFdiVFBXZkNiVWt0TlpZZ1EwM3ZMblNQVUhUUTUwWmhtNHBUVGpkbTNJb28yOGxWdkExOHdIVHBtc3JWenZGZUNqb3FZUzJZUjJzZXp0?oc=5",
+          "published_iso": "2026-12-26T01:20:27"
         },
         {
-          "source": "CBT News",
-          "title": "Weekly roundup: Capital One buying Cars.com, New-vehicle payments reach record high, Ford dealers face higher floorplan costs",
-          "link": "https://www.cbtnews.com/weekly-roundup-capital-one-buying-cars-com-for-993m-new-vehicle-payments-reach-record-high-ford-dealers-face-higher-floorplan-costs/",
-          "published_iso": "2026-12-26T10:01:25"
+          "source": "AD HOC NEWS",
+          "title": "Capital One stock: Cars.com deal targets auto-finance growth - AD HOC NEWS",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQlJWazhnSm9nQ0FVZ0FMWUhoMFFQN1kzckpmWC1OSGExQk91TFdhd0x3X1J1dEVZcElEbFh4TG5tNjZ3ZHlvbHdVWmE5bnE2dXJxUS1xYXFNODVpR0pUM3dZaUR5U3YzZjVNR3BuTTVDZEh0b2tTbWZ0SVp4aGpyRG9hVVRBZzZ0T3hhZm12QVJ5YTJIV0xteklFN3F4dy1aWHc5c1BlRWtlQmRCZV9QZl9MZGZpOFoxbzllZ3F0aw?oc=5",
+          "published_iso": "2026-12-26T09:57:07"
         },
         {
           "source": "Daily American Republic",
@@ -1177,110 +775,72 @@
           "published_iso": "2026-12-27T12:33:45"
         },
         {
-          "source": "Motor1.com",
-          "title": "BYD Is The World's Biggest EV Maker. So Why Can't You Buy One In The US? - Motor1.com",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qOHZiSHRlTHh4YkV3Y2tfbmNRTkFuTjh1R3FCXzVGbnlCaGVqMm9YSUtOTjM4RUF3NjNFVnMybHk5eldsOVVVR01JYXpwWkdGTW1aeW9MY0dOMTlaNHdMYV9JSi1jenl3TWVrMmdVTm5Ub3pveEZITlc5ODQydw?oc=5",
-          "published_iso": "2026-12-27T17:07:02"
+          "source": "CleanTechnica",
+          "title": "More Reasons to Buy (& Not Buy) Rivian Stock - CleanTechnica",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObl9NZmJrc1ItNVJLcVBBNU9TMDJzaV9KZmdQamtiUzV0cmdEa284M2RWZmd6ZGlOV19SSTlLeUpUUDk2d2ptQlZGQUM4U2RvMnRzQ0hHN1JrY2lwYWF5ajFCbVQ5NjljNkhCRl9yOTJ1WFBURkRhcDAwWVVGdmhfTFg1Wk0?oc=5",
+          "published_iso": "2026-12-28T03:58:12"
         },
         {
-          "source": "CBS News",
-          "title": "Inside BYD: The Chinese EV company making cars you can't buy in America | 60 Minutes - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FR1h3dWVOaThfQ0FHTmJZenA3aTRadjVrb0FMT3B3UFFISVpxT0xITVNjbVVQS0o1SEZpaDBCM0hBN05oYV9rOTBtd0MxcV83NDdkbldzTFRlV1FpcjA5VFZ0X3A4X2RRTmwwR1NwdWxQenQ5ZlJfeTk0TQ?oc=5",
-          "published_iso": "2026-12-28T00:30:00"
+          "source": "TradingView",
+          "title": "Weekly Recap: Capital One agrees to buy Cars.com and Truist cuts target, keeps Buy rating - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ3RobTM3V1JLQ0pMc2FtTU53TEpubC14LUhYRGZFOWRWZFhTdzc1NGRzeUVxcVppdGNOT193bGNJS0pNc0hyR2kwWUtqTU9xLUNGVGlGNl9fOEJhUk9WYzFWcC0zZWcwRG1pT1c2dzFtb3lkSWNWNXdYYjlYVzJfenhTbXBhZmxUUkpMYlNJcDg2azY2SzdIaEN1anhkOTRCSnFCZUNXWEROQTc1TWhzSGg1c2NUbWNOd0VkdWhmeUllOWhNQzJVcmpIYnV0Z015SW41Z3R4NVV2RThSM3FRaDVSQQ?oc=5",
+          "published_iso": "2026-12-28T11:00:00"
         },
         {
-          "source": "dukagjini.com",
-          "title": "BYD’s EV surge meets U.S. tariffs and a bill to ban Chinese vehicles - dukagjini.com",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3c2UkZiMlNDVmlEejlMZENMeTVvTFZRQWZtUWdobWQzZHVuOE5iakFETUpVX19qYzNuSzljSGE5bkRlOFllLTNXWDZ2bUo1cXVlVXNRMFdtWDVFX3NpMEJWWnE1TWhMZi0waU1xeEJlTEdLR0dzWDBaWTRWS2pKQUJlYkNNWXFJN2JvNnhTQQ?oc=5",
-          "published_iso": "2026-12-28T00:48:32"
+          "source": "Newsmax",
+          "title": "Capital One to Acquire Cars.com for $993 Million - Newsmax",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlk3cGw3SkE3ZFZZYlAtcDNleG5CN29ReWRxUXFDVUs4UVNZZWdKZHM2LThjcDh2TkN1NVFTVlVnbDdETGlVMEc3NThfbExKTHB2VmxicnZUOEdHNlNqQlZvZ0R2WEh4SmVuQkxOQU1YM3FyMlhYazRSU1JUOUFkMjV1TnotVmIyZ0E5ZGdMY3Q5Y01rMUFWSC15dURrb0E?oc=5",
+          "published_iso": "2026-12-28T20:30:53"
         },
         {
-          "source": "Demokratis.co.id",
-          "title": "BYD Expands Global EV Lead as US Blocks Chinese Car Sales - Demokratis.co.id",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94ZlV5Q0pONDNpREJVV2NxY1FaQy1GeERMQThsR1BPN0czNVJMZURoc2dORktxVzBhd2swclhTZkdKNGptWVZXbDRmdDYyejhBSDE1SVItUzZiZEFmRHU1dENJaHZVNlFSYUNFVmk5M2VsTEVuUUE?oc=5",
-          "published_iso": "2026-12-28T01:50:50"
-        },
-        {
-          "source": "cwibc.co.id",
-          "title": "BYD Surpasses Tesla as US Restricts Chinese EV Sales - cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNUw4TzlhVHVKbVZVYjhPeUg3MUx4ZWNISFpGQkJfRkV5bkJSLTk5YTFzcWJiR3ZoMC1jUGJzc19VVjhIbjlUMjdPN29iWkVDOE1KRkMzaTI2ZEtGU0VnaEhPUnFteDVBc2c?oc=5",
-          "published_iso": "2026-12-28T01:52:57"
-        },
-        {
-          "source": "BeritaJejaring.co.id",
-          "title": "BYD Surpasses Tesla as US Restricts Chinese EV Sales - BeritaJejaring.co.id",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95T3R3TTVJc2FsTldISzZPdDdRMzJwZXR4SmM4WWVUTy1JMW1SNkNGUkYxeVdUUWNKWmVaYmNBbUxpRDJSTmxvYkFQZGFNTGx4d29WNS1ua3RWQW5mTk5Xc3AzS09FNEJDSWwxOFhIWEtwWkM4Tmc?oc=5",
-          "published_iso": "2026-12-28T01:59:02"
-        },
-        {
-          "source": "Benzinga",
-          "title": "BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe a - Benzinga",
-          "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQQXRIY2hWNk9oRkRJZjFJMUFDYlFCXzlSTkJrVkUxZXRnSEkydzFEM0tVUHhmcEt0M2lhN091ZU5Td2p3eFhvN2JkYVJOaUNwSDBNRXNjSEVqUC16alpoSTBzQURONzBLa3VuS3VyYTJ3Z2l6emxVMVVzUFFrT3BxVVhUT3YxV29VamgyUDVRdl8xVlBQcEN4M1d3M3Y0aG95eHdOWGxfbEhCNXNCRnI0b01TRXhFSi1SUENMTlNBYVdGV3RvbDR6RThvTU1UUzNVN0RsTV9lTGIzN2JxZVUzbzFEQ0F3bkN2WUlGajlzdDBiUG5BekktUkI5M0xPLU91ekdaY3B6bzExYjdjaDdlUWZ1T2I3VUxmTWowNmxLcDlCaFdPcHhoX2hCS1hzRG8?oc=5",
-          "published_iso": "2026-12-28T07:09:11"
-        },
-        {
-          "source": "Seeking Alpha",
-          "title": "BYD pushes back against Ford's Chinese EV warning, urges U.S. to open its market (BYDDF) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUEZrd1JlZGszR3pMN29acUxoMlRQS1RFUUthaHhRcjBabHFaQ0dNdVVOUUc4S2J2d0pHTU11cHNFeWVLNExpc2hHU2dJaW1jNVJHYkxCR014T2llLUVlQVk2N1ExMkVDVS14ZUREUWUxbmpZOTlGUXR6MHhueVF1b3dqb2s5S2JOVUNnMVE1ZTI3MERRY0ZqLU9iVzU1QktOLXIxVWhTT1J5RVh2ejVIN0RrMy0?oc=5",
-          "published_iso": "2026-12-28T09:12:31"
-        },
-        {
-          "source": "CBT News",
-          "title": "Auto tariffs reach $40.4 billion through October as industry costs approach $103 billion",
-          "link": "https://www.cbtnews.com/auto-tariffs-reach-40-4-billion/",
-          "published_iso": "2026-12-28T12:22:41"
-        },
-        {
-          "source": "qz.com",
-          "title": "BYD's 60 Minutes report follows the U.S. push to bar Chinese cars - qz.com",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ENldEYlN3b1hzS01ZTlpQaXpiOXdhOExPU1hkejQ0aW56dEt4dHV5bk9QaE9CdXdEZ2VPQmhYbWNmSldMeXBaMGRwMnFSSTJxM1JhaVRJSk9jbUFONHRLZlYtc2tmNjFWT2d2UVF1cFpOQ3c?oc=5",
-          "published_iso": "2026-12-28T15:19:49"
+          "source": "immigration-analytics.com",
+          "title": "Capital One Agrees to Buy Cars.com for $17 a Share in $993 Million Cash Deal - immigration-analytics.com",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNazFVb2dJODFGNW5tS1lCUzVvZkxoVi1VWF9DTENTS3lDcy1nQ2swd2NCTDR1cmZxekhnRFVHMFlTWnEtcVBnWGFlT0V1THFvU2plYng5MkdzcGhHa0NFREZIbmF1Vi16SEgydXRPTUtiRHh6a3NGekdEVkgxM2tEaTZ1dFdiSGVhVmN3?oc=5",
+          "published_iso": "2026-12-29T01:26:15"
         }
       ]
     },
     {
-      "category": "📣 Digital Marketing & Consumer Platforms",
-      "title": "Why Is Cars.com Stock Skyrocketing Monday? - Capital One Financial (NYSE:COF), Cars.com (NYSE:CARS) - Benzinga",
-      "summary": "Why Is Cars.com Stock Skyrocketing Monday? - Capital One Financial (NYSE:COF), Cars.com (NYSE:CARS)&nbsp;&nbsp;Benzinga",
-      "source": "Benzinga",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T15:11:32",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcXdUS2ZwZVlQLTJybnpFYmNCeG9aZ1lia1ZoWnYzY0tTMFdjSk9IckpvTmdFOFFidWJIeEhBSVdMNUNsd082VTVKWHlETlJrLXpmMVpDZDdSSmRjUVYydDYyLTlGNXo4RnJtbFhnWjl1d0lmU0ZjVDVnWkRwQURTSlNQd09WVGpBSmx5UUp0RnRic3ZOaVdWbkhhXzJmdm1kSGxsZXkwYw?oc=5",
-      "coverage": 3,
-      "also": [
-        {
-          "source": "Investorideas.com",
-          "title": "Auto Stock Cars.com (NYSE: CARS) Makes NYSE Top Gainer List on Acquisition News - Investorideas.com",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXd1Y0tocUQ2QWNCNVdaTHVCMXVzV3dsSEhHSUxQbzlGVXprQnZqd2pOVnNQS1ZPVm5ZZW9KWVh4cmFwQXNPcGdvbFZsY3BmcWVXdjF0TEhkZXlMaFJGSzZydjVMWnFuR0lUcGxHOVltZEpKZS1FXzJkNmZkUXZlYS1VbW1vRFJmNzM2Z3JaekI4MkxIVkVyN2FhclluQ3BqNzZBbHN0ckZmSXI0UDNN?oc=5",
-          "published_iso": "2026-12-21T15:55:01"
-        },
-        {
-          "source": "The Globe and Mail",
-          "title": "Why Cars.com Stock Shot Higher Today - The Globe and Mail",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSlk1a255U3dPbmhFU0xzSHJNYzhkUTdjVkc2bjU3a3lTUmFrQV9hLTZuMWVHOEY0YWk3MHRkeEMzSnRZQ2huWjA1d3hGbFpYZ0ZFWVBYX3RZeFU5QlE5Z25XLUFZMEktLTJYY2tkREIzMUh0dmNkMExyYl9DbTBDaDQxMVd4cmp2dmVld2VsMl9QN3FGaXR5cG1KTTQ0a0JIdG1kd2hrdkNkUXBjaGNoRDdkajRSRjdmRDFfTA?oc=5",
-          "published_iso": "2026-12-21T17:57:23"
-        }
-      ]
-    },
-    {
-      "category": "📣 Digital Marketing & Consumer Platforms",
-      "title": "Weekly Recap: CarGurus adds fee-disclosure tools and finds 75% unaware of guidance - TradingView",
-      "summary": "Weekly Recap: CarGurus adds fee-disclosure tools and finds 75% unaware of guidance&nbsp;&nbsp;TradingView",
-      "source": "TradingView",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T11:00:00",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcm1sNkl5Q2ZJbHVOMU4zQnZNd2dpQkRnWkliQmZPbWo0ZHQzc0FBM29YSlFVT3FtS1JjRmpjbjAyWDVWWTlxZjhsSk1uM0pEelBsQnVTMjUwTHRucUZ6NXhaZXhJMEM3emFENURyN2Q1OXpqeU10dWcwb1hTdHlOd05leGQzdkJGS014X0stcGZUdk5ZaktCN0Zta0tOb2pTaUUxVUMtMktUWjFWQTdyRWNCZlNIRlc0T0EwYnZSTDhjZDdMdVFJcWpfZHkyTmcxZ3JHZjFHVHlZQQ?oc=5",
+      "category": "⚖️ Regulation, Legal & Government",
+      "title": "New CFPB Director IDs 3 Priorities as He Takes Helm at Much-Scrutinized Agency - Credit Union Daily",
+      "summary": "New CFPB Director IDs 3 Priorities as He Takes Helm at Much-Scrutinized Agency&nbsp;&nbsp;Credit Union Daily",
+      "source": "Credit Union Daily",
+      "published": "Tue, 29 Dec 2026",
+      "published_iso": "2026-12-29T14:36:32",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUVRSjRndG1SYXI1REpPOGduZHNETUNxcVgwRXc0bHpSa1dUSTBwb3lMZEN2RFZwN0lpWEtrMlNPQ2VBRnBPRk1qZHNHSEI1WjF4SmFOWFZEbmZVYTVOMmlleXd1OUxtdDhpRmlwenBLQWVVaWZwazlRR2ZvdTVkM0o5c2k2MHdFQXJGYm8tVlh0V1ZaR3M2NnRwOVd4LWpwNTV0dQ?oc=5",
       "coverage": 1,
       "also": []
     },
     {
       "category": "⚖️ Regulation, Legal & Government",
-      "title": "These 97 Car Dealers Were Warned About 'Deceptive' Pricing By The FTC - Motor1.com",
-      "summary": "These 97 Car Dealers Were Warned About 'Deceptive' Pricing By The FTC&nbsp;&nbsp;Motor1.com",
-      "source": "Motor1.com",
-      "published": "Sun, 27 Dec 2026",
-      "published_iso": "2026-12-27T19:34:21",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeE4xdVdoRElqeUxWNnc3YzRXZVdQN29CWGEwV1QxZGJhUjVUbzhyVndiVjNjdGF5TnQtblJTcXhidW80UjU2N21YTjdaMkVQdFhDUDhET0wxdFBFR3FLZ2pXWmpuQjBDNFhEOThPN2J6eHkxSGd4a3VZSzFUQUp2S2pEME0?oc=5",
+      "title": "CFPB’s Size and Spending Shrank in FY 2026 - JD Supra",
+      "summary": "CFPB’s Size and Spending Shrank in FY 2026&nbsp;&nbsp;JD Supra",
+      "source": "JD Supra",
+      "published": "Mon, 28 Dec 2026",
+      "published_iso": "2026-12-28T22:06:04",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXh0VXROX0VhYnduUm9Db0dsRmRlQzByWVBRVFhtZWZwMlBYWTN3blhXSENuVlg0VFhydXBnM00wQ0ZBRHFTUzAzSjlVQVJmRjdDOVpILVNLRWMzRFpfMUhYZzFfRFZvMDhnVzFBUVVLU1UzR09ueVlRUjNWWUpjbzNxSXc4TEk?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
+      "title": "9 Dealer Fees the FTC Says Must Be in Advertised Prices - NewsBreak: Local News & Alerts",
+      "summary": "9 Dealer Fees the FTC Says Must Be in Advertised Prices&nbsp;&nbsp;NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "Mon, 28 Dec 2026",
+      "published_iso": "2026-12-28T18:22:19",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeGVIV3owbFlpQkJqZkl2cERVUU5icU5fMWtSNlRkUEFXSTRUcjZXNDlNalNjYW9kRkpFZVZzNUppQ1NDbmZuLWx4YklqY3d4NHd5aC1jeDhsV2JWS0Zhc2NCcXktS2MzNHhPSGhaaXpUTXRQcnRZRF84OW4zeXBWQWtZa29PZ2gzZ3hURjN3Tzk1Y2RkZkZCTDMxUUwxc0t0RDZRSFJYQXFBd1ZNaVZkekltRGdDdw?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
+      "title": "CFPB Faces a Make-or-Break Moment with Its Newly Confirmed Director - NOTUS",
+      "summary": "CFPB Faces a Make-or-Break Moment with Its Newly Confirmed Director&nbsp;&nbsp;NOTUS",
+      "source": "NOTUS",
+      "published": "Mon, 28 Dec 2026",
+      "published_iso": "2026-12-28T10:21:02",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzFXOXRzb0s3Nko1Z21oMUNZWldaS3dUaVhweXIzU2kwamdOcVUzWWxtSUJYSl9NLTdrYjJOczBZZndiS1N4V1lHWVFxckx4U2xid3J1cHhBVi1RNmI2b1l1MHZOeWNGQnA5UV9MSW1QRWRfbDhyaE83UWpNZEpDTmRWbmx0UjlWaW1uMkp6SWZHVXpYcXMwQkx4QQ?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -1308,6 +868,17 @@
     },
     {
       "category": "⚖️ Regulation, Legal & Government",
+      "title": "Three areas to watch in auto finance regulation in 2027 - Auto Finance News",
+      "summary": "Three areas to watch in auto finance regulation in 2027&nbsp;&nbsp;Auto Finance News",
+      "source": "Auto Finance News",
+      "published": "Wed, 23 Dec 2026",
+      "published_iso": "2026-12-23T22:32:14",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcFdBN3FGZW94bUYzdFBXY3BfNXFIblBJb0xzX2ZBZWNtRktnMGtBanNWOG1ELTdmZlp0RTBrTzFPMS0wVkV3eTVZOUtvNEFrdDhXZmpJd0pIOS15T3hFT2s4SzItSjNSMWQ5NjlZLUZZUC0zeDZWaS15RzB6cVctUUpWWHFoZ0gzTXhwalplQXktcFZsajR3eEFpM2I1TzRCOUxfVE8wZXRRSWNF?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "⚖️ Regulation, Legal & Government",
       "title": "10 FTC Warnings About a Dealer’s Online Price - NewsBreak: Local News & Alerts",
       "summary": "10 FTC Warnings About a Dealer’s Online Price&nbsp;&nbsp;NewsBreak: Local News & Alerts",
       "source": "NewsBreak: Local News & Alerts",
@@ -1319,23 +890,12 @@
     },
     {
       "category": "⚖️ Regulation, Legal & Government",
-      "title": "CFPB Releases 2026 FDCPA Annual Report- Complaints Remain High, but Bureau’s Debt Collection Enforcement and Regulatory Activities Have Changed Significantly - The National Law Review",
-      "summary": "CFPB Releases 2026 FDCPA Annual Report- Complaints Remain High, but Bureau’s Debt Collection Enforcement and Regulatory Activities Have Changed Significantly&nbsp;&nbsp;The National Law Review",
-      "source": "The National Law Review",
+      "title": "CFPB Finalizes Streamlined Loss Mitigation Rule for Mortgage Servicers - JD Supra",
+      "summary": "CFPB Finalizes Streamlined Loss Mitigation Rule for Mortgage Servicers&nbsp;&nbsp;JD Supra",
+      "source": "JD Supra",
       "published": "Wed, 23 Dec 2026",
-      "published_iso": "2026-12-23T21:54:31",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkUyTm9faVY4bzNpLThKdFBwaVI4WG5oMGlvT1RhV2syT0IzN1lZcTRURnpPaUZwSFhKSGRnVWQtYUs5WkpGWVF4REJGNWs4ZW13UDJubjBnV0dDcm8xMTBLT1MzWUJnd1JEOVpvSlhLR2RNSTFUdEM2SXZ1ZzBsWWwzWkMxbDd2U2JET2hwcEU2ZkRMeXVwNTBCV3NtcGs5aFZBNllyazI2dEHSAbABQVVfeXFMTWlxaVhNUFN1UlMtbUNlNEpueWVxc0dKNXBXOXVjVm82SjVtd1VzZ2dNeXJwTmlfNWo1WWQ3ell4b2J6MFdSTGY1Qk9KbEtpN2JOeGc5ano1aXgyb2lXVmZjSDBPWkxLeU00cEs5Znk5bnhLNHlpdVBLeWFTNExmU2RaekNNSHlaNDBFM1k0Ymtzb2RLLU9Eb0F3N0hqQ2d6UDN3OFQ4R1BfWjVrSk5NZk0?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "⚖️ Regulation, Legal & Government",
-      "title": "Opinion | The Ghost of Lina Khan Returns at the FTC - WSJ",
-      "summary": "Opinion | The Ghost of Lina Khan Returns at the FTC&nbsp;&nbsp;WSJ",
-      "source": "WSJ",
-      "published": "Tue, 22 Dec 2026",
-      "published_iso": "2026-12-22T23:16:00",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44MV9TdlllWTZWQndzV1FINUIwWlhaN3BfZkpmZ2dmeUo5OXgteFpYczFEV0UyVGJOMVh3SjI3WnhHbWxsMDJEVTBaNmdlRkJVZzREa0E4T0lHdVg5MWt0WGxWRjE4Y0poM1JaZ0lDeDllNVV4?oc=5",
+      "published_iso": "2026-12-23T18:13:38",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Zc05MamZpZUVzOEJ0MXA2T3pqRXNIamhSR0Z2ek1qVnFHZzlSS0N4SEFpaXFwbE9IaGx3c2s0RHhFMzlsR0Vldmx3NGxxczdXUTlQVENfMFpzRm1SaF82OUVHUk5yMkhLbXlzZDhHWnpkS3lqOTB5RTNtSHBrWGs?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -1347,44 +907,8 @@
       "published": "Tue, 22 Dec 2026",
       "published_iso": "2026-12-22T20:03:36",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdFhqZ2xGVkdKVHJHT3Jfb2xOeUJVekJMTmJZTUdqekJlZ3Z5TkRoM2k5eXBTaUxsVlFzOEwwb056R056Mi15ZHkxMUUxeUtxWHZJUGtyMmdEejN1MlVqejVkRUR3a3VFc0M2VkRDUURBbWJxVzF6S2hiRWNyd0o2VlM2V3hfdlRqOU5aRGo1MFRSa0dCR0dxbjRGZGY0SmlNaU82RTVoUXFFZFdFRHVla2tIOG9TakprQlR1YUN5a1l4RTR2QmVJaGZJN0NObUVST1VhSk92d0s5U1R6RW11NzJvMHdnb1FvRW12Mjl0NmYwMzRR?oc=5",
-      "coverage": 12,
+      "coverage": 5,
       "also": [
-        {
-          "source": "TechBullion",
-          "title": "Fintech & Payments Today: Senate confirms Brian Johnson as CFPB Director - TechBullion",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGx1RUh2VWY3cGZnOHBjZ19Ldkp1UEdaWkRLaTd2SjZNbjhfZkZXWHdrZFNzX1JTUER2dUgxNHhZa0VSb3BRSl83dDhJVHB5OV9JT1RjR2FKZ1pZR1JLTDRWYmtKQ3NXdFdSbXJ0WTlFVnVMaExSMTN6WGkwdmRBeklRU1BHSEJoNUs1T2VlZ0tzTjdJQ3JPbThjR3VCOHpfMlFvdg?oc=5",
-          "published_iso": "2026-12-21T13:10:00"
-        },
-        {
-          "source": "FF News",
-          "title": "American Fintech Council Applauds Brian Johnson's Confirmation as CFPB Director - FF News",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGhkWVQ3UEJ3QnBBbUVDNllKRGlxeFhHX292STBOVm5Yd0ZxLUNJa1JicVRnZVh3M0hFM0RFUkN0a2RBb2tKNG5KMS1PUFZ0U2x2OENDdTJjaWwzbVoxY3hvWHgweXNuNER4UHhWSTdHOHlGRy1VRElQMEJzdnNCRmhxUUxBaDFBM19kTzM4bEk0Qk5xVldDbkRNVXBfdzB4M3lNUjJn?oc=5",
-          "published_iso": "2026-12-21T16:08:12"
-        },
-        {
-          "source": "Banking Dive",
-          "title": "Senate confirms next CFPB director - Banking Dive",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNk9NeW14YnJ1TW4td05JRUFTZG5RZ01IaGkybDZWc2d1V1ZKY21TZ2VHWldYZVNPaHVEdXpNbURXRnNJNl9lSExtT2JOdE1OM3lObklPb0M0VkNKYUFoUjRrTkZfb0pqNWhzVzRZS3VKTk9tdm5NYWpXVk9sdW5wdGlHbi1XT0l3N2FicEJtRXV6b0c3dnFHcnozS2szOXo2aE1TRjBlREIwdlNsN0t4b3M3cndoRVVRVmJETGZPSGh2RllXR3AyZ1Zn?oc=5",
-          "published_iso": "2026-12-21T17:12:45"
-        },
-        {
-          "source": "Consumer Finance Monitor",
-          "title": "Senate Confirms Brian Johnson as CFPB Director in En Bloc Vote With 102 Other Nominees: What Happens Next? - Consumer Finance Monitor",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYV9YTGdyS1N2YUI2R3JHeW1jYzcwSTg2ZTlmMkJLNnZWdkZhS2pISkNNNzh1OHlieXh0aDlySllVZkpVX0xtaTBkd0xTcHBURDM3czV4QUE2aWJYNTY1VFJBZzhfc2xHZnNkdVRSalJ0dGlsOWhuTlNYSmJSNVFIWTNmQ29LMGZjeEF6WDVzTFJZZEc3MXdhZnE4YVV2bkdEUVl0ZGtKSVE4OHVSaWpLbzJkUFQzOGFDUGJrYl9JanlKdDRJNlVSd2pwOGxIMjBtTEtLSkJkTUM5UlZYd193ZDJGYi13ZzAxcHpR?oc=5",
-          "published_iso": "2026-12-21T17:38:49"
-        },
-        {
-          "source": "The National Law Review",
-          "title": "Senate Rejects Chris Mufarrige’s Nomination to the FTC - What Happens Next at an Agency Already Facing a Leadership Challenge? - The National Law Review",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOVozZmV0dDNBbWo3bnB3OWN1dU94cHBKV2RKM3dHbEx0SzJPR0kzS0NiT3ZULW5NMXQ2eVNqa2RZOTI3ZmdKTlZtVGxVNnFqclgzSmtKZm9TWEpRVmFqLVZmalFTN3ExSlBOdUE4Y1dHTlhtb3RMQkE2eHZxWnl6aTVCUWFHaWgzNGNpNG9Ma0trOGpWQVNrazB4VmZZTnVWb1pjSjlRa2xuOEJFTGUtdVFB0gG3AUFVX3lxTE1zN3lFMFJrRXVVOUtfbXhGN3g0Tno0aWh6b3hiUG1vNHpiaDJmdVkwMjM3TGZYV2xWelRvMjFJcElmSFczT2FiaDZETlZSWjczNm1RSjVRMC0tUUszVU9rYm9MN3FrMU5OMk1WNmdWV2ZoLTBnRHNNb2VvOWNDcGtYTTdENGVvamdtSDZfMTh5MnlyWWJRS1ktRld6V21kSmNCTzFxLWdaZVRzYnRWY3BHTEl1Q2syWQ?oc=5",
-          "published_iso": "2026-12-21T18:36:30"
-        },
-        {
-          "source": "National Association of Home Builders | NAHB",
-          "title": "Brian Johnson Confirmed as Director of the Consumer Financial Protection Bureau - National Association of Home Builders | NAHB",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zcTdxZ05JZ2NpQTlFQnhDTDM3d28tdTVyeHJiWFNMTEQ0T09DRjFSZkZkalJBN2FjTF9XTnlneEdTSEJwSlF0SXZwTE10YW1lYVFnQWxoVmRkTmZFYVR1bTZ2eGQ?oc=5",
-          "published_iso": "2026-12-21T22:29:59"
-        },
         {
           "source": "Auto Finance News",
           "title": "US Senate confirms new Wall Street regulators, CFPB director - Auto Finance News",
@@ -1398,22 +922,16 @@
           "published_iso": "2026-12-22T15:46:42"
         },
         {
-          "source": "Cooley Finsights",
-          "title": "Brian Johnson Wins Senate Approval to Lead CFPB - Cooley Finsights",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmNhR19uaXh3OXVQRG9FWTFrQ0x5d3dWQTRtTHN2NlRud2FaTXB0eHB1blBWb19MTzNCUkprXzZqckhYVUJ1RElkV0YydGN3RXd3LXJCZzFtNTF4dEFIYWU2NTJsd21FbDdzMVR0TXE2emRGS2cxWjB1MGZNN25nbDgzaw?oc=5",
-          "published_iso": "2026-12-24T15:16:40"
-        },
-        {
           "source": "Van Nuys News Press",
           "title": "Senate Rejects Trump Nominee for FTC - Van Nuys News Press",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE05bzJSR0tUYWRoNWZQY1VOdGNBaFNiRjdVdkEtSVhhNHJybTVCWERFVExzSXZENEZnamRwckZXZDhZNHU2TUloM2ZUbVlrTHFDLXozUnZqU3hCVXQ1QkJmUmdlbTJOYjZ5Ujg2T2J1NTBTU0dsREdPcWFR?oc=5",
           "published_iso": "2026-12-25T10:44:47"
         },
         {
-          "source": "NOTUS",
-          "title": "CFPB Faces a Make-or-Break Moment with Its Newly Confirmed Director - NOTUS",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzFXOXRzb0s3Nko1Z21oMUNZWldaS3dUaVhweXIzU2kwamdOcVUzWWxtSUJYSl9NLTdrYjJOczBZZndiS1N4V1lHWVFxckx4U2xid3J1cHhBVi1RNmI2b1l1MHZOeWNGQnA5UV9MSW1QRWRfbDhyaE83UWpNZEpDTmRWbmx0UjlWaW1uMkp6SWZHVXpYcXMwQkx4QQ?oc=5",
-          "published_iso": "2026-12-28T10:21:02"
+          "source": "JD Supra",
+          "title": "Brian Johnson Wins Senate Approval to Lead CFPB - JD Supra",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYTU2UTV2UjhQRzFQeGkybHR0eC1wMHVqNGNua3B4OTEtOV9SN290SkhfMXhiRkp3UHlLR0gzNWdtbk55MXlobTBmNWdGZWxyVko2NjlSZjNoY2hOUUVJQjk3VXotVEN2SkgtVjNubnlQanluWTJfRHVacGREVUJ6YXhiNE8xTUk?oc=5",
+          "published_iso": "2026-12-28T22:11:04"
         }
       ]
     },
@@ -1429,77 +947,68 @@
       "also": []
     },
     {
-      "category": "⚖️ Regulation, Legal & Government",
-      "title": "Republicans Push to Overhaul the Consumer Financial Protection Bureau - Here’s What Consumers Could Lose - FinanceBuzz",
-      "summary": "Republicans Push to Overhaul the Consumer Financial Protection Bureau - Here’s What Consumers Could Lose&nbsp;&nbsp;FinanceBuzz",
-      "source": "FinanceBuzz",
-      "published": "Tue, 22 Dec 2026",
-      "published_iso": "2026-12-22T04:02:18",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NWlBNMGxBZk5jX09VbHlkc2hUV2h3YktDQUVrbjhxZkkwUVd1YjBGcGc0emtLWGhQU1FjQVJ6ZDJ2WWRIdWl1UThoYnVMNFFHN3lrNnRsNEpfcEFuV0RSVnR5RzNKdEdkZ2xiZXFBQkVZX2s?oc=5",
+      "category": "💻 Auto Tech, EV & Innovation",
+      "title": "Company File: Rivian’s R2 Takes the Lead as Uber Adds $250 Million - The EV Report",
+      "summary": "Company File: Rivian’s R2 Takes the Lead as Uber Adds $250 Million&nbsp;&nbsp;The EV Report",
+      "source": "The EV Report",
+      "published": "Tue, 29 Dec 2026",
+      "published_iso": "2026-12-29T13:00:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JWmYxX28xY2FvRFY5Vk16ZVRSWVhNMEZSSGNzanVuc0kxVkJMT3hQQnhmWUFKR1Q4eERMUkpuMnlFZVJaRkpJZFAzbUNfZ2dNSmJHX0NkNHFLNDBWejFMTmpXeWtoNVdtaW5UN2I5UQ?oc=5",
       "coverage": 1,
       "also": []
     },
     {
-      "category": "⚖️ Regulation, Legal & Government",
-      "title": "What Mortgage Servicers Need to Know About the CFPB’s Streamlined Loss Mitigation Rule - Hinshaw & Culbertson LLP",
-      "summary": "What Mortgage Servicers Need to Know About the CFPB’s Streamlined Loss Mitigation Rule&nbsp;&nbsp;Hinshaw & Culbertson LLP",
-      "source": "Hinshaw & Culbertson LLP",
-      "published": "Tue, 22 Dec 2026",
-      "published_iso": "2026-12-22T00:58:09",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQRGpOamlrRll1emMxYU9tcDdwV0ZZVEUwTjczc3RHeEpVZUo0RUU2MVFYSHJCX2pnZVNtMTJTT19oLXEtM20tRzZjYmtUUmY1QjNqMW9qbk1VT3hTaFN5R1ZjUWNMaWxCX0pLOVRxZGtSY1FHV2Vka19Ub3Yzcm1zbkdjUlBhXzFNV1JhUmNJTUVIenBTWFNTaFpwQ3QtazdXaENQYlRzX2JJY3phUC1LY1dnNzRBVHJHeHVnNG9TUXFwS3E4SUg4Rl9QRlBsLW5GRGhnSUlteWJubGE5a1B3VS04TzhuT0RoQTVEN1RTNjJTbDR0NkR2Y0hfNWo2U2RpTXFoZjcxWXNoSlhpZVBQWlowcGJLQWc0OGZtcHYtV3hyNWhDZTMw?oc=5",
-      "coverage": 2,
-      "also": [
-        {
-          "source": "JD Supra",
-          "title": "CFPB Finalizes Streamlined Loss Mitigation Rule for Mortgage Servicers - JD Supra",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Zc05MamZpZUVzOEJ0MXA2T3pqRXNIamhSR0Z2ek1qVnFHZzlSS0N4SEFpaXFwbE9IaGx3c2s0RHhFMzlsR0Vldmx3NGxxczdXUTlQVENfMFpzRm1SaF82OUVHUk5yMkhLbXlzZDhHWnpkS3lqOTB5RTNtSHBrWGs?oc=5",
-          "published_iso": "2026-12-23T18:13:38"
-        }
-      ]
-    },
-    {
-      "category": "⚖️ Regulation, Legal & Government",
-      "title": "Johnson’s Return to CFPB Puts Unfinished Regulations on the Agenda - PYMNTS.com",
-      "summary": "Johnson’s Return to CFPB Puts Unfinished Regulations on the Agenda&nbsp;&nbsp;PYMNTS.com",
-      "source": "PYMNTS.com",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T17:37:29",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLTF0cmFCd2pVb0pmaU5YbW5yZ0d1TlVTNDBMbEZ3ck53WFZwd25jbHdrbUtzdm5ZQzF2WDk5NVp6YWo4MlhIUGhPZWRsb2lXVk5oUHdJSkZwdERua1dIQmVOazNKTEU0TXVqXzFtS2JhT1FqYURJMWVLS3dELV9HTDljT1NxdW10SjZOUW9vbnhmbEpNZHVNal9FSWNEVEZaZVh3RW5qLTFkMmpzNV9wV1BSRG5ZRTUyX3AzckttQm5yNkVUTnc?oc=5",
+      "category": "💻 Auto Tech, EV & Innovation",
+      "title": "BYD Wants To Enter The USA - CleanTechnica",
+      "summary": "BYD Wants To Enter The USA&nbsp;&nbsp;CleanTechnica",
+      "source": "CleanTechnica",
+      "published": "Tue, 29 Dec 2026",
+      "published_iso": "2026-12-29T03:00:35",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtZTRyMWFRRW5GV3gzcGhON0taYlZlYW1kVUVvZ0pOakZmSHZFXzJrMmFpTnhBdjdJd0JvYllwZDlHbkM3bVhPQlkyMGRNV3Q1UEhOU05EY0xybFF1aG1HRktpeVBUbkpCRmhtYzBhM2NUUQ?oc=5",
       "coverage": 1,
       "also": []
     },
     {
-      "category": "⚖️ Regulation, Legal & Government",
-      "title": "Senate confirms Brian Johnson to lead CFPB, Matt Jones as FHA commissioner - HousingWire",
-      "summary": "Senate confirms Brian Johnson to lead CFPB, Matt Jones as FHA commissioner&nbsp;&nbsp;HousingWire",
-      "source": "HousingWire",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T15:14:11",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVZ3OVlGN29TbE9HSFlya29uRlk0cjNxbFdHMnVvUHh4bkxqTGg1V1VPTElVV2lESEtsMmh1amxlWUdWdEw4bnZYQTRsdUZuQ1lwUmJxRWphQXV4YW12bjFqY3ZDVnNjSEJpTURkdXlpdy1pcFFmMDNnaVk4Tkh2b2Z6OWFHanVqa2ota01ienFtT0JWbFE?oc=5",
-      "coverage": 3,
-      "also": [
-        {
-          "source": "National Mortgage Professional",
-          "title": "Senate Confirms Trump’s CFPB And FHA Picks - National Mortgage Professional",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFBtV3M3SkdvOHZfT1ZkSTBXTVJ1R0d0N244enFWZUd4NkEzc1pHWWJSZW9EbkJ5NUYzVk1JX1o4cmRyNkVYdllyMnBoQzlPOWYtXzZ3b0Vid3lsdVZ6UXkzOUIybkJwOFhlamJsXzM3X1ZHaEM2eS1mUU1SWkY3bEJhWGJ1MU8wU1R0NW9vRnE?oc=5",
-          "published_iso": "2026-12-21T13:28:40"
-        },
-        {
-          "source": "Reuters",
-          "title": "US Senate rejects Trump's FTC pick as departing Republicans join Democrats - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFctd2NqWUh5Ry0tQlZvNTJoVHhEVW5DUVYxRi02QWlpYURGZTltd01tSFpyWl9DRU1vMGNMY01sMXlzUWlhWU9MR0JTWVF4cDI1RHB2eXdtUHlUc0xKc05HRlRUVUx0YTJ3ZnJEY1hNWU45ek9xSGd3ZEFPYURLYlhDdnU0ZnljXzl3b25jOVU4NGgwcDNIdzBGNXE4dE1Rc20xbGhLZ0RqbkZZU2Nvcw?oc=5",
-          "published_iso": "2026-12-22T07:23:58"
-        }
-      ]
+      "category": "💻 Auto Tech, EV & Innovation",
+      "title": "EV Sales Are Slowing Down. The U.S. Still Got Over 3,000 New Fast Charging Plugs In Q1 - InsideEVs",
+      "summary": "EV Sales Are Slowing Down. The U.S. Still Got Over 3,000 New Fast Charging Plugs In Q1&nbsp;&nbsp;InsideEVs",
+      "source": "InsideEVs",
+      "published": "Tue, 29 Dec 2026",
+      "published_iso": "2026-12-29T00:38:21",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nNDFIVFh1dW1YZ3ZvU0U3V1RxTTdpNXRib09ldTZFeHNfV1RDeFk4UWlxazJTZkhiY3otVWdiQ2d4b0RoaENIaFBnam5FcFpTSEttWnJNdGlIbVRwMkhYekJVXy1pVnowdWpZM2tWWlBOZXJo?oc=5",
+      "coverage": 1,
+      "also": []
     },
     {
-      "category": "⚖️ Regulation, Legal & Government",
-      "title": "Senate confirms a new CFPB director and nominees for SEC and CFTC seats - Quartz",
-      "summary": "Senate confirms a new CFPB director and nominees for SEC and CFTC seats&nbsp;&nbsp;Quartz",
-      "source": "Quartz",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T14:05:50",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FTWN2WUtSZXVhaFFuSGVEclZDc1gtMFE1VmFYcU1CU0pKd1JSRDI5ZUxvQjE3WFhpVTZJRVlnTTM3dDl6QWREWklLSXlPNG45SUY5VE1SLVd2SmRwcWZIOVRWWi1xbVNxRXhhcEc4c29BLVdqVnhtcg?oc=5",
+      "category": "💻 Auto Tech, EV & Innovation",
+      "title": "Can Rivian Hit Its 2026 Delivery Target in Q4? - RivianTrackr",
+      "summary": "Can Rivian Hit Its 2026 Delivery Target in Q4?&nbsp;&nbsp;RivianTrackr",
+      "source": "RivianTrackr",
+      "published": "Mon, 28 Dec 2026",
+      "published_iso": "2026-12-28T20:46:24",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jZjBIdkRNZTkyd19Fdzd3T3drZTk3ZXdxbjNjVFVpdmxoS0VPakIzczExZE9jQ29LajdMZlN4R0VyQWJiVTJPTFVkVTRPQnFKbG5CMmMtNG5GNFR1Vk1rOWVYUzA0RzEtZzIwYkNB?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "💻 Auto Tech, EV & Innovation",
+      "title": "BYD Exec Says The U.S. EV Market Needs More Competition, Not Protection - InsideEVs",
+      "summary": "BYD Exec Says The U.S. EV Market Needs More Competition, Not Protection&nbsp;&nbsp;InsideEVs",
+      "source": "InsideEVs",
+      "published": "Mon, 28 Dec 2026",
+      "published_iso": "2026-12-28T17:55:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VcXZtdEpCX1RhZ0FnOVFQb1p4YndqZ3Y1bWJ5LTJSQU5UbUhEX3B2OFFETy1RU3FqOEtkQXJYLXlQYTN5S3FxcmE5cXF0dGlMZ3dkdzNUbjVDY1dIaXpBZ0phSVpOMmlfN0VzVG8tYXpsYmxXaHc?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "💻 Auto Tech, EV & Innovation",
+      "title": "Hope Springs Eternal For Tesla Rival Lucid Motors - CleanTechnica",
+      "summary": "Hope Springs Eternal For Tesla Rival Lucid Motors&nbsp;&nbsp;CleanTechnica",
+      "source": "CleanTechnica",
+      "published": "Mon, 28 Dec 2026",
+      "published_iso": "2026-12-28T15:07:05",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbDM2dVMwUmMwVWh3NkpSRmp2WUNNcklyZGJWdHZRbEFGN3YtNWU0WHhwc0RjTWxHT2VWM3N4a2JaVjRXSmIzRFpCOE5tbjNBOUhzaWFWRjFuRzd3SHp3NWR2LWdDNHFGbjZReHVqRFdKY0JTZG9oTlhhWWFRVEhuU3ZFbGl6QXdDbk04Vk96dlhYZw?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -1516,23 +1025,101 @@
     },
     {
       "category": "💻 Auto Tech, EV & Innovation",
+      "title": "BYD's Stella Li says US should invite BYD to build cars - GlobalChinaEV",
+      "summary": "BYD's Stella Li says US should invite BYD to build cars&nbsp;&nbsp;GlobalChinaEV",
+      "source": "GlobalChinaEV",
+      "published": "Mon, 28 Dec 2026",
+      "published_iso": "2026-12-28T08:16:47",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObDIxUFZxYno2S0hRZ1E4cFlVdTBnSzY1UmszcHVPTE9UcjZydk9TQVNtVHN1LVFsNFpXT2M2MlJaVEJ0WVhNNUtpaE5SekpWVlZjVzNQdXk0LVVBekFvaTlwdVVoQkljY3BlamlhX21UUkV2NThYTDhjWHE5NlpuSC1BazR6Wk1VZF9WZnZDUW9LYWs?oc=5",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "💻 Auto Tech, EV & Innovation",
+      "title": "BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe a - Benzinga",
+      "summary": "BYD’s Stella Li Challenges Trump on Chinese EVs, Says US Automakers Can’t Compete Globally, Takes Swipe a&nbsp;&nbsp;Benzinga",
+      "source": "Benzinga",
+      "published": "Mon, 28 Dec 2026",
+      "published_iso": "2026-12-28T07:09:11",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQQXRIY2hWNk9oRkRJZjFJMUFDYlFCXzlSTkJrVkUxZXRnSEkydzFEM0tVUHhmcEt0M2lhN091ZU5Td2p3eFhvN2JkYVJOaUNwSDBNRXNjSEVqUC16alpoSTBzQURONzBLa3VuS3VyYTJ3Z2l6emxVMVVzUFFrT3BxVVhUT3YxV29VamgyUDVRdl8xVlBQcEN4M1d3M3Y0aG95eHdOWGxfbEhCNXNCRnI0b01TRXhFSi1SUENMTlNBYVdGV3RvbDR6RThvTU1UUzNVN0RsTV9lTGIzN2JxZVUzbzFEQ0F3bkN2WUlGajlzdDBiUG5BekktUkI5M0xPLU91ekdaY3B6bzExYjdjaDdlUWZ1T2I3VUxmTWowNmxLcDlCaFdPcHhoX2hCS1hzRG8?oc=5",
+      "coverage": 11,
+      "also": [
+        {
+          "source": "EnergyNow",
+          "title": "Canadians Say They’ll Buy Cheaper Chinese EVs as Tariffs Drop - EnergyNow",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzZhX01ycm9RUkpqalp2SzJjU3FPZTRIX3BvaW5UUDBfRzFtUmswV2g2S3haeWdaQUhmcGFyNzhEaEdNZHFPMTE1aTBWS0dSRFl5U1RQQkdIYllwamxBUFdlNExQMTJIX3JDaFRWVXRSV1h6UDZodUhUcENjT3JXRTdCTGRkaXJ5Y0xYQlU3QURHVFo2?oc=5",
+          "published_iso": "2026-12-26T06:57:14"
+        },
+        {
+          "source": "CBS News",
+          "title": "Inside BYD: The Chinese EV company making cars you can't buy in America | 60 Minutes - CBS News",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5FR1h3dWVOaThfQ0FHTmJZenA3aTRadjVrb0FMT3B3UFFISVpxT0xITVNjbVVQS0o1SEZpaDBCM0hBN05oYV9rOTBtd0MxcV83NDdkbldzTFRlV1FpcjA5VFZ0X3A4X2RRTmwwR1NwdWxQenQ5ZlJfeTk0TQ?oc=5",
+          "published_iso": "2026-12-28T00:30:00"
+        },
+        {
+          "source": "dukagjini.com",
+          "title": "BYD’s EV surge meets U.S. tariffs and a bill to ban Chinese vehicles - dukagjini.com",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3c2UkZiMlNDVmlEejlMZENMeTVvTFZRQWZtUWdobWQzZHVuOE5iakFETUpVX19qYzNuSzljSGE5bkRlOFllLTNXWDZ2bUo1cXVlVXNRMFdtWDVFX3NpMEJWWnE1TWhMZi0waU1xeEJlTEdLR0dzWDBaWTRWS2pKQUJlYkNNWXFJN2JvNnhTQQ?oc=5",
+          "published_iso": "2026-12-28T00:48:32"
+        },
+        {
+          "source": "cwibc.co.id",
+          "title": "BYD Surpasses Tesla as US Restricts Chinese EV Sales - cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qNUw4TzlhVHVKbVZVYjhPeUg3MUx4ZWNISFpGQkJfRkV5bkJSLTk5YTFzcWJiR3ZoMC1jUGJzc19VVjhIbjlUMjdPN29iWkVDOE1KRkMzaTI2ZEtGU0VnaEhPUnFteDVBc2c?oc=5",
+          "published_iso": "2026-12-28T01:52:57"
+        },
+        {
+          "source": "BeritaJejaring.co.id",
+          "title": "BYD Surpasses Tesla as US Restricts Chinese EV Sales - BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95T3R3TTVJc2FsTldISzZPdDdRMzJwZXR4SmM4WWVUTy1JMW1SNkNGUkYxeVdUUWNKWmVaYmNBbUxpRDJSTmxvYkFQZGFNTGx4d29WNS1ua3RWQW5mTk5Xc3AzS09FNEJDSWwxOFhIWEtwWkM4Tmc?oc=5",
+          "published_iso": "2026-12-28T01:59:02"
+        },
+        {
+          "source": "Seeking Alpha",
+          "title": "BYD pushes back against Ford's Chinese EV warning, urges U.S. to open its market (BYDDF) - Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUEZrd1JlZGszR3pMN29acUxoMlRQS1RFUUthaHhRcjBabHFaQ0dNdVVOUUc4S2J2d0pHTU11cHNFeWVLNExpc2hHU2dJaW1jNVJHYkxCR014T2llLUVlQVk2N1ExMkVDVS14ZUREUWUxbmpZOTlGUXR6MHhueVF1b3dqb2s5S2JOVUNnMVE1ZTI3MERRY0ZqLU9iVzU1QktOLXIxVWhTT1J5RVh2ejVIN0RrMy0?oc=5",
+          "published_iso": "2026-12-28T09:12:31"
+        },
+        {
+          "source": "qz.com",
+          "title": "BYD's 60 Minutes report follows the U.S. push to bar Chinese cars - qz.com",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ENldEYlN3b1hzS01ZTlpQaXpiOXdhOExPU1hkejQ0aW56dEt4dHV5bk9QaE9CdXdEZ2VPQmhYbWNmSldMeXBaMGRwMnFSSTJxM1JhaVRJSk9jbUFONHRLZlYtc2tmNjFWT2d2UVF1cFpOQ3c?oc=5",
+          "published_iso": "2026-12-28T15:19:49"
+        },
+        {
+          "source": "The Next Web",
+          "title": "BYD asks the US to let it build cars there as a 15-year ban nears - The Next Web",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE01X3dUTjRjbWFELVRERFdBeWowcHUwbUI1QllGV0xhZDEtblVLN0Y0c25WbmtnZktwX0tFNDhFV21wNHN1eE01OHVvUHJITndrMEkyczF5Q0FOLXZNV1FuQ3ZUS0hTSkZYU0tiY3F4aEpHeXJVbTk0?oc=5",
+          "published_iso": "2026-12-28T16:11:40"
+        },
+        {
+          "source": "Autoweek",
+          "title": "Ford and GM Get Billions Back from Tariff Refunds - Autoweek",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSi1HeFd1MC13QjVDb0JGWHk2Wm1lcURaTGt1LTJVYllGMXpCZjNPajgteEgydnJHTFN3NDJ1dmFWT012ZDNfb21qRFFpV1RYYi1KV1VaYzNoR1A4Vlc1RTVlOV82VjRZODF0dndoRWh1dE42ZGdsWDlaSWtTR0F3QXdadHRYelFqaEs0LXhQbw?oc=5",
+          "published_iso": "2026-12-28T18:04:00"
+        },
+        {
+          "source": "CarNewsChina.com",
+          "title": "BYD offers to build cars in America as ban to 2042 awaits Trump’s signature - CarNewsChina.com",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWloxNUZLNHJWNm9OV0hvS0NzLWY4TXB6Q21NMi0xOUZkZ1VXM0ZycFlyM1B0Rmx3RTNkX3FmZ1haTDhScGtxaEpmM1VMNWE0Z1hOLWdnYl9VWWZQWTNybE5OTXBMZFZiQkJEVTRsRzZjNGZ4dEgxcWlVaW1OUW96TzZZc3FHb0h4ZDRMeHlRVnJqSVEzemxtSzNmTTh6VG1vLVlCMVNaZ0FERFFBdmZVYQ?oc=5",
+          "published_iso": "2026-12-29T04:14:00"
+        },
+        {
+          "source": "Investor's Business Daily",
+          "title": "Tesla, BYD Stand To Benefit As China Brings Back EV Subsidies For 2027 - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdTRLT1dtWFJVLWUtNEdQdWpNVS1YVHpqdm01MzVrendwQmEyREtqN0ltNHg3VEFXdTRRcGpzT1VlSHVOMmVPS2FjUXU2U2FsYmczTE1iYXlULWRaNE1fNXRna1p0OUxGMlM1WjJPMm8zcGFCLXBvN2N4UHBBMC1qMHNMWFhoTmM2elE?oc=5",
+          "published_iso": "2026-12-29T14:06:00"
+        }
+      ]
+    },
+    {
+      "category": "💻 Auto Tech, EV & Innovation",
       "title": "Why Non-Chinese EVs Haven't Adopted LFP Despite Cost Savings - Drive Safe and Fast",
       "summary": "Why Non-Chinese EVs Haven't Adopted LFP Despite Cost Savings&nbsp;&nbsp;Drive Safe and Fast",
       "source": "Drive Safe and Fast",
       "published": "Mon, 28 Dec 2026",
       "published_iso": "2026-12-28T05:38:29",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOFFseXJySGtqVV9BMDU1bTJ1TVVhUXlDWTZmQmV6dmt3V1pmb2d0S3VWLW5LdnlqcGFIdmFxeHFseWRCa3RYRXFWZVlyeXJEakdXRDJoN25aS1p6S0VtMVpSWkwzVDVQbjV4N0YxM3JuUlV5VWxSQ1piaEZHdTZzdGtiR2l6WjFRQU9ZM1Bfc1FrX2dBVlc4aVpkMU1QOWlTSUVMUlJxNzM3OXJBMkpYVUhrbzc0UGc2M0pRU2xjMjk?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "More Reasons to Buy (& Not Buy) Rivian Stock - CleanTechnica",
-      "summary": "More Reasons to Buy (& Not Buy) Rivian Stock&nbsp;&nbsp;CleanTechnica",
-      "source": "CleanTechnica",
-      "published": "Mon, 28 Dec 2026",
-      "published_iso": "2026-12-28T03:58:12",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObl9NZmJrc1ItNVJLcVBBNU9TMDJzaV9KZmdQamtiUzV0cmdEa284M2RWZmd6ZGlOV19SSTlLeUpUUDk2d2ptQlZGQUM4U2RvMnRzQ0hHN1JrY2lwYWF5ajFCbVQ5NjljNkhCRl9yOTJ1WFBURkRhcDAwWVVGdmhfTFg1Wk0?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -1555,17 +1142,24 @@
       "published": "Mon, 28 Dec 2026",
       "published_iso": "2026-12-28T00:30:14",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNUZ6aFN1eVNhZTVGQ1N4UGpacmw5TW9OdFBnZWVWNXB2LUh0UUVOYm5GaDNtcmFicFV2bXRsdUVnYk5ZbHZ4V3BwTTlnLTVvMUk4MHBVUkY5OUpLV0tOMlVWX3B1cXdlemNWYVQ2clhOYURGT1FZc3lVMm0zaUhvQnZuYzNRLTRDRHNFMkxpYzhyNGFOc3hIR1JUbGR1Vkppbk9UNjRSRTlnb3MxbUtVUTFBZVozUDgteVBCeEg0RQ?oc=5",
-      "coverage": 1,
-      "also": []
+      "coverage": 2,
+      "also": [
+        {
+          "source": "shattered.io",
+          "title": "60 Minutes: BYD’s $10,000 EV vs 125%+ US Tariffs - shattered.io",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN3ozdXlETE1vcGJQYzRGd2t5QVY0a2tHY05ocy0zTWZOZDdiTjJ1V25ubWJrQWY5Sk5iZlNsSGg0WVZtYmhKWW4tdUMxTmstYmFzdXZtaFNsMnJtTXlnNDdZZDVMbC1SQ3J3WUxCTEZfdFlIcE9tOUNHVllQMWpuWTdSeW8xNGZUbG5N?oc=5",
+          "published_iso": "2026-12-28T10:00:27"
+        }
+      ]
     },
     {
       "category": "💻 Auto Tech, EV & Innovation",
-      "title": "EV Sales Are Slowing Down. The U.S. Still Got Over 3,000 New Fast Charging Plugs In Q1 - InsideEVs",
-      "summary": "EV Sales Are Slowing Down. The U.S. Still Got Over 3,000 New Fast Charging Plugs In Q1&nbsp;&nbsp;InsideEVs",
-      "source": "InsideEVs",
+      "title": "BYD Asks for U.S. Invitation as Bill to Block Its Factories Awaits Trump - Electric Vehicles",
+      "summary": "BYD Asks for U.S. Invitation as Bill to Block Its Factories Awaits Trump&nbsp;&nbsp;Electric Vehicles",
+      "source": "Electric Vehicles",
       "published": "Sun, 27 Dec 2026",
-      "published_iso": "2026-12-27T17:49:58",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nNDFIVFh1dW1YZ3ZvU0U3V1RxTTdpNXRib09ldTZFeHNfV1RDeFk4UWlxazJTZkhiY3otVWdiQ2d4b0RoaENIaFBnam5FcFpTSEttWnJNdGlIbVRwMkhYekJVXy1pVnowdWpZM2tWWlBOZXJo?oc=5",
+      "published_iso": "2026-12-27T14:35:34",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORDFIRHdNanAzYjhxbVRrd0J5MVhYWTlvaUcxVDZhRWhJRHllR2dYSUFCNzRWS1JSQl83VzhqeEJpdTZWRm5VdWhvY1ZGMWZ6WjU5X0o0enJEbHhBVW9rMVFJLXZxU1MtUlpFakNjeXBoYS1nc2JhNE9SYVl5WkNoQ0NSa3JzUDlQUVVwVlZFQ3g4NDZucTBYR1BZLUJmc1p5U2xDSUM0aWI?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -1577,17 +1171,6 @@
       "published": "Sun, 27 Dec 2026",
       "published_iso": "2026-12-27T04:28:11",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMFB4bXRSVjdBdUozSndGU2lMMFB6OFYtUnR0Q3lxN3VyTlQ1eVhLWWwtOVF4YU1xdm1uWm5GVFBlbkdjTmhvTGNac0NHNnpTNVFPNlJwRlREOVIyMUdMVVRheVdqSVRaNVFaXzdPejZwdm02T29ydHVyc2dqd1JYajBUTzh3QTJJdUJWQVNB?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "Canadians Say They’ll Buy Cheaper Chinese EVs as Tariffs Drop - EnergyNow",
-      "summary": "Canadians Say They’ll Buy Cheaper Chinese EVs as Tariffs Drop&nbsp;&nbsp;EnergyNow",
-      "source": "EnergyNow",
-      "published": "Sat, 26 Dec 2026",
-      "published_iso": "2026-12-26T06:57:14",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzZhX01ycm9RUkpqalp2SzJjU3FPZTRIX3BvaW5UUDBfRzFtUmswV2g2S3haeWdaQUhmcGFyNzhEaEdNZHFPMTE1aTBWS0dSRFl5U1RQQkdIYllwamxBUFdlNExQMTJIX3JDaFRWVXRSV1h6UDZodUhUcENjT3JXRTdCTGRkaXJ5Y0xYQlU3QURHVFo2?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -1643,7 +1226,7 @@
       "published": "Thu, 24 Dec 2026",
       "published_iso": "2026-12-24T15:42:25",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGt0bElJRGxhRWpBTFlLVmpZVTV4U2otMjQ5cThXMkk0SUxvdFBLWjBCeThwX0tPMEIwM0tyb2RZNWNlcmQ2UFFFVThLVXV2Q214a1RtSXVYZmdwVnNDbjVIYjNNbEw4cl9fdm1zVW5Gejc3T3lUZlBQemNFRFZwY3ZsRndzcEZPdzA5d1l3X2FJV21sQkVzeXhVd1VzMF92VFFxbjdLdWJ4STNHTUxhVUpDOUU?oc=5",
-      "coverage": 7,
+      "coverage": 6,
       "also": [
         {
           "source": "WhichCar",
@@ -1674,34 +1257,28 @@
           "title": "Solid-State Battery Explained: 3 Electrolytes, 0 Guarantees - shattered.io",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdU9TVE9Nb1RtSUNfT2M4cEtYcmNGQlZ3NlVZUTgwckd2VVJub2FheUZDZGFLS3VMQjhnUUdXOGF2b2FieF9PbnRJeUpoc1QxbDRFWXgtN0tsV0ZjakhqeDFQR3ZiYWxieHRMbjl0UktLWmhaV1ZNOWhsNXFwd1ZZZ1BmUDBnRDBLQXktVEpLSGxZOEhYWW51OFhfdkpRall6bEE?oc=5",
           "published_iso": "2026-12-27T02:33:44"
-        },
-        {
-          "source": "Motor1.com",
-          "title": "What Is A Solid-State Battery, And Why Is Everyone Talking About It? - Motor1.com",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW45VlFsZmxrcU9vRVZ4UzZfVldTY3B5Y0p4bEI3Wm5ub2lSX0pPM1pweFcxV21FYUtfdzdiUUh2OVhiZnNZTnZTUlpnNERWZG1rSjJKUjJtZEpDTzdXNC1Ib1FRMnFDRkZFdEw2Z3RRVFVrYk51Y2xsbkRMVnNqNkkwbmxHVlpsSnlTQ0Z1cFI?oc=5",
-          "published_iso": "2026-12-27T19:33:03"
         }
       ]
     },
     {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "Rivian R2 Performance Beats Tesla Model Y Performance in Edmunds Race - Electric Vehicles",
-      "summary": "Rivian R2 Performance Beats Tesla Model Y Performance in Edmunds Race&nbsp;&nbsp;Electric Vehicles",
-      "source": "Electric Vehicles",
-      "published": "Wed, 23 Dec 2026",
-      "published_iso": "2026-12-23T22:42:50",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV3ZucXZrRGhlVXdyT09GSGgxemQ3dk9VYlRPNnNub0xCRlh4YmxranNiOTMybkc3TGtJck5tRzVKQVZSODV4WVk5ZHptdHFaT1dHSV9QNWVvQ2Y1NVRrQ3NxLTlWNUt3RzFGOEx3QlBlTnpiVXFUR0Z6UERGeDY0TDI3bFU2MjVWVHlrdTh6QUhSMndaT0cweGpYZDNYeUh3Q0EydS1sRDBUQQ?oc=5",
+      "category": "🌎 Trade, Tariffs & Macro",
+      "title": "Trump’s Auto Tariffs Are on Track to Top $100 Billion - Autoblog",
+      "summary": "Trump’s Auto Tariffs Are on Track to Top $100 Billion&nbsp;&nbsp;Autoblog",
+      "source": "Autoblog",
+      "published": "Tue, 29 Dec 2026",
+      "published_iso": "2026-12-29T14:00:00",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemp0bDZKdU1WdWZtcGtWaE1POWJjM0NtWDJ2SjFrdlRyaUZkYUxkby1RdXFIQVVGSm1HTzc0NFNLMWwwNDB0SWJ2dHNJYmZiNkFJUDJMT1VneU9nRktMT0k3XzM3S2dCLWg3WnNEcVk2T2pYMmFMRnlxTGlxbnJ5VndqekxkRExz?oc=5",
       "coverage": 1,
       "also": []
     },
     {
-      "category": "💻 Auto Tech, EV & Innovation",
-      "title": "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real Model Y threat - Electrek",
-      "summary": "Rivian R2 with Point-to-Point Autonomy is Electrek’s 2026 Vehicle of the Year — and finally a real Model Y threat&nbsp;&nbsp;Electrek",
-      "source": "Electrek",
-      "published": "Wed, 23 Dec 2026",
-      "published_iso": "2026-12-23T20:08:00",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeDh6Z2lJYWpxNURVVzIyNVhSd2V5VE51QllUcnFfSmROMGo3ZDRyY3hMSlk5dVloN0I3TzBzNjRycmk4MkJrVmRpQjNyUWxaeDlrZ0R2NzRoQ3BFYTVJbzUwRkRVZmMwbEs5TFNCWmZjdlo2VERYSjNtTzFPM2JvQVNOSjN1OUdRVWROblZXalFWT1pKZVUyRXI0aE83ZEtZLThKak1SR25UNGJMNzY1QUpBbGZwUnVYYjVIbnBURVV2Ql9vRU43QjE2SzlCSzQ?oc=5",
+      "category": "🌎 Trade, Tariffs & Macro",
+      "title": "US – Canada: Countdown to decision on car tariffs - Ink.com",
+      "summary": "US – Canada: Countdown to decision on car tariffs&nbsp;&nbsp;Ink.com",
+      "source": "Ink.com",
+      "published": "Mon, 28 Dec 2026",
+      "published_iso": "2026-12-28T19:21:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlNrX1lWZWI1V1JZNWV5ZU9FdXhBa2hqem5GTHlWU0Flc00yYVFJall2WVQ5UUhoa2JXaGpaU2dIajRvWENROFBDd3E5Zk1RODB1SjRfMUpSWUVIZzVQSXNVWGl3M0M0U0hDamN3a0tSNjV3cTFaZG1QbmNBOUpVZA?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -1718,6 +1295,17 @@
     },
     {
       "category": "🌎 Trade, Tariffs & Macro",
+      "title": "Auto tariffs hit $40.4B, Ford updates recalled SUV safety guidance, Amazon Autos inventory surges 2,300%",
+      "summary": "Top Stories  Auto tariffs reach $40.4 billion through October as industry costs approach $103 billion. Read More Ford updates safety\nThe post Auto tariffs hit $40.4B, Ford updates recalled SUV safety guidance, Amazon Autos inventory surges 2,300% appeared first on CBT News.",
+      "source": "CBT News",
+      "published": "Mon, 28 Dec 2026",
+      "published_iso": "2026-12-28T14:00:29",
+      "link": "https://www.cbtnews.com/cbt-automotive-newscast-december-28-2026/",
+      "coverage": 1,
+      "also": []
+    },
+    {
+      "category": "🌎 Trade, Tariffs & Macro",
       "title": "Financial predictions: What's next for inflation, interest rates, home prices and credit scores - 95.5 WSB",
       "summary": "Financial predictions: What's next for inflation, interest rates, home prices and credit scores&nbsp;&nbsp;95.5 WSB",
       "source": "95.5 WSB",
@@ -1729,19 +1317,25 @@
     },
     {
       "category": "🌎 Trade, Tariffs & Macro",
-      "title": "Four Days Out, U.S. Analysts Call Trump's 50% Canada Auto Tariff Threat a 'Poison Pill' for American Manufacturing, and One Puts the Odds of It Happening at 20% - AutoSpies Auto News - Auto Spies",
-      "summary": "Four Days Out, U.S. Analysts Call Trump's 50% Canada Auto Tariff Threat a 'Poison Pill' for American Manufacturing, and One Puts the Odds of It Happening at 20% - AutoSpies Auto News&nbsp;&nbsp;Auto Spies",
+      "title": "Four Days Out, U.S. Analysts Call Trump's 50% Canada Auto Tariff Threat a 'Poison Pill' for American Manufacturing, and One Puts the Odds of It Happening at 20% - Auto Spies",
+      "summary": "Four Days Out, U.S. Analysts Call Trump's 50% Canada Auto Tariff Threat a 'Poison Pill' for American Manufacturing, and One Puts the Odds of It Happening at 20%&nbsp;&nbsp;Auto Spies",
       "source": "Auto Spies",
       "published": "Mon, 28 Dec 2026",
       "published_iso": "2026-12-28T13:22:58",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mRXFqRzNwVkxsSVgyMUNoNjJ2ZzZ3STJzYVNmUlVUMTVHQVh1cmxrUTFLeUZlVGU2bkhWaE1QRm5kNGpreUZncVd5ZEZiZXR0dk1LMzlHWTA5NEN5Sko2MVJubWw1OHo3TXY4U1dR?oc=5",
-      "coverage": 14,
+      "coverage": 18,
       "also": [
         {
-          "source": "Nacionale",
-          "title": "Who is Brian Johnson, the new CFPB director? A Capital One executive who was the bureau's No. 2 under Trump - Nacionale",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONmpPV3JWNEpxWl9POGR2VTB2d1I5WXU1d2RGQ3F4MzJlcTdfbUd6NHZqbkt6eHpaa1FnRS1YXzZxbmUtSmVJb3ltbFdtZlF6OVRjbXJORWMxb2RFV2xVWG84LUZURG1oVkJ0OW14c3hNTnJKaWhabDJiWTJjZHNhOTJMY2EteGNBUkprRWdYOWZ5ZnFiN0Y5REI0ek5zZXlNa2FWWXJFOVU0LWlCVjd0dXU2TQ?oc=5",
-          "published_iso": "2026-12-21T13:25:10"
+          "source": "Yahoo! Finance Canada",
+          "title": "Carney says Canada-U.S. trade deal is 'almost there' as Trump's 50% auto tariff threatens 27,000 Canadian jobs - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZVRuYl9sUmRTc2dEcHhVMkNkbkVqRkFNWTFiY21NZ3AyclRtWVFIMGJZck9FdXJIZHBRNWRuY2pfbGJTOVBtX3JFQWVUQWVXM2pzbG5kUUhzMHV0bUU4bUVzblE2UUtyZkVRSGUzOE5iT1dfU0M5dUNrLUU3Y08yVQ?oc=5",
+          "published_iso": "2026-12-22T11:30:00"
+        },
+        {
+          "source": "Money.ca",
+          "title": "50% auto tariffs loom for Canada Jan. 1 - Money.ca",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52YmZoaDhnT1JBX2VFZ0JleXF0dklLNEFSX01nSjdDNjlQYTN4dFhUS1lSMGVrMHA1bUlZRWk1YXRuZ0R6TFdqTXQ4QkJ6Zzc1RGJkQnBaRmlZRmZnVFpiVFREeXJEQ3RqalhzSzBzaHRXbHNOR3VWRXpVeW9LZGs?oc=5",
+          "published_iso": "2026-12-22T16:47:08"
         },
         {
           "source": "Politico",
@@ -1750,10 +1344,22 @@
           "published_iso": "2026-12-25T12:00:00"
         },
         {
-          "source": "International Business Times UK",
-          "title": "US Auto Industry Warns Trump's New Year's Day Canada Tariff Threat Could Be 'Catastrophic' for American Carmakers - International Business Times UK",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSng1eEYwX2VBWmliMzNXd0VaYWVmR3doR0VvdmhnVHI5dVpDdnFtNUhPZjVoT2s1Y3Z4VHk0WldhZkE2NTlwYWludEFQR2luUVViQnRTaXB1MlVnSUNBZ092ME1NOFZDMFRXbEt3bFlvQzdCZWM2c3k1Nl9OU0VoQ3d3?oc=5",
-          "published_iso": "2026-12-25T16:02:20"
+          "source": "Peradaban.id",
+          "title": "Canada and US Weigh Auto Tariffs as Trade Talks Continue - Peradaban.id",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6ZkVXamRMT0J0eUl6QTNvUFZNSUJvVkp6MHkwUUs4aE1LZWY5QlVqallRaGlrc0FoZUtTVjF2N2JlRkJEUkp1QlpHLXNFN2pSZGJ2QjZOei15bFNjWFVNa2t0Ukl6TlNJeWc?oc=5",
+          "published_iso": "2026-12-25T13:07:29"
+        },
+        {
+          "source": "cwibc.co.id",
+          "title": "Canada and US Weigh Auto Tariff Deal Before January Deadline - cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVWJMcFZaWGItLUNEMk9CNXBacklMX3hjZGR2S2g1akdtQldfaXVkTkhUcGNzeFVyX1FIeE9CN0w1bFNtN2xFa2p5ZWJHRWUzVk5zdlBFd092OUVucDN1ek5MWDZRR0RzN3k5M1NHdl9lQjRBbkJ6Z0ZHWTlNQWlfa19JNE0xbWdNTWNv?oc=5",
+          "published_iso": "2026-12-25T13:07:35"
+        },
+        {
+          "source": "The Diplomatic Insight",
+          "title": "US, Canada Yet to Reach Trade Deal as January 1 Auto Tariff Deadline Nears - The Diplomatic Insight",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16bE44T2E2SFBzLWt6Vk9SdXBKOU5TdHVadTBoVzcxOXdPZnoxUEtWWWRNM1JUNXB5VUFtVGlSUnBZZkRlLVk1NVBqYldKb3ktMU5NT3VPd1h1a3JPc2RWOUU0UWQyaHUzNjJ5eGlUN1pwM0FDMkFLbGVWUDZWQms?oc=5",
+          "published_iso": "2026-12-25T16:01:23"
         },
         {
           "source": "Hindustan Times",
@@ -1768,12 +1374,6 @@
           "published_iso": "2026-12-25T17:05:00"
         },
         {
-          "source": "Telangana Today",
-          "title": "Trump faces Canada tariff deadline - Telangana Today",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81bFY5cV9OSXNiUG8zMDZCcHYtR0t1YXFBM3RLM3QyazgxZkZDUl9NN3F2WXRuVGZidHpsazZCMnZDdnJuaHNFbVRhLUJvMDlFSlJoZlhVSi1MQTVucUZaUmw1Y2syMHQ1c2V0a0Nn?oc=5",
-          "published_iso": "2026-12-26T02:35:03"
-        },
-        {
           "source": "Diplomacy and Law",
           "title": "Trump Canada Auto Tariffs Deadline: What Happens on January 1, and Is It Legal? - Diplomacy and Law",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JU3NlTUtueXBCdE1idko5a1hoZFVMVWlrU3FWUl9JU0tGa3Y2RExnVjV1ck0tZ2dRX19MaUg5NlpubFIxR0F2MTN6UjJOMVV1Rl9HUnlNOUkyc2tOS3l4aG50c2hWajZ2MVgwZm55U0RTTEthb1F6SlNrbw?oc=5",
@@ -1784,6 +1384,12 @@
           "title": "Trump’s Canadian Auto Tariff Threat Puts U.S. Manufacturers at Risk - Ag Bull Trading",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW9nUkkzUzZFWHdrNm9SSTlWb2dzZFloV1I5R05KdlVFN3JYWWhXMENSdk9UdFpTTTNBYkYxbFl6cHFNc2pweEI2OW4taExWSjFoT1hTamVmSExlU1B0MkpBYnlqNHpTNnQ2bUowb05BREtRVW53dmNHZFdrNkp2cnNRX242RjJwOW9TeTRCNnVhRjg?oc=5",
           "published_iso": "2026-12-26T13:27:06"
+        },
+        {
+          "source": "CEO Economy",
+          "title": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel - CEO Economy",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUZZdkpBakdKT0lNSUdXRndoSTdCcmJxTG9TLWRsWDNnUXBHcTNCLU5qMVhKY0NzaWxFa2ZiQ3NBQTF2MThZeEZURGJaX2lWLWdiR05fd2NRLVlJUU9OSWc3VmxvZmtIZFIxZ0pEenBVVkNkVkZFQmhoa3NLMUliTUxtRWJlTVBaX2UtZ3Zrb3FwWG5Ia3lsZ1JpY0FDd1lqLUE?oc=5",
+          "published_iso": "2026-12-27T06:27:38"
         },
         {
           "source": "Philippine Canadian Inquirer",
@@ -1805,13 +1411,13 @@
         },
         {
           "source": "UA.NEWS",
-          "title": "Trump may raise Canada auto tariffs to 50% from January 1 — CNBC - UA.NEWS",
+          "title": "Trump may raise tariffs on cars from Canada to 50% from January 1 — CNBC - UA.NEWS",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVZmdnVlZjB3bmxrZ2kzY1BnNW1LWmROVDZpNVZuMmh5aGlVRXJMcWxUOUN5VC1NbVpxSUJFaUEtWDlEcnFnZGRxbHVEMlNyZ1dfaXNnbE9ibGllSXc2WGdCc0lEN1d0XzhNTENzeno1Z3FVbmVmUTdiVzZ2RlRrbnYzX3Q0SGt2aFIteHhOMkx5b1pyT3lla2I1R0hPczg?oc=5",
           "published_iso": "2026-12-28T13:25:36"
         },
         {
           "source": "Quartz",
-          "title": "Trump's 50% Canada auto tariff is days away with no order issued - Quartz",
+          "title": "Trump's threatened 50% tariff on Canadian cars is days away with no order to enforce it - Quartz",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QN19udWdRUzlJdjlxbk5IWWQxS3JzdmFkV1hfNG5CQUFVM053djNzZlNWODJsNklrakluaDYtVFQyTnRtME9BWkVtZFZOMVZqb1pMLUtGTFp4REZmRjZfZzJSclN4R1QwNjNwVnViUVE?oc=5",
           "published_iso": "2026-12-28T13:47:20"
         },
@@ -1820,17 +1426,23 @@
           "title": "Trump's Canada auto tariffs could double to 50% from January 1 as US trade talks remain uncertain | Hindustan Times - Hindustan Times",
           "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRmJWRTVKakQyVWtSOGhiSmxveWdETTB6VUJ5cllFejhZaGFMemlUcFBhLU8zSmtPMENRZWdEZzhRMUJPandicUUyZ0lxREZ0VXdWZGNVek1jWGxIMDVwU2p5U096dDkyVUdEWkowMWUwNXZ5cTN5OGstRkZXWlZka3FpelhrakJUY3U5Z3JYekV4WXNReGdMR0NXZ1pMNHh3c09LdmhrTEpGS1IwZGFsZkRCZXVQbWo5SFNNaGUya21kMlpPNkNXSUU3N3p6aE9uMEtQdDNTX3hnY1lIbXRaQjZ6SGpjVDNrRnpxd0hTYk5lX0YzVWRlZzdn0gH_AUFVX3lxTE1OczlKN25qbU03OFdya3FadTE3QUh0bllDSzFRLXpNbTQ4MkY1Z2hBei1HdXVDamVZOXptQUE1QzVnd3JSVzlwajVobGtoeUFHM2M5VkZyUUZMa0YtVHZGMmFjYVVaVmFaV3lwdy14S1ZJakw2UGhkTEZ2MnhJZVptR3BKakJpbnlvTXB3dUR4M3Z0X3JMdUwyeU96QUxDYnZYamNaSXg5OUY4TVp5UXRhN2c0eWNFRUtfaG9CLXR6RVdpa09RRzJmbVZMaHRvUkk1UTN3SlRHZFZrNktvbDB0X1ZJWm9NVGVOaVluUkx5cXJwYXl6UGh5WUdhb1RWbw?oc=5",
           "published_iso": "2026-12-28T14:20:30"
+        },
+        {
+          "source": "Car Dealership Guy News",
+          "title": "Canada explores trade deal with Qatar as U.S. auto tariff threat and trade talks remain unresolved - Car Dealership Guy News",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOakJ0RW1DdkoyY2E1S3ZfdV9kWTd5R2pRdjYzM0pWdU9uRjN5MExmZGdmSDJqZlFfcWhVN1RGUW1GWk5nRFV2Z0VKQWpaTUFjV1dWLXduZ0JoOExWX2NBS25JSzNQUEtsbkNtdGFZZnBNR1NYOHFCX2ZsTTNSd01GS2s3ekU1MUExTGY0SGZ4bkNqTDJqQmJJcWZWUmNMY2ZqWHJTaUpHUWtGaFlPSnZ1WUk2ZTBEQXZEaVRnNG80VXcyQTBudUUyUkV3?oc=5",
+          "published_iso": "2026-12-29T04:02:05"
         }
       ]
     },
     {
       "category": "🌎 Trade, Tariffs & Macro",
-      "title": "U.S. Economy to Expand at Slower Pace in 2027, Inflation to Keep Monetary Policy Restrictive, Says TruStage Forecast, But... - Credit Union Daily",
-      "summary": "U.S. Economy to Expand at Slower Pace in 2027, Inflation to Keep Monetary Policy Restrictive, Says TruStage Forecast, But...&nbsp;&nbsp;Credit Union Daily",
-      "source": "Credit Union Daily",
+      "title": "2026: The year tariffs huffed and puffed, and the door blew open to China - Automotive News",
+      "summary": "2026: The year tariffs huffed and puffed, and the door blew open to China&nbsp;&nbsp;Automotive News",
+      "source": "Automotive News",
       "published": "Mon, 28 Dec 2026",
-      "published_iso": "2026-12-28T09:40:56",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzZ2VDcyOUVycnVZdWtONVVZMDk3RkNpWEp5SGI5WjlJVW5uMjlOTDVfNHNBLUFJX0ZoY1pzUmJ5M21zNE1kcDBXVkVETzNucE03bi10YXNlM1ZyejIxWnQ0dE51dloybzFXYlJqdXN6ZjJrc3R6ZElvR0tSeFBFZE9VUEVDVDQzb3A2ekFuY3VvNWdlbGc5YmU5dmZtM3JjMkVYTkdhOHZZSER4cGxDU2lhMjZyVEt5V2NYLVVGdmpRaTJlcm4wRFlKMmg3UQ?oc=5",
+      "published_iso": "2026-12-28T12:36:00",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tRFZfVjJ4UkdlVFVVMHctQ2RJVVpIWUQ5Ym9LMTZrcHFHMWhKOEdUT3ZyNFpUbmhXdFB3UFhpUGdPc0lNYkVLT2Z6XzJ0LTR0Y2E1b1Bxc3ZHQ3R4aHRJ?oc=5",
       "coverage": 1,
       "also": []
     },
@@ -1847,153 +1459,12 @@
     },
     {
       "category": "🌎 Trade, Tariffs & Macro",
-      "title": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll - Yahoo News Canada",
-      "summary": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll&nbsp;&nbsp;Yahoo News Canada",
-      "source": "Yahoo News Canada",
-      "published": "Sat, 26 Dec 2026",
-      "published_iso": "2026-12-26T11:00:05",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LX0tHNjBucXNoMndXSXREN1VwS0ZtVHlXZjhrYjlqcUJhZXAtb0M2NmNpNkFKNXFGRUtPeDFTazZra1ljZVlqZ0M3cWRFMVJ5cGtlZFdsNlVKZ2NIWnlRX0d2TE41RmhuUnVJeEZyRmRXM3dx?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
       "title": "Opinion | The Cost of Auto Tariffs: $103 Billion - WSJ",
       "summary": "Opinion | The Cost of Auto Tariffs: $103 Billion&nbsp;&nbsp;WSJ",
       "source": "WSJ",
       "published": "Fri, 25 Dec 2026",
       "published_iso": "2026-12-25T20:02:00",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1ZXQ1NnbUd3NHBOOWJ2cl9DeGprbDMtdTQwYXF4OG9QTjZhc3BkS1BVbjVON2R3UTVpSkZqNnVnemJXV29XYlMyU3B3cHhmZjJCY2xKWURxU3Vsalk2eTlycEd2cUhwM1AtSVhObDd1QnZ6RTZXWkxTYXJnUXgwOExpSFhrdw?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "US, Canada Yet to Reach Trade Deal as January 1 Auto Tariff Deadline Nears - The Diplomatic Insight",
-      "summary": "US, Canada Yet to Reach Trade Deal as January 1 Auto Tariff Deadline Nears&nbsp;&nbsp;The Diplomatic Insight",
-      "source": "The Diplomatic Insight",
-      "published": "Fri, 25 Dec 2026",
-      "published_iso": "2026-12-25T16:01:23",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16bE44T2E2SFBzLWt6Vk9SdXBKOU5TdHVadTBoVzcxOXdPZnoxUEtWWWRNM1JUNXB5VUFtVGlSUnBZZkRlLVk1NVBqYldKb3ktMU5NT3VPd1h1a3JPc2RWOUU0UWQyaHUzNjJ5eGlUN1pwM0FDMkFLbGVWUDZWQms?oc=5",
-      "coverage": 6,
-      "also": [
-        {
-          "source": "ClashReport",
-          "title": "Pete Hoekstra Sends Canada Softer Message as 50% Auto Tariff Looms - ClashReport",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUGRwdUppOWE2SldqdEZWcHpOTVpPYll3YmpyaFVNbUFVaURUR1FGOW9QaGI4QndLNk5SRmJLNDVoSWNlaVVYNGJDWXA5WEgxcW14dEJ4b2pIcnoxLXFrLUhZUEFXdEItamVMM3BKenU4Z0t1UjFoVEZOSjZON0pGT21CeEs0aW92NWc4Q2JPWmllMk5PSmtraUxnWkcwNmF2V0s1WTUxTFhoTFJiWmRDazVqUHg4c0lTajAtUElEY0Q?oc=5",
-          "published_iso": "2026-12-21T21:03:00"
-        },
-        {
-          "source": "Newsweek",
-          "title": "US Ambassador Issues New Message to Canada Amid Hopes of Trade Deal - Newsweek",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZG51UXZ6a2U0WjI1RTlXQjYwRjE4eEdPTW1aUENvWDlFRHpaelc1bFRndFR6dDYySjRtRUtIQ2ZtWVF5OG96SzBWTTVTRFdTYkRma2pIUVVKSEVzZmJWOHQ3ZzR1STRCcjBEUDNTQ0ltZkdLOUxoRG1LWk5aWlNaQ1NMcWFpUQ?oc=5",
-          "published_iso": "2026-12-22T12:58:00"
-        },
-        {
-          "source": "Money.ca",
-          "title": "50% auto tariffs loom for Canada Jan. 1 - Money.ca",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52YmZoaDhnT1JBX2VFZ0JleXF0dklLNEFSX01nSjdDNjlQYTN4dFhUS1lSMGVrMHA1bUlZRWk1YXRuZ0R6TFdqTXQ4QkJ6Zzc1RGJkQnBaRmlZRmZnVFpiVFREeXJEQ3RqalhzSzBzaHRXbHNOR3VWRXpVeW9LZGs?oc=5",
-          "published_iso": "2026-12-22T16:47:08"
-        },
-        {
-          "source": "Peradaban.id",
-          "title": "Canada and US Weigh Auto Tariffs as Trade Talks Continue - Peradaban.id",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6ZkVXamRMT0J0eUl6QTNvUFZNSUJvVkp6MHkwUUs4aE1LZWY5QlVqallRaGlrc0FoZUtTVjF2N2JlRkJEUkp1QlpHLXNFN2pSZGJ2QjZOei15bFNjWFVNa2t0Ukl6TlNJeWc?oc=5",
-          "published_iso": "2026-12-25T13:07:29"
-        },
-        {
-          "source": "cwibc.co.id",
-          "title": "Canada and US Weigh Auto Tariff Deal Before January Deadline - cwibc.co.id",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVWJMcFZaWGItLUNEMk9CNXBacklMX3hjZGR2S2g1akdtQldfaXVkTkhUcGNzeFVyX1FIeE9CN0w1bFNtN2xFa2p5ZWJHRWUzVk5zdlBFd092OUVucDN1ek5MWDZRR0RzN3k5M1NHdl9lQjRBbkJ6Z0ZHWTlNQWlfa19JNE0xbWdNTWNv?oc=5",
-          "published_iso": "2026-12-25T13:07:35"
-        }
-      ]
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "Trump Tariffs Fail to Bring Auto Production Back to the US - cwibc.co.id",
-      "summary": "Trump Tariffs Fail to Bring Auto Production Back to the US&nbsp;&nbsp;cwibc.co.id",
-      "source": "cwibc.co.id",
-      "published": "Fri, 25 Dec 2026",
-      "published_iso": "2026-12-25T15:30:00",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTVG43emtVemllNzVlcEdlbFcwRWI0anFNQ0tEdmlQOWtHZGcyejhYQ19fNDJsLW5selpJWDNkV1BGOHRwUHI3bHhTUlAyQXZCbTNMQ2FFbTA0c0J0QlNvcFRPdWhubGwtb0xz?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "As tariff hike looms over auto market, experts advise against rushing to buy new cars - Yahoo! Finance Canada",
-      "summary": "As tariff hike looms over auto market, experts advise against rushing to buy new cars&nbsp;&nbsp;Yahoo! Finance Canada",
-      "source": "Yahoo! Finance Canada",
-      "published": "Thu, 24 Dec 2026",
-      "published_iso": "2026-12-24T17:22:30",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVWFpT0R5bS1vN3hUbjNtSHhrZXFaa3BNdTZYWm5yaHpjQ2NJYXZreVlNNFZaQWswZ2piQlJzV0FFSlFZSlN3alFsSVhMM0hNSERReW9BZzFHUVF0ZEx4YWt4OXVDRGhoSnpRRUl6RzV0RnpIaG5wTVhUNlUwTXVVZ0t3?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "50% US Tariff on Canadian Cars From 1 January 2027? - Admirals",
-      "summary": "50% US Tariff on Canadian Cars From 1 January 2027?&nbsp;&nbsp;Admirals",
-      "source": "Admirals",
-      "published": "Tue, 22 Dec 2026",
-      "published_iso": "2026-12-22T15:33:53",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYTZiWG1PUjJ0UDBmZmFTY1RhRGltS05YSTFVQUl1VXpVOWdjUWdSRFh4anJReVBubmxRNXAzRnE1VjBrbGdtbks3UUJ3T24xdzFGWllHb3hpR2NoZ1ZjUzl4MTlGbDZ4QVhjeFpWdFJhOVJSRTlfZ0ZPTW1aWWplY0cwQzFWWE1vTklKMlUxY1dTUQ?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "Trump Tariffs Hit Mexico’s Auto Industry as Exports Fall and Pressure Builds Ahead of 2027 - International Business Times",
-      "summary": "Trump Tariffs Hit Mexico’s Auto Industry as Exports Fall and Pressure Builds Ahead of 2027&nbsp;&nbsp;International Business Times",
-      "source": "International Business Times",
-      "published": "Tue, 22 Dec 2026",
-      "published_iso": "2026-12-22T00:56:39",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kOXFOS25fOGkyQkhEY0FyRDFVVGZoMGhXWDd4Um9TcW5JY2xkc1dPNmlIOVB0QWZXZS0zblRmdmxwdWpKd1JNSERqZElsYVBETnBPWHZGdE1maUZwWHBKS0ZnUnl2WFBrX3Zoa1Nn?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "Auto tariffs on pace to cost industry $103 billion since 2025, Michigan experts say - WILX",
-      "summary": "Auto tariffs on pace to cost industry $103 billion since 2025, Michigan experts say&nbsp;&nbsp;WILX",
-      "source": "WILX",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T22:45:00",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMXBkWnVfVS1xYnR4LTFoalhRRUVLUDZ6N1BOclYxeWFmWWRWTXhaLU5iY2t0YmFLS2NVU2tMZV96OUZIRXl2Q0dkaklyMUZmV3Z0RThIVF9mdHprWFNBcGZQVVR1N1h3bkZndXZTUC1jQjI1R0FKWUNleU10Tjh6Ull5aVAxMzhvUE1ybzRLeXVCUmpnVXJBN2JUUFpmQnNldWlxeWFEb2pKOGJB0gHAAUFVX3lxTE5iOXdEWG41RDdHUVVmaEVCM19DemVUUEhqNVo1N29kYVgwSENTUllQajBMMmNHNnZZT0VaaEF1Y3ZOWWVpVTJ1ZlI5a2hyWUNXNWRzTGZZel8wNkVJc3prLVZhR2FnamNZLWFnZU1jM1B3b1pvaTRndThYSnpndGpibHZVUEZDdEhYWXpvQ0xlcWZMdkxRQ3JlSFBwbHVUOWRodFk2eVhXUGpDLV9ScWw3VWV4Y0NrTi02T2JDYUhiNQ?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "EU and UK agree to suspend tariffs on each other’s EV exports - The Guardian",
-      "summary": "EU and UK agree to suspend tariffs on each other’s EV exports&nbsp;&nbsp;The Guardian",
-      "source": "The Guardian",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T21:25:00",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjFOWGx2bS1zN1hKR1ZlR0h4cUEzM21nNjluSHpUZ1RFakZpenJNYW1GNzNqT3pURjdJa3B6RlVzTVFjZkh5bGVRby1zMHBGWTQzQ2U2Vkx0UG9hV1hZTGhUT3VCTEF6ZFdGWFlQU2FMX0pVOHNzLTVWaFpXQl9Zdms3MjlMNEF6NGNVSU9wc1IyXzNlYUdjRW9LSlBib2FnSXo0?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "Carney warns 50% auto tariff would hurt U.S. - Money.ca",
-      "summary": "Carney warns 50% auto tariff would hurt U.S.&nbsp;&nbsp;Money.ca",
-      "source": "Money.ca",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T17:06:34",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tNjA4M0JNc3NqZzdJWXVMY2ttbVpUQ01SbjJTR0tZd0xTaUZMMTh6ZWZPRmtCSTBzT1dkVURqUVhvZGFxRW9fVWoyaGxUMzg3MHQxbk93SHR0dzFQei1QNGsyS1owN2luOExFbFM1c19xTnd3emRESnVVaUU?oc=5",
-      "coverage": 1,
-      "also": []
-    },
-    {
-      "category": "🌎 Trade, Tariffs & Macro",
-      "title": "U.S.-Canada auto tariff fight could escalate in January - Transport Topics",
-      "summary": "U.S.-Canada auto tariff fight could escalate in January&nbsp;&nbsp;Transport Topics",
-      "source": "Transport Topics",
-      "published": "Mon, 21 Dec 2026",
-      "published_iso": "2026-12-21T15:43:05",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jNHZWWDAtZWtWZmNxcVBsTFNBd1FmM19qcGNKeFFCQWFUUFI0WmxLWnJIcUpzZVp4TEg5MkJoY0xpMWVLNW5wQm5tbGlkWHEwMXVNWndGVkhWY2JZZzJlMmZ5a3RJREJOUEVR?oc=5",
       "coverage": 1,
       "also": []
     }
